@@ -69,6 +69,13 @@
       .trim();
   }
 
+  function cleanHeadingTitle(name) {
+    return String(name || '')
+      .replace(/^\d{2}(?=[一二三四五六七八九十])/, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
   function docRecord(path, extras = {}) {
     const normalized = normalizePath(path);
     const parts = normalized.split('/');
@@ -115,7 +122,13 @@
   function tally(node) {
     node.count = node.documents.length;
     for (const child of node.children) node.count += tally(child);
-    node.children.sort((a, b) => a.rawName.localeCompare(b.rawName, 'zh-Hans-CN', NATURAL));
+    node.children.sort((a, b) => {
+      if (Number.isFinite(a.order) || Number.isFinite(b.order)) {
+        return (Number.isFinite(a.order) ? a.order : Number.MAX_SAFE_INTEGER)
+          - (Number.isFinite(b.order) ? b.order : Number.MAX_SAFE_INTEGER);
+      }
+      return a.rawName.localeCompare(b.rawName, 'zh-Hans-CN', NATURAL);
+    });
     node.documents.sort(sortDocuments);
     return node.count;
   }
@@ -168,11 +181,122 @@
     };
   }
 
+  function buildPointLibrary(pack, basePath = 'knowledge-pack/') {
+    const subjectNames = Array.isArray(pack && pack.stats && pack.stats.subjects)
+      ? pack.stats.subjects
+      : KNOWN_SUBJECTS;
+    const roots = new Map(subjectNames.map((subject) => [
+      subject,
+      { type: 'subject', id: subject, name: subject, subject, children: [], documents: [], count: 0, order: 0 },
+    ]));
+    const points = Array.isArray(pack && pack.points) ? pack.points : [];
+    const docs = Array.isArray(pack && pack.documents) ? pack.documents : [];
+    const documents = new Map();
+    const base = basePath.endsWith('/') ? basePath : basePath + '/';
+
+    function ensureFolder(parent, name, rawName, id, order) {
+      let child = parent.children.find((item) => item.rawName === rawName && item.name === name);
+      if (!child) {
+        child = {
+          type: 'folder',
+          id,
+          name,
+          rawName,
+          children: [],
+          documents: [],
+          count: 0,
+          order,
+        };
+        parent.children.push(child);
+      }
+      return child;
+    }
+
+    function ensurePath(parent, parts, idBase) {
+      let node = parent;
+      const path = [];
+      for (const part of parts) {
+        path.push(part.raw);
+        node = ensureFolder(node, part.name, part.raw, `${idBase}/${path.join('/')}`);
+      }
+      return node;
+    }
+
+    const pointsByDoc = new Map();
+    for (const point of points) {
+      if (!pointsByDoc.has(point.docId)) pointsByDoc.set(point.docId, []);
+      pointsByDoc.get(point.docId).push(point);
+    }
+
+    docs.forEach((doc, docIndex) => {
+      const root = roots.get(doc.subject);
+      if (!root) return;
+      const folderParts = String(doc.folderPath || '').split('/').filter(Boolean).map((raw) => ({
+        raw,
+        name: cleanFolderName(raw),
+      }));
+      let node = ensurePath(root, folderParts, doc.subject);
+      const documentName = cleanDocumentTitle(doc.fileName || doc.title || '未命名资料');
+      node = ensureFolder(node, documentName, `doc:${doc.id}`, `${node.id}/doc:${doc.id}`, docIndex + 1);
+      const docPoints = (pointsByDoc.get(doc.id) || []).sort((a, b) => a.order - b.order);
+      for (const point of docPoints) {
+        let parent = node;
+        for (const [index, heading] of (point.headingPath || []).entries()) {
+          parent = ensureFolder(
+            parent,
+            cleanHeadingTitle(heading),
+            `heading:${index}:${heading}`,
+            `${parent.id}/h${index}:${heading}`,
+            point.order,
+          );
+        }
+        const record = {
+          path: point.id,
+          name: point.file.split('/').at(-1),
+          title: cleanHeadingTitle(point.title) || doc.title,
+          subject: doc.subject,
+          folderPath: doc.folderPath,
+          folderLabel: [cleanDocumentTitle(doc.title), ...(point.headingPath || []).map(cleanHeadingTitle)].join(' / '),
+          badge: '知识点',
+          priority: point.order,
+          order: point.order,
+          size: 0,
+          level: point.level || 0,
+          url: base + point.file,
+          isPoint: true,
+          sourceDoc: doc.source,
+          sourceTitle: cleanDocumentTitle(doc.title),
+          excerpt: point.excerpt || '',
+          headingPath: point.headingPath || [],
+        };
+        if (!documents.has(record.path)) {
+          documents.set(record.path, record);
+          parent.documents.push(record);
+        }
+      }
+    });
+
+    const tree = [...roots.values()].filter((root) => {
+      tally(root);
+      return root.count > 0;
+    });
+    return {
+      mode: 'pack',
+      tree,
+      documents,
+      total: documents.size,
+      documentCount: docs.length,
+      folders: tree.reduce((sum, subject) => sum + countFolders(subject), 0),
+      ignored: 0,
+      stats: (pack && pack.stats) || {},
+    };
+  }
+
   function filterLibrary(library, query, status = 'all') {
     const needle = String(query || '').trim().toLowerCase();
     function visit(node) {
       const docs = node.documents.filter((doc) => {
-        const matches = !needle || `${doc.title} ${doc.path}`.toLowerCase().includes(needle);
+        const matches = !needle || `${doc.title} ${doc.path} ${doc.excerpt || ''}`.toLowerCase().includes(needle);
         if (!matches) return false;
         return true;
       });
@@ -205,7 +329,9 @@
     isReviewHtml,
     cleanDocumentTitle,
     cleanFolderName,
+    cleanHeadingTitle,
     buildLibrary,
+    buildPointLibrary,
     filterLibrary,
     collectDocumentIds,
     sortDocuments,

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.3 拓展结论</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 6.3 拓展结论
+
+**拓展 1（三种定义的分工）**
+
+| 定义 | 刻画方式 | 适用 |
+| --- | --- | --- |
+| 第一定义 | 到两焦点距离之和／差 | 求轨迹、求最值 |
+| 第二定义 | 到焦点与到准线距离之比 | 求最值、极坐标 |
+| 第三定义 | 与两定点连线斜率之积 | 中点弦、共轭直径、斜率定值 |
+
+**拓展 2（第三定义与中点弦是"同一个常数"）**　
+
+$$k_{PA}\cdot k_{PB}=k_{OM}\cdot k_{AB}=-\dfrac{b^2}{a^2}$$
+
+两者都源于"平方差"结构，本质相同（见模型七）。
+
+**拓展 3（第三定义的"离心率版本"）**　由第三定义，$k_{PA}k_{PB}=-\dfrac{b^2}{a^2}=-(1-e^2)$，可知
+
+$$e^2=1+k_{PA}k_{PB}$$
+
+（椭圆时 $k_{PA}k_{PB}<0$。）
+
+**拓展 4（$\lvert k_{PA}\rvert+\lvert k_{PB}\rvert$ 的范围）**　设 $\lvert k_{PA}\rvert\cdot\lvert k_{PB}\rvert=\dfrac{b^2}{a^2}$，则
+
+$$\lvert k_{PA}\rvert+\lvert k_{PB}\rvert\geq\dfrac{2b}{a}$$
+
+当且仅当两点关于 $y$ 轴对称（即 $P$ 在短轴端点）时取等号。
+
+**证明：** 由均值不等式，$x+y\geq2\sqrt{xy}=2\sqrt{\dfrac{b^2}{a^2}}=\dfrac{2b}{a}$。证毕。
+
+> **这正是讲义题 19 的核心：** "斜率绝对值之和为 $1$" ⟹ $\dfrac{2b}{a}\leq1$ ⟹ $\dfrac{b}{a}\leq\dfrac12$ ⟹ $e=\sqrt{1-\dfrac{b^2}{a^2}}\geq\dfrac{\sqrt3}{2}$。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

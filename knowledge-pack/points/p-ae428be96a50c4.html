@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>题型二：求标准方程</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">### 题型二：求标准方程
+
+**三种常用方法：**
+
+**① 待定系数法（已知焦点的位置）：** 设出标准形式（$x$ 型或 $y$ 型），代入条件（过某点、离心率、焦距等）解方程组。
+
+**② 共渐近线/共焦点的设法：**
+
+- **已知渐近线** $y = \pm\dfrac{b}{a}x$：设双曲线为 $\dfrac{x^2}{a^2} - \dfrac{y^2}{b^2} = \lambda\ (\lambda \neq 0)$，**只需一个条件**即可定 $\lambda$，不必单独解 $a$、$b$；
+- **与已知曲线共焦点**：设 $\dfrac{x^2}{a^2 + k} \mp \dfrac{y^2}{\pm b^2 - k} = 1$，代点求 $k$。
+
+**③ 定义法（已知动点满足的几何条件）：** 判断是否符合椭圆/双曲线/抛物线的定义，直接写出 $a$、$b$、$c$。
+
+**易错点：**
+
+- **焦点位置未定时要讨论**（设 $mx^2 + ny^2 = 1$ 可避免讨论，最后看 $m$、$n$ 的大小决定焦点在哪个轴）；
+- 双曲线的 $c^2 = a^2 + b^2$（与椭圆不同，切记）；
+- 抛物线的 $p > 0$，且要注意开口方向。
+
+---
+
+**强基视角（用仿射变换快速求方程）**
+
+若已知的条件涉及"平行""中点""比值""面积比"（**不涉及角度**），可以先把曲线仿射成圆（令 $x' = x/a$、$y' = y/b$），在圆中解决问题后再换算回来。注意两条：
+
+- **面积要乘回** $ab$；
+- **角度不能直接换算**（仿射不保角），所以求斜率时必须用 $k = \dfrac{b}{a}k'$ 而不是 $k = k'$（见上面题型六的拓展：仿射变换）。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

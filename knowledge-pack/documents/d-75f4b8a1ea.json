@@ -1,0 +1,220 @@
+{
+  "id": "d-75f4b8a1ea",
+  "source": "化学/必修一/02-第2章-海水中的重要元素/第2章-海水中的重要元素——钠和氯-知识点整理.html",
+  "fileName": "第2章-海水中的重要元素——钠和氯-知识点整理.html",
+  "title": "第2章 · 海水中的重要元素——钠和氯",
+  "pageTitle": "第2章 海水中的重要元素——钠和氯",
+  "subject": "化学",
+  "folderPath": "必修一/02-第2章-海水中的重要元素",
+  "sourceModified": 1795274716942.6157,
+  "css": "styles/d-75f4b8a1ea.css",
+  "points": [
+    {
+      "id": "p-53b291763adf60",
+      "title": "2.1 钠及其化合物",
+      "level": 3,
+      "order": 0,
+      "file": "points/p-53b291763adf60.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "2.1 钠及其化合物 图 1 钠的物理性质与保存物理性质· 银白色、有金属光泽的固体· 质软（可用小刀切割）· 密度 0.97 g·cm−3，比水· 熔点低（97.8 ℃），是热和电的为什么要保存在煤油中① 钠极易与 O2 反应：4Na + O2 = 2Na2O② 钠极易与水反应：2Na + 2H2O = 2NaOH + H2↑③ 煤油不与钠反应，密度比钠小，可隔绝空气钠与氧气：条件不同，产物不同常温（表面变暗）：4Na + O2 = 2Na2O （白色固体）点燃（黄色火焰）：2Na + O2 —点燃→ Na2O2"
+    },
+    {
+      "id": "p-051f022f7cbb72",
+      "title": "2.2 氯及其化合物",
+      "level": 3,
+      "order": 1,
+      "file": "points/p-051f022f7cbb72.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "2.2 氯及其化合物 图 5 氯气的性质物理性质· 黄绿色、有刺激性气味的有毒气体· 密度比空气大（可向上排空气法收集）· 可溶于水（1 体积水溶 2 体积 · 易液化（加压液化后称「液氯」）化学性质（强氧化性）与金属：2Fe + 3Cl2 —点燃→ 与非金属：H2 + Cl2 —点燃→ 2与水：Cl2 + H2O ↔ HCl +与碱：Cl2 + 2NaOH = NaC氯水的成分与性质（新制氯水 vs 久置氯水）新制氯水：三分子（Cl2、HClO、H2O）+ 四离子（H+、Cl−、ClO−、OH−）久置氯水：光照分"
+    },
+    {
+      "id": "p-c6ce755e53260f",
+      "title": "2.3 物质的量",
+      "level": 3,
+      "order": 2,
+      "file": "points/p-c6ce755e53260f.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "2.3 物质的量 图 7 物质的量——化学计量的核心n物质的量m（质量）n = m / MM 为摩尔质量 g·mol−1N（微粒数）n = N / N_AN_A ≈ 6.02×1023 mol−1V（气体体积）n = V / V_m标准状况 V_m = 22.4 L·mol−1c（物质的量浓度）c = n / V(溶液)单位 mol·L−1使用 V_m = 22.4 L·mol−1 的两个前提：① 标准状况（0 ℃、101 kPa）② 气体切勿把「常温常压」当成标准状况；固体、液体不能套用 V_m图 7 物质的量—"
+    },
+    {
+      "id": "p-3673ac05a64e93",
+      "title": "02二、规律与结论速记",
+      "level": 2,
+      "order": 3,
+      "file": "points/p-3673ac05a64e93.html",
+      "headingPath": [],
+      "excerpt": "02二、规律与结论速记 ① 钠的「五浮熔游响红」 浮（比水轻）、熔（熔点低、放热）、游（HX2\\ce{H2}HX2​ 推动）、响（爆鸣）、红（生成碱）。 ② 钠的两个「条件反应」 条件与 OX2\\ce{O2}OX2​ 的产物常温NaX2O\\ce{Na2O}NaX2​O（白色）点燃NaX2OX2\\ce{Na2O2}NaX2​OX2​（淡黄色） ③ 三种钠盐的转化链 NaX2COX3⇌Δ或 NaOHCOX2+HX2ONaHCOX3\\ce{Na2CO3 <=>[CO2 + H2O][\\Delta 或 NaOH] NaHC"
+    },
+    {
+      "id": "p-97bd80c3f46a84",
+      "title": "易错自测",
+      "level": 3,
+      "order": 4,
+      "file": "points/p-97bd80c3f46a84.html",
+      "headingPath": [
+        "03三、易错易混清单"
+      ],
+      "excerpt": "易错自测 判断正误，并说明理由。 钠应保存在煤油中，因为钠的密度比煤油大。钠在常温下与氧气反应生成 NaX2OX2\\ce{Na2O2}NaX2​OX2​。钠与水反应时，钠浮在水面上，熔成小球，四处游动，发出嘶嘶声，溶液变红。钠与水反应的离子方程式为 2 Na+2 HX2O=2 NaX++2 OHX−+HX2↑\\ce{2Na + 2H2O = 2Na+ + 2OH- + H2 ^}2Na+2HX2​O=2NaX++2OHX−+HX2​↑。NaX2OX2\\ce{Na2O2}NaX2​OX2​ 是碱性氧化物。NaX2OX"
+    },
+    {
+      "id": "p-3e36f844506105",
+      "title": "题型 1 钠及其化合物的性质推断",
+      "level": 3,
+      "order": 5,
+      "file": "points/p-3e36f844506105.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 1 钠及其化合物的性质推断 通法：抓住「颜色」与「条件」两个线索——NaX2O\\ce{Na2O}NaX2​O 白色、NaX2OX2\\ce{Na2O2}NaX2​OX2​ 淡黄色；常温与点燃产物不同。"
+    },
+    {
+      "id": "p-6efe19c5b05c2b",
+      "title": "题型 2 氯气与氯水的性质",
+      "level": 3,
+      "order": 6,
+      "file": "points/p-6efe19c5b05c2b.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 2 氯气与氯水的性质 通法：凡涉及「漂白」「褪色」的问题，先问「是什么在起作用」——HClO\\ce{HClO}HClO。"
+    },
+    {
+      "id": "p-4b52bbf58863aa",
+      "title": "题型 3 物质的量的计算",
+      "level": 3,
+      "order": 7,
+      "file": "points/p-4b52bbf58863aa.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 3 物质的量的计算 通法：先在脑中画出「nnn 是中心」的关系图，再选对公式；多步计算时始终用 nnn 作桥梁。"
+    },
+    {
+      "id": "p-07a74d395e3e01",
+      "title": "题型 4 配制溶液的误差分析",
+      "level": 3,
+      "order": 8,
+      "file": "points/p-07a74d395e3e01.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 4 配制溶液的误差分析 通法：把每个操作翻译成「nnn 变了吗？VVV 变了吗？」，套 c=n/Vc = n/Vc=n/V 判断。"
+    },
+    {
+      "id": "p-4ef379b5951f2c",
+      "title": "题型 5 阿伏加德罗常数正误判断",
+      "level": 3,
+      "order": 9,
+      "file": "points/p-4ef379b5951f2c.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 5 阿伏加德罗常数正误判断 通法：三步排查——① 状态是否为气体？② 条件是否标准状况？③ 微粒种类是否说清？"
+    },
+    {
+      "id": "p-96b5add02b5b26",
+      "title": "表 1 钠及其化合物速查",
+      "level": 3,
+      "order": 10,
+      "file": "points/p-96b5add02b5b26.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 1 钠及其化合物速查 物质颜色关键反应Na\\ce{Na}Na银白色2 Na+2 HX2O=2 NaOH+HX2↑\\ce{2Na + 2H2O = 2NaOH + H2 ^}2Na+2HX2​O=2NaOH+HX2​↑NaX2O\\ce{Na2O}NaX2​O白色NaX2O+HX2O=2 NaOH\\ce{Na2O + H2O = 2NaOH}NaX2​O+HX2​O=2NaOHNaX2OX2\\ce{Na2O2}NaX2​OX2​淡黄色2 NaX2OX2+2 HX2O=4 NaOH+OX2↑\\ce{2Na2O2 + "
+    },
+    {
+      "id": "p-bc85d756ef9bdd",
+      "title": "表 2 钠与水反应现象速查",
+      "level": 3,
+      "order": 11,
+      "file": "points/p-bc85d756ef9bdd.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 2 钠与水反应现象速查 字现象原因浮浮在水面密度比水小熔熔成小球反应放热、熔点低游四处游动HX2\\ce{H2}HX2​ 推动响嘶嘶声生成 HX2\\ce{H2}HX2​红溶液变红生成 NaOH\\ce{NaOH}NaOH"
+    },
+    {
+      "id": "p-f15044a6be7de1",
+      "title": "表 3 氯及其化合物速查",
+      "level": 3,
+      "order": 12,
+      "file": "points/p-f15044a6be7de1.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 3 氯及其化合物速查 物质颜色状态关键性质ClX2\\ce{Cl2}ClX2​黄绿色气体强氧化性，有毒新制氯水浅黄绿色含 ClX2\\ce{Cl2}ClX2​、HClO\\ce{HClO}HClO、HCl\\ce{HCl}HCl，有漂白性久置氯水无色只剩稀盐酸，无漂白性HClO\\ce{HClO}HClO—弱酸、强氧化性、不稳定NaClO\\ce{NaClO}NaClO—漂白液的有效成分Ca(ClO)X2\\ce{Ca(ClO)2}Ca(ClO)X2​—漂白粉的有效成分"
+    },
+    {
+      "id": "p-672c4559ae5e98",
+      "title": "表 4 三种漂白剂对比",
+      "level": 3,
+      "order": 13,
+      "file": "points/p-672c4559ae5e98.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 4 三种漂白剂对比 漂白剂原理品红褪色后加热SOX2\\ce{SO2}SOX2​化合漂白恢复红色ClX2\\ce{Cl2}ClX2​ / HClO\\ce{HClO}HClO氧化漂白不恢复活性炭吸附漂白不恢复"
+    },
+    {
+      "id": "p-7ef921c87e7a65",
+      "title": "表 5 物质的量四公式速查",
+      "level": 3,
+      "order": 14,
+      "file": "points/p-7ef921c87e7a65.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 5 物质的量四公式速查 已知量公式适用条件质量 mmmn=m/Mn = m/Mn=m/M一切物质微粒数 NNNn=N/NAn = N/N_An=N/NA​一切物质气体体积 VVVn=V/Vmn = V/V_mn=V/Vm​标准状况下的气体溶液浓度 cccn=cVn = cVn=cVVVV 为溶液体积"
+    },
+    {
+      "id": "p-d11b73ff75b47e",
+      "title": "表 6 常用常数速查",
+      "level": 3,
+      "order": 15,
+      "file": "points/p-d11b73ff75b47e.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 6 常用常数速查 常数数值阿伏加德罗常数 NAN_ANA​6.02×1023 mol−16.02 \\times 10^{23}\\ \\text{mol}^{-1}6.02×1023 mol−1气体摩尔体积 VmV_mVm​（标况）22.4 L⋅mol−122.4\\ \\text{L}\\cdot\\text{mol}^{-1}22.4 L⋅mol−1标准状况0 ∘C0\\ ^\\circ\\text{C}0 ∘C、101 kPa101\\ \\text{kPa}101 kPa常温常压约 25 ∘C25\\ ^\\circ\\text{"
+    },
+    {
+      "id": "p-c3ef904e2011bb",
+      "title": "表 7 溶液配制误差速查",
+      "level": 3,
+      "order": 16,
+      "file": "points/p-c3ef904e2011bb.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 7 溶液配制误差速查 操作nnnVVV结果定容俯视—偏小偏高定容仰视—偏大偏低未洗涤烧杯玻璃棒偏小—偏低液体溅出偏小—偏低未冷却就定容—偏小偏高砝码生锈偏大—偏高容量瓶原有蒸馏水——无影响"
+    },
+    {
+      "id": "p-2b2c3d1b7de35e",
+      "title": "表 8 考前 30 秒自查",
+      "level": 3,
+      "order": 17,
+      "file": "points/p-2b2c3d1b7de35e.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 8 考前 30 秒自查 [ ] 钠与水反应的离子方程式里，钠写的是 Na\\ce{Na}Na 还是 NaX+\\ce{Na+}NaX+？[ ] NaX2OX2\\ce{Na2O2}NaX2​OX2​ 是不是碱性氧化物？（不是）[ ] NaX2OX2\\ce{Na2O2}NaX2​OX2​ 中氧是几价？（−1-1−1 价）[ ] 干燥氯气有漂白性吗？（没有）[ ] 漂白粉的有效成分写对了吗？（Ca(ClO)X2\\ce{Ca(ClO)2}Ca(ClO)X2​）[ ] 用 V/22.4V/22.4V/22.4 时，检查了「气"
+    },
+    {
+      "id": "p-dc310b32eff283",
+      "title": "原页对照（深圳真题补充）",
+      "level": 3,
+      "order": 18,
+      "file": "points/p-dc310b32eff283.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "原页对照（深圳真题补充） 以下为对应真题的学而思原页（深圳各校高一/高二期末），题目已重写在上方，原页供对照排版。 原页 101 原页 102 原页 103"
+    }
+  ]
+}

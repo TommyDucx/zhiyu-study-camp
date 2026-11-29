@@ -35,6 +35,8 @@ const ICONS = {
   frame: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M20 4l-2 2M6 18l-2 2"/>',
   feather: '<path d="M20 4c-7-2-14 4-14 10 0 3 2 5 5 5 7 0 10-9 9-15z"/><path d="M3 21L16 8M8 16h7M11 12V7"/>',
   refresh: '<path d="M20 6v5h-5M4 18v-5h5"/><path d="M6.1 9a7 7 0 0111.4-2.2L20 11M4 13l2.5 4.2A7 7 0 0017.9 15"/>',
+  expand: '<path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"/>',
+  compress: '<path d="M3 8h5V3M21 8h-5V3M16 21v-5h5M8 21v-5H3"/>',
   network: '<circle cx="5" cy="12" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M7 11l9.5-4M7 13l9.5 4"/>',
 };
 
@@ -86,11 +88,16 @@ let graphAfterImport = false;
 let graphTrail = [];
 let activeDocument = null;
 let activeDocumentUrl = null;
-let activeDocumentCompleted = false;
 let activeReaderToken = null;
 let readerTimer = null;
-let readerStartedAt = 0;
-let readerPeak = 0;
+
+const QUIZ_ROUNDS = 5;
+const QUIZ_SUBJECTS = Object.keys(SUBJECTS);
+let quizRound = 0;
+let quizScore = 0;
+let quizBest = 0;
+let quizDeck = [];
+let quizToken = 0;
 
 function save() {
   if (!store.saveProgress(currentUser, state)) {
@@ -99,26 +106,21 @@ function save() {
 }
 
 function formatDate(iso) {
-  if (!iso) return '尚未读完';
+  if (!iso) return '尚未掌握';
   const date = new Date(iso);
-  if (Number.isNaN(date.getTime())) return '尚未读完';
+  if (Number.isNaN(date.getTime())) return '尚未掌握';
   if (iso.slice(0, 10) === today()) {
     return `今天 ${String(date.getHours()).padStart(2, '0')}:${String(date.getMinutes()).padStart(2, '0')}`;
   }
   return `${date.getMonth() + 1}月${date.getDate()}日`;
 }
 
-function humanSize(bytes) {
-  if (!bytes) return '';
-  return bytes > 1048576 ? `${(bytes / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1024))} KB`;
-}
-
 function metrics() {
   return engine.metrics(state);
 }
 
-function readCount() {
-  return engine.metrics(state).uniqueDocuments;
+function masteredCount() {
+  return engine.metrics(state).masteredPoints;
 }
 
 function toast(title, text = '', type = '') {
@@ -236,6 +238,29 @@ function setLibrarySource(title, status, mode) {
   hydrateIcons($('#pick-library'));
 }
 
+function activatePack(pack, basePath = 'knowledge-pack/') {
+  const built = ZYLibrary.buildPointLibrary(pack, basePath);
+  if (!built.total) return false;
+  library.tree = built.tree;
+  library.documents = built.documents;
+  library.total = built.total;
+  library.documentCount = built.documentCount || 0;
+  library.ignored = 0;
+  library.source = 'pack';
+  library.sourceName = '知屿完整知识点库';
+  librarySubject = '全部';
+  graphTrail = [];
+  expandedNodes = new Set(built.tree.map((subject) => subject.id));
+  setLibrarySource(
+    `知屿知识点库 · ${library.documentCount} 篇`,
+    `${built.total} 个知识点`,
+    'connected',
+  );
+  $('#nav-library-count').textContent = String(built.total);
+  startQuiz();
+  return true;
+}
+
 function indexRecords(records, sourceName, mode = 'session') {
   const built = ZYLibrary.buildLibrary(records, ZYData.REVIEW_SUBJECTS);
   if (!built.total) {
@@ -245,7 +270,9 @@ function indexRecords(records, sourceName, mode = 'session') {
   library.tree = built.tree;
   library.documents = built.documents;
   library.total = built.total;
+  library.documentCount = built.total;
   library.ignored = built.ignored;
+  library.mode = 'raw';
   library.sourceName = sourceName || '本机复习资料';
   librarySubject = '全部';
   expandedNodes = new Set(built.tree.map((subject) => subject.id));
@@ -256,11 +283,12 @@ function indexRecords(records, sourceName, mode = 'session') {
   $('#nav-library-count').textContent = String(built.total);
   renderLibrary();
   renderAll();
+  startQuiz();
   if (graphAfterImport) {
     graphAfterImport = false;
     openGraph({ reset: true });
   }
-  toast('复习目录已建立', `已载入 ${built.total} 篇资料。只有从头读到尾才会记为读完。`);
+  toast('复习目录已建立', `已载入 ${built.total} 篇原文。拖入完整知识点包后才可按最小知识点掌握。`);
   return true;
 }
 
@@ -332,17 +360,11 @@ function importFolderFiles(fileList) {
   $('#library-folder-input').value = '';
 }
 
-function treeProgressMap() {
-  const map = {};
-  Object.entries(state.documents).forEach(([path, entry]) => { map[path] = entry; });
-  return map;
-}
-
 function filterTreeByStatus(tree, status) {
   function visit(node) {
     const documents = node.documents.filter((doc) => {
-      const read = Number(state.documents[doc.path]?.reads) > 0;
-      return status === 'read' ? read : !read;
+      const mastered = Boolean(state.points[doc.path]);
+      return status === 'mastered' ? mastered : !mastered;
     });
     const children = node.children.map(visit).filter(Boolean);
     if (!documents.length && !children.length) return null;
@@ -376,25 +398,29 @@ function renderLibrary() {
   const query = $('#library-search')?.value || '';
   const status = $('#read-filter')?.value || 'all';
   if (!library.total) {
-    $('#library-count').textContent = '0 篇';
-    $('#library-progress-label').textContent = '0 已读完';
+    $('#library-count').textContent = '0 个知识点';
+    $('#library-progress-label').textContent = '0 已掌握';
     return;
   }
   let tree = query ? ZYLibrary.filterLibrary(library, query).tree : library.tree;
   if (librarySubject !== '全部') tree = tree.filter((subject) => subject.name === librarySubject);
   if (status !== 'all') tree = filterTreeByStatus(tree, status);
   const totalVisible = tree.reduce((sum, subject) => sum + subject.count, 0);
-  $('#library-count').textContent = `${totalVisible} 篇`;
-  $('#library-progress-label').textContent = `${readCount()} 已读完`;
+  $('#library-count').textContent = `${totalVisible} 个知识点`;
+  $('#library-progress-label').textContent = `${masteredCount()} 已掌握`;
   const shouldOpenAll = Boolean(query);
   function renderNode(node, depth) {
     if (node.type === 'folder' || node.type === 'subject') {
       const nodeOpen = shouldOpenAll || expandedNodes.has(node.id);
       const documents = node.documents.map((doc) => {
-        const entry = state.documents[doc.path];
-        const isRead = Number(entry?.reads) > 0;
+        const isPoint = Boolean(doc.isPoint);
+        const mastered = isPoint && Boolean(state.points[doc.path]);
         const isCurrent = activeDocument?.path === doc.path;
-        return `<button class="tree-doc ${isCurrent ? 'current' : ''}" data-doc-path="${esc(doc.path)}" style="--depth:${depth + 1}" title="${esc(doc.title)} · ${doc.badge}${entry?.reads ? ` · 已读 ${entry.reads} 次` : ''}"><span class="doc-dot ${isRead ? 'read' : ''}"></span><span class="tree-doc-title">${esc(doc.title)}</span><span class="tree-doc-badge">${esc(doc.badge)}</span></button>`;
+        const masterButton = isPoint
+          ? `<button class="point-master ${mastered ? 'mastered' : ''}" data-master-path="${esc(doc.path)}" ${mastered ? 'disabled' : ''} aria-label="${mastered ? '已经掌握' : '标记掌握'}" title="${mastered ? '已掌握' : '标记为已掌握 · +10 XP +3 叶币'}">${icon('check')}</button>`
+          : '';
+        const stateText = isPoint ? (mastered ? ' · 已掌握' : ' · 待掌握') : '';
+        return `<div class="tree-doc-row"><button class="tree-doc ${isCurrent ? 'current' : ''}" data-doc-path="${esc(doc.path)}" style="--depth:${depth + 1}" title="${esc(doc.title)}${stateText}"><span class="doc-dot ${mastered ? 'read' : ''}"></span><span class="tree-doc-title">${esc(doc.title)}</span><span class="tree-doc-badge">${esc(doc.badge)}</span></button>${masterButton}</div>`;
       }).join('');
       const children = node.children.map((child) => renderNode(child, depth + 1)).join('');
       return `<details class="tree-group" data-node-id="${esc(node.id)}" ${nodeOpen ? 'open' : ''}><summary class="tree-group-summary" style="--depth:${depth}"><span class="tree-caret"></span><span class="tree-folder-icon"></span><span class="tree-group-name">${esc(node.name)}</span><span class="tree-group-count">${node.count}</span></summary><div class="tree-docs">${documents}${children}</div></details>`;
@@ -402,7 +428,7 @@ function renderLibrary() {
     return '';
   }
   const html = tree.map((subject) => renderNode(subject, 0)).join('');
-  $('#library-tree').innerHTML = html || `<div class="library-empty-tree"><strong>没有符合条件的篇目</strong><p>换一个关键词，或把筛选切回“全部篇目”。</p></div>`;
+  $('#library-tree').innerHTML = html || `<div class="library-empty-tree"><strong>没有符合条件的知识点</strong><p>换一个关键词，或把筛选切回“全部知识点”。</p></div>`;
 }
 
 function findDocument(path) {
@@ -471,8 +497,8 @@ function renderGraph() {
   const nodeColor = node.type === 'subject' ? (SUBJECTS[node.name] || '#ffc107') : (SUBJECTS[nodeSubject] || '#ffc107');
   $('#graph-level-title').textContent = node.type === 'root' ? '复习总目录' : node.name;
   $('#graph-level-copy').textContent = node.type === 'root'
-    ? `五个学科 · ${library.total} 篇完整资料 · ${library.tree.length} 个根分支`
-    : `${children.length} 个分支 · 共 ${node.count} 篇资料`;
+    ? `五个学科 · ${library.total} 个知识点 · ${library.tree.length} 个根分支`
+    : `${children.length} 个分支 · 共 ${node.count} 个知识点`;
   $('#graph-back').disabled = graphTrail.length === 0;
   $('#graph-back').style.opacity = graphTrail.length ? '1' : '.35';
 
@@ -480,39 +506,43 @@ function renderGraph() {
   $('#graph-breadcrumb').innerHTML = crumbItems.map((item, index) => `${index ? '<span class="graph-crumb-sep">/</span>' : ''}<button class="graph-crumb ${index === crumbItems.length - 1 ? 'current' : ''}" data-graph-depth="${item.depth}">${esc(item.name)}</button>`).join('');
 
   const count = children.length;
-  const positions = count > 6
-    ? children.map((child, index) => {
-      const leftCount = Math.ceil(count / 2);
-      const left = index < leftCount;
-      const row = left ? index : index - leftCount;
-      const rows = left ? leftCount : count - leftCount;
-      return { x: left ? 16 : 84, y: 10 + ((row + 0.5) / rows) * 80 };
-    })
-    : children.map((child, index) => {
-      const angle = (-90 + index * (360 / Math.max(1, count))) * Math.PI / 180;
-      return {
-        x: 50 + Math.cos(angle) * 36,
-        y: 50 + Math.sin(angle) * 35,
-      };
-    });
-  $('#graph-links').innerHTML = positions.map((point, index) => {
+  const dense = count > 12;
+  const graphCanvas = $('#graph-canvas');
+  graphCanvas.classList.toggle('dense', dense);
+  const positions = dense
+    ? children.map(() => ({ x: 50, y: 50 }))
+    : count > 6
+      ? children.map((child, index) => {
+        const leftCount = Math.ceil(count / 2);
+        const left = index < leftCount;
+        const row = left ? index : index - leftCount;
+        const rows = left ? leftCount : count - leftCount;
+        return { x: left ? 16 : 84, y: 10 + ((row + 0.5) / rows) * 80 };
+      })
+      : children.map((child, index) => {
+        const angle = (-90 + index * (360 / Math.max(1, count))) * Math.PI / 180;
+        return {
+          x: 50 + Math.cos(angle) * 36,
+          y: 50 + Math.sin(angle) * 35,
+        };
+      });
+  $('#graph-links').innerHTML = dense ? '' : positions.map((point, index) => {
     const color = children[index].type === 'subject' ? SUBJECTS[children[index].name] : nodeColor;
     return `<line x1="50" y1="50" x2="${point.x.toFixed(2)}" y2="${point.y.toFixed(2)}" style="--line-color:${color}"/>`;
   }).join('');
 
-  const center = `<div class="graph-center" style="left:50%;top:50%;--node-color:${nodeColor}"><span class="graph-center-kicker">${node.type === 'root' ? 'CAMP MAP / 五科总览' : node.type === 'subject' ? 'SUBJECT / 学科' : 'BRANCH / 分支'}</span><strong>${esc(node.name)}</strong><small>${node.count} 篇资料</small></div>`;
+  const center = `<div class="graph-center" style="left:50%;top:50%;--node-color:${nodeColor}"><span class="graph-center-kicker">${node.type === 'root' ? 'CAMP MAP / 五科总览' : node.type === 'subject' ? 'SUBJECT / 学科' : 'BRANCH / 分支'}</span><strong>${esc(node.name)}</strong><small>${node.count} 个知识点</small></div>`;
   const nodes = children.map((child, index) => {
     const point = positions[index];
     const color = child.type === 'subject' ? (SUBJECTS[child.name] || '#ffc107') : (SUBJECTS[child.subject || nodeSubject] || nodeColor);
     if (child.type === 'doc') {
-      const entry = state.documents[child.path];
-      const reads = Number(entry?.reads) || 0;
-      return `<button class="graph-node doc ${reads ? 'read' : ''}" data-doc-path="${esc(child.path)}" style="left:${point.x.toFixed(2)}%;top:${point.y.toFixed(2)}%;--node-color:${color}" title="${esc(child.title)} · ${child.badge}"><span class="graph-node-badge">${esc(child.badge)}</span><span class="graph-node-kicker">${reads ? `已通读 ${reads} 次` : '完整资料'}</span><strong>${esc(child.title)}</strong><small>${humanSize(child.size) || 'HTML'} · 打开全文</small></button>`;
+      const mastered = Boolean(state.points[child.path]);
+      return `<button class="graph-node doc ${mastered ? 'read' : ''}" data-doc-path="${esc(child.path)}" style="left:${point.x.toFixed(2)}%;top:${point.y.toFixed(2)}%;--node-color:${color}" title="${esc(child.title)} · ${mastered ? '已掌握' : '待掌握'}"><span class="graph-node-badge">${mastered ? '已掌握' : '+10'}</span><span class="graph-node-kicker">${mastered ? '已经掌握' : '知识点'}</span><strong>${esc(child.title)}</strong><small>${mastered ? '已收入知识星图' : '打开这一节 · 可掌握'}</small></button>`;
     }
     const detail = child.children.length
-      ? `${child.children.length} 个子分支 · ${child.documents.length} 篇直属`
-      : `${child.documents.length} 篇资料`;
-    return `<button class="graph-node" data-graph-node="${esc(child.id)}" style="left:${point.x.toFixed(2)}%;top:${point.y.toFixed(2)}%;--node-color:${color}" title="${esc(child.name)} · ${child.count} 篇"><span class="graph-node-badge">${child.count} 篇</span><span class="graph-node-kicker">${child.type === 'subject' ? '学科分支' : '目录分支'}</span><strong>${esc(child.name)}</strong><small>${detail} · 点击进入</small></button>`;
+      ? `${child.children.length} 个子分支 · ${child.documents.length} 个直属知识点`
+      : `${child.documents.length} 个知识点`;
+    return `<button class="graph-node" data-graph-node="${esc(child.id)}" style="left:${point.x.toFixed(2)}%;top:${point.y.toFixed(2)}%;--node-color:${color}" title="${esc(child.name)} · ${child.count} 个知识点"><span class="graph-node-badge">${child.count} 点</span><span class="graph-node-kicker">${child.type === 'subject' ? '学科分支' : '目录分支'}</span><strong>${esc(child.name)}</strong><small>${detail} · 点击进入</small></button>`;
   }).join('');
   $('#graph-canvas').innerHTML = center + nodes + (children.length ? '' : '<div class="graph-node-empty">这一层已经没有更多分支。</div>');
   const stage = $('#graph-stage');
@@ -538,22 +568,16 @@ async function openDocument(path) {
     toggle.innerHTML = icon('network') + '星图';
   }
   const doc = findDocument(path);
-  if (!doc) {
-    toast('没有找到这篇资料', '请重新连接资料库后再试。');
-    return;
-  }
-  if (!doc.file && !doc.handle) {
-    toast('资料文件不可用', '请重新连接资料库，或重新选择文件夹。');
+  if (!doc || (!doc.isPoint && !doc.file && !doc.handle && !doc.url)) {
+    toast('没有找到这个知识点', '请重新连接资料库后再试。');
     return;
   }
   stopReaderTracking();
   if (activeDocumentUrl) URL.revokeObjectURL(activeDocumentUrl);
   activeDocumentUrl = null;
   activeDocument = doc;
-  activeDocumentCompleted = false;
-  activeReaderToken = globalThis.crypto?.randomUUID ? crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
-  readerPeak = 0;
-  const opened = engine.openDocument(state, {
+  activeReaderToken = doc.isPoint ? null : (globalThis.crypto?.randomUUID ? crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`);
+  engine.openDocument(state, {
     documentId: doc.path,
     title: doc.title,
     subject: doc.subject,
@@ -562,52 +586,94 @@ async function openDocument(path) {
   save();
   $('#reader-empty').classList.add('hidden');
   $('#reader-active').classList.remove('hidden');
+  $('#reader-active').classList.toggle('point-mode', Boolean(doc.isPoint));
   $('.library-shell').classList.add('reading');
   $('#page-library').classList.add('reader-mode');
-  $('#reader-breadcrumb').textContent = `${doc.subject}${doc.folderLabel ? ' / ' + doc.folderLabel : ''}`;
+  const crumbParts = doc.isPoint
+    ? [doc.subject, doc.sourceTitle, ...(doc.headingPath || [])]
+    : [doc.subject, doc.folderLabel].filter(Boolean);
+  $('#reader-breadcrumb').textContent = crumbParts.filter(Boolean).join(' / ');
   $('#reader-title').textContent = doc.title;
-  const previousReads = Number(state.documents[doc.path]?.reads) || 0;
-  $('#reader-read-count').textContent = previousReads ? `已通读 ${previousReads} 次` : '未读完';
-  $('#reader-read-count').classList.toggle('done', previousReads > 0);
   $('#reader-progress-fill').style.width = '0%';
-  $('#reader-progress-text').textContent = '…';
-  $('#reader-hint').textContent = '正在载入完整原文…';
+  $('#reader-progress-text').textContent = doc.isPoint ? '知识点' : '…';
+  $('#reader-hint').textContent = doc.isPoint
+    ? '阅读这一节，然后点击右上角「掌握」领取这个知识点的奖励。'
+    : '正在载入原文…';
   $('#reader-hint').classList.remove('done');
   $('#reader-blocked').classList.add('hidden');
+  updateReaderMasterButton();
   renderLibrary();
 
+  const frame = $('#reader-frame');
+  if (doc.isPoint) {
+    frame.onload = null;
+    frame.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+    frame.src = doc.url;
+    return;
+  }
+
+  frame.setAttribute('sandbox', 'allow-scripts allow-forms allow-popups allow-modals');
   try {
     const source = await ZYContentSource.readHtml(doc, { token: activeReaderToken });
     activeDocumentUrl = source.url;
-    const frame = $('#reader-frame');
     frame.onload = () => {
-      readerStartedAt = Date.now();
-      const reads = Number(state.documents[doc.path]?.reads) || 0;
-      $('#reader-hint').textContent = reads
-        ? '重读会累计通读次数，但同一篇不会重复发放首次奖励。'
-        : '从原文顶部开始，滚动到最后会自动记为读完。';
+      $('#reader-hint').textContent = '滚动只会更新阅读位置，不再发放奖励；知识点奖励请在知识点库中完成。';
       $('#reader-progress-text').textContent = '0%';
       startReaderWatchdog();
     };
     frame.src = source.url;
-    opened.effects.length && applyEffects(opened);
   } catch (error) {
     $('#reader-blocked').classList.remove('hidden');
     toast('无法打开资料', error.message || '请重新连接资料库。');
   }
 }
 
+function updateReaderMasterButton() {
+  const button = $('#reader-master');
+  const point = activeDocument;
+  const isPoint = Boolean(point && point.isPoint);
+  button.classList.toggle('hidden', !isPoint);
+  $('#reader-read-count').style.display = isPoint ? '' : 'none';
+  if (!isPoint) return;
+  const mastered = Boolean(state.points[point.path]);
+  button.disabled = mastered;
+  button.classList.toggle('mastered', mastered);
+  button.innerHTML = `${icon(mastered ? 'check' : 'spark')}<span>${mastered ? '已掌握' : '掌握 · +10 XP'}</span>`;
+  $('#reader-read-count').textContent = mastered ? '已掌握' : '待掌握';
+  $('#reader-read-count').classList.toggle('done', mastered);
+}
+
+function masterPointByPath(path) {
+  const point = findDocument(path);
+  if (!point || !point.isPoint) return;
+  const result = engine.masterPoint(state, {
+    pointId: point.path,
+    documentPath: point.sourceDoc || '',
+    headingId: point.path.split('#').at(-1) || point.path,
+    title: point.title,
+    subject: point.subject,
+    at: new Date(),
+  });
+  if (result.ok) {
+    applyEffects(result);
+    updateReaderMasterButton();
+    if (activeDocument?.path === point.path) celebrate();
+  } else {
+    applyEffects(result, { render: false });
+  }
+}
+
 function startReaderWatchdog() {
   if (readerTimer) clearTimeout(readerTimer);
   readerTimer = setTimeout(() => {
-    if (!activeDocument || activeDocumentCompleted) return;
+    if (!activeDocument || activeDocument.isPoint) return;
     $('#reader-blocked').classList.remove('hidden');
-    $('#reader-hint').textContent = '没有收到滚动进度。请确认资料页面允许脚本运行。';
+    $('#reader-hint').textContent = '没有收到滚动位置。这份原文可能阻止了脚本运行。';
   }, 4500);
 }
 
 function handleReaderMessage(event) {
-  if (!activeDocument || activeDocumentCompleted) return;
+  if (!activeDocument || activeDocument.isPoint) return;
   if (event.source !== $('#reader-frame').contentWindow) return;
   const payload = event.data;
   if (!payload || payload.source !== 'zhiyu-reader' || payload.type !== 'progress') return;
@@ -619,14 +685,8 @@ function handleReaderMessage(event) {
   $('#reader-blocked').classList.add('hidden');
   const ratio = Math.max(0, Math.min(1, Number(payload.ratio) || 0));
   const percent = Math.round(ratio * 100);
-  readerPeak = Math.max(readerPeak, percent);
   $('#reader-progress-fill').style.width = `${percent}%`;
   $('#reader-progress-text').textContent = `${percent}%`;
-  const noScrollRequired = payload.canScroll === false;
-  const waitedEnough = Date.now() - readerStartedAt > (noScrollRequired ? 2800 : 900);
-  if (waitedEnough && (ratio >= 0.985 || readerPeak >= 99)) {
-    completeActiveDocument();
-  }
 }
 
 function stopReaderTracking() {
@@ -634,38 +694,18 @@ function stopReaderTracking() {
   readerTimer = null;
 }
 
-function completeActiveDocument() {
-  if (!activeDocument || activeDocumentCompleted) return;
-  activeDocumentCompleted = true;
-  stopReaderTracking();
-  $('#reader-progress-fill').style.width = '100%';
-  $('#reader-progress-text').textContent = '100%';
-  $('#reader-hint').textContent = '已从顶部读到最后，本次通读已记录。';
-  $('#reader-hint').classList.add('done');
-  const result = engine.completeDocument(state, {
-    documentId: activeDocument.path,
-    title: activeDocument.title,
-    subject: activeDocument.subject,
-    at: new Date(),
-  });
-  applyEffects(result);
-  const reads = Number(state.documents[activeDocument.path]?.reads) || 1;
-  $('#reader-read-count').textContent = `已通读 ${reads} 次`;
-  $('#reader-read-count').classList.add('done');
-  renderLibrary();
-  celebrate();
-}
-
 function closeReader() {
+  exitReaderFullscreen();
   stopReaderTracking();
   if (activeDocumentUrl) URL.revokeObjectURL(activeDocumentUrl);
   activeDocumentUrl = null;
   activeDocument = null;
-  activeDocumentCompleted = false;
   activeReaderToken = null;
   $('#reader-frame').onload = null;
   $('#reader-frame').src = 'about:blank';
   $('#reader-active').classList.add('hidden');
+  $('#reader-active').classList.remove('point-mode');
+  $('#reader-master').classList.add('hidden');
   $('#reader-empty').classList.remove('hidden');
   $('.library-shell').classList.remove('reading');
   $('#page-library').classList.remove('reader-mode');
@@ -680,12 +720,65 @@ function randomDocument() {
     chooseLibrary();
     return;
   }
-  const unread = [...library.documents.values()].filter((doc) => !(Number(state.documents[doc.path]?.reads) > 0));
-  const pool = unread.length ? unread : [...library.documents.values()];
+  const unmastered = [...library.documents.values()].filter((doc) => !state.points[doc.path]);
+  const pool = unmastered.length ? unmastered : [...library.documents.values()];
   const doc = pool[Math.floor(Math.random() * pool.length)];
   goPage('library');
   openDocument(doc.path);
 }
+
+function activeFullscreenElement() {
+  return document.fullscreenElement || document.webkitFullscreenElement || null;
+}
+
+function isReaderFullscreen() {
+  const panel = $('#reader-panel');
+  return panel.classList.contains('reader-faux-fullscreen') || activeFullscreenElement() === panel;
+}
+
+function updateFullscreenButton() {
+  const button = $('#reader-fullscreen');
+  const active = isReaderFullscreen();
+  button.innerHTML = icon(active ? 'compress' : 'expand');
+  button.title = active ? '退出全屏' : '全屏阅读';
+  button.setAttribute('aria-label', active ? '退出全屏' : '全屏阅读');
+  button.classList.toggle('active', active);
+}
+
+function exitReaderFullscreen() {
+  const panel = $('#reader-panel');
+  panel.classList.remove('reader-faux-fullscreen');
+  document.body.classList.remove('reader-faux-open');
+  const element = activeFullscreenElement();
+  if (element === panel) {
+    const exit = document.exitFullscreen || document.webkitExitFullscreen;
+    if (exit) Promise.resolve(exit.call(document)).catch(() => {});
+  }
+  updateFullscreenButton();
+}
+
+async function toggleReaderFullscreen() {
+  if (!activeDocument) return;
+  const panel = $('#reader-panel');
+  if (isReaderFullscreen()) {
+    exitReaderFullscreen();
+    return;
+  }
+  const request = panel.requestFullscreen || panel.webkitRequestFullscreen;
+  if (request) {
+    try {
+      await request.call(panel);
+      updateFullscreenButton();
+      return;
+    } catch (error) {
+      // Some embedded browsers deny the Fullscreen API; use an in-page fallback.
+    }
+  }
+  panel.classList.add('reader-faux-fullscreen');
+  document.body.classList.add('reader-faux-open');
+  updateFullscreenButton();
+}
+
 
 /* ── Auth ─────────────────────────────────────────────────────────────── */
 
@@ -834,7 +927,7 @@ function importData(file) {
 }
 
 function resetCurrent() {
-  confirmAction('清空当前学习进度', '这会删除当前账号或访客的全部通读、打卡、经验、兑换与成就记录，且无法撤销。请先导出备份。', '确认清空', () => {
+  confirmAction('清空当前学习进度', '这会删除当前账号或访客的全部掌握记录、打卡、经验、兑换与成就，且无法撤销。请先导出备份。', '确认清空', () => {
     const name = currentUser ? accounts.find((account) => account.id === currentUser)?.username : '本机访客';
     state = engine.defaultState(name);
     completeActions();
@@ -871,10 +964,10 @@ function renderHUD() {
   const total = library.total || 0;
   $('#hud-level').textContent = 'LV.' + lv.level;
   $('#hud-hp').textContent = Math.min(snapshot.streak, 7) + '/7';
-  $('#hud-ap').textContent = total ? `${snapshot.uniqueDocuments}/${total}` : `${snapshot.uniqueDocuments}/—`;
+  $('#hud-ap').textContent = total ? `${snapshot.masteredPoints}/${total}` : `${snapshot.masteredPoints}/—`;
   $('#hud-xp').textContent = Math.round(lv.percent) + '%';
   $('#hud-hp-fill').style.width = Math.min(100, snapshot.streak / 7 * 100) + '%';
-  $('#hud-ap-fill').style.width = total ? snapshot.uniqueDocuments / total * 100 + '%' : '0%';
+  $('#hud-ap-fill').style.width = total ? snapshot.masteredPoints / total * 100 + '%' : '0%';
   $('#hud-xp-fill').style.width = lv.percent + '%';
 }
 
@@ -882,40 +975,115 @@ function renderQuests() {
   const quests = engine.quests(state);
   const items = [
     { name: '今日打卡', sub: '为坚持盖章', done: quests.checkin, reward: '20 XP / 10 叶币' },
-    { name: '精读一篇', sub: `今日已读完 ${Math.min(quests.reads, 1)} / 1 篇`, done: quests.readOne, reward: '30 XP / 10 叶币' },
-    { name: '再读一篇', sub: `今日已读完 ${Math.min(quests.reads, 2)} / 2 篇`, done: quests.readTwo, reward: '25 XP / 8 叶币' },
+    { name: '掌握三个知识点', sub: `今日已掌握 ${Math.min(quests.points, 3)} / 3 个`, done: quests.three, reward: '30 XP / 10 叶币' },
+    { name: '掌握六个知识点', sub: `今日已掌握 ${Math.min(quests.points, 6)} / 6 个`, done: quests.six, reward: '25 XP / 8 叶币' },
   ];
   $('#quest-list').innerHTML = items.map((quest) => `<div class="quest ${quest.done ? 'done' : ''}"><div class="quest-check">${quest.done ? icon('check') : ''}</div><div class="quest-name">${quest.name}<span>${quest.sub}</span></div><div class="quest-reward">${quest.done ? '已入账' : quest.reward}</div></div>`).join('');
   $('#plan-status').textContent = quests.progress + ' / 3 完成';
   $('#daily-hint').textContent = quests.progress === 3
     ? '今日航线已全部完成，营地因你更明亮。'
     : quests.progress === 0
-      ? '从目录里选一篇完整资料，慢慢读到底。'
-      : `已经完成 ${quests.progress} 项，再读完一篇就很好。`;
+      ? '从目录里挑一个知识点，读完后点击「掌握」。'
+      : `已经完成 ${quests.progress} 项，再掌握几个知识点就很好。`;
 }
 
 function renderRecent() {
-  const recent = Object.entries(state.documents)
-    .filter(([, entry]) => entry.lastRead || entry.lastOpen)
-    .sort(([, a], [, b]) => new Date(b.lastRead || b.lastOpen) - new Date(a.lastRead || a.lastOpen))
+  const recent = Object.entries(state.points)
+    .sort(([, a], [, b]) => new Date(b.masteredAt) - new Date(a.masteredAt))
     .slice(0, 4);
   $('#recent-list').innerHTML = recent.length ? recent.map(([path, entry]) => {
-    const doc = findDocument(path);
-    const title = doc?.title || entry.title || path.split('/').at(-1)?.replace(/\.html?$/i, '') || '复习资料';
-    const subject = doc?.subject || entry.subject || '复习';
-    return `<div class="recent-item" data-doc-path="${esc(path)}" style="--subject:${SUBJECTS[subject] || '#ffc107'}"><span class="subject-line"></span><div><div class="recent-title">${esc(title)}</div><div class="recent-meta">${esc(subject)} · ${entry.reads ? `已通读 ${entry.reads} 次` : '已打开，尚未读完'}</div></div><span class="recent-time">${formatDate(entry.lastRead || entry.lastOpen)}</span></div>`;
-  }).join('') : `<div class="empty">${icon('book')}还没有通读记录。进入复习目录，选一篇完整资料。</div>`;
+    const point = findDocument(path);
+    const title = point?.title || entry.title || '知识点';
+    const subject = point?.subject || entry.subject || '复习';
+    const source = point?.sourceTitle || '复习资料';
+    return `<div class="recent-item" data-doc-path="${esc(path)}" style="--subject:${SUBJECTS[subject] || '#ffc107'}"><span class="subject-line"></span><div><div class="recent-title">${esc(title)}</div><div class="recent-meta">${esc(subject)} · ${esc(source)}</div></div><span class="recent-time">${formatDate(entry.masteredAt)}</span></div>`;
+  }).join('') : `<div class="empty">${icon('book')}还没有掌握记录。进入知识点目录，选一个最小知识点开始。</div>`;
 }
 
 function renderWeek() {
   const days = Array.from({ length: 7 }, (_, index) => dayOffset(today(), index - 6));
-  const values = days.map((day) => state.daily[day]?.reads?.length || 0);
+  const values = days.map((day) => state.daily[day]?.points?.length || 0);
   const maximum = Math.max(...values, 1);
   $('#week-chart').innerHTML = days.map((day, index) => {
     const date = new Date(day + 'T12:00:00');
     return `<div class="day-bar ${day === today() ? 'today' : ''}"><b>${values[index]}</b><div class="bar-track"><div class="bar-fill" style="height:${values[index] ? Math.max(4, values[index] / maximum * 100) : 0}%"></div></div><span>${['日', '一', '二', '三', '四', '五', '六'][date.getDay()]}</span></div>`;
   }).join('');
 }
+
+function shuffleArray(items) {
+  const copy = [...items];
+  for (let index = copy.length - 1; index > 0; index -= 1) {
+    const swap = Math.floor(Math.random() * (index + 1));
+    [copy[index], copy[swap]] = [copy[swap], copy[index]];
+  }
+  return copy;
+}
+
+function startQuiz() {
+  quizToken += 1;
+  const token = quizToken;
+  const pool = [...library.documents.values()].filter((doc) => doc.isPoint && String(doc.excerpt || '').trim().length > 40);
+  quizDeck = shuffleArray(pool).slice(0, QUIZ_ROUNDS);
+  quizRound = 0;
+  quizScore = 0;
+  renderQuiz(token);
+}
+
+function cleanQuizExcerpt(text) {
+  let value = String(text || '');
+  value = value.replace(/\$[^$]*\$/g, ' ').replace(/\\\[[^\]]*\]/g, ' ').replace(/\\\([^)]*\)/g, ' ');
+  value = value.replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, '$1/$2');
+  value = value.replace(/\\[a-zA-Z]+\{([^{}]*)\}/g, '$1');
+  value = value.replace(/\\[a-zA-Z]+/g, ' ');
+  value = value.replace(/[{}_^]/g, ' ');
+  return value.replace(/\s+/g, ' ').trim().slice(0, 240);
+}
+
+function renderQuiz(token = quizToken) {
+  const host = $('#spark-quiz');
+  if (!host) return;
+  if (token !== quizToken) return;
+  if (!library.total) {
+    host.innerHTML = `<div class="quiz-idle">${icon('spark')}<p>载入知识点后，星火速答会自动从资料摘录里出题。</p></div>`;
+    return;
+  }
+  if (!quizDeck.length) {
+    host.innerHTML = `<div class="quiz-idle">${icon('spark')}<p>现在没有足够长的知识点摘录，先掌握几个知识点再回来热身。</p><button class="button ghost" id="quiz-pick">去复习目录</button></div>`;
+    return;
+  }
+  if (quizRound >= quizDeck.length) {
+    quizBest = Math.max(quizBest, quizScore);
+    host.innerHTML = `<div class="quiz-result"><div class="quiz-score">${quizScore}<small>/ ${quizDeck.length}</small></div><div><strong>${quizScore === quizDeck.length ? '全中，火候正好！' : quizScore >= 3 ? '再稳一点就更亮了。' : '多逛两页，火苗会重新烧旺。'}</strong><p>本轮热身不计经验，只帮你回忆知识的归属。最好成绩 ${quizBest} / ${quizDeck.length}。</p></div><button class="button ghost" id="quiz-again">再来一局</button></div>`;
+    return;
+  }
+  const question = quizDeck[quizRound];
+  const options = shuffleArray(QUIZ_SUBJECTS);
+  host.innerHTML = `<div class="quiz-body"><div class="quiz-dots">${quizDeck.map((_, index) => `<span class="quiz-dot ${index < quizRound ? 'done' : ''} ${index === quizRound ? 'current' : ''}"></span>`).join('')}</div><p class="quiz-excerpt">“${esc(cleanQuizExcerpt(question.excerpt))}”</p><div class="quiz-options">${options.map((subject) => `<button class="quiz-option" data-quiz-subject="${esc(subject)}"><i style="--subject:${SUBJECTS[subject]}"></i>${subject}</button>`).join('')}</div><p class="quiz-foot-note">第 ${quizRound + 1} / ${quizDeck.length} 题 · 点击选项作答</p></div>`;
+}
+
+function answerQuiz(subject) {
+  if (quizRound >= quizDeck.length) return;
+  const question = quizDeck[quizRound];
+  const buttons = $$('.quiz-option', $('#spark-quiz'));
+  if (!buttons.length) return;
+  const correct = question.subject === subject;
+  if (correct) quizScore += 1;
+  buttons.forEach((button) => {
+    button.disabled = true;
+    const chosen = button.dataset.quizSubject === subject;
+    if (button.dataset.quizSubject === question.subject) button.classList.add('correct');
+    else if (chosen) button.classList.add('wrong');
+  });
+  const foot = $('#spark-quiz').querySelector('.quiz-foot-note');
+  if (foot) foot.textContent = correct ? '✓ 答对了 · 即将进入下一题' : `正确答案：${question.subject} · 即将进入下一题`;
+  const token = quizToken;
+  setTimeout(() => {
+    if (token !== quizToken) return;
+    quizRound += 1;
+    renderQuiz(token);
+  }, 900);
+}
+
 
 function renderScene() {
   const lv = engine.levelInfo(state.xp).level;
@@ -954,7 +1122,7 @@ function renderCheckin() {
   const checked = Boolean(state.checkins[today()]);
   const snapshot = metrics();
   $('#checkin-title').textContent = checked ? '今日营火已点亮' : '今日尚未打卡';
-  $('#checkin-copy').textContent = checked ? `已连续 ${snapshot.streak} 天。今天的坚持已经被认真保存。` : '读完一篇完整资料后，也别忘了为坚持盖章。';
+  $('#checkin-copy').textContent = checked ? `已连续 ${snapshot.streak} 天。今天的坚持已经被认真保存。` : '掌握一个知识点后，也别忘了为坚持盖章。';
   ['hero-checkin', 'main-checkin'].forEach((id) => {
     const button = $('#' + id);
     button.disabled = checked;
@@ -973,9 +1141,9 @@ function renderCheckin() {
       : snapshot.streak
         ? '每一次回来，都比从不开始更重要。'
         : '完成今日打卡，点亮第一盏营灯。';
-  $('#overview-percent').textContent = library.total ? Math.round(snapshot.uniqueDocuments / library.total * 100) + '%' : '—';
-  $('#overview-active').textContent = Array.from({ length: 7 }, (_, index) => dayOffset(today(), index - 6)).filter((day) => state.checkins[day] || state.daily[day]?.reads?.length).length + ' 天';
-  $('#overview-mastered').textContent = (state.daily[today()]?.reads?.length || 0) + ' 篇';
+  $('#overview-percent').textContent = library.total ? Math.round(snapshot.masteredPoints / library.total * 100) + '%' : '—';
+  $('#overview-active').textContent = Array.from({ length: 7 }, (_, index) => dayOffset(today(), index - 6)).filter((day) => state.checkins[day] || state.daily[day]?.points?.length).length + ' 天';
+  $('#overview-mastered').textContent = (state.daily[today()]?.points?.length || 0) + ' 个';
   $('#overview-achievements').textContent = Object.keys(state.achievements).length + ' / ' + ACHIEVEMENTS.length;
 }
 
@@ -1005,29 +1173,27 @@ function renderCalendar() {
       number = index - start + 1;
       date = `${year}-${String(month + 1).padStart(2, '0')}-${String(number).padStart(2, '0')}`;
     }
-    const classes = ['calendar-day', other ? 'other' : '', date === today() ? 'today' : '', state.checkins[date] ? 'checked' : '', state.daily[date]?.reads?.length ? 'has-activity' : ''].join(' ');
-    cells.push(`<div class="${classes}" title="${date}${state.daily[date]?.reads?.length ? ` · 读完 ${state.daily[date].reads.length} 篇` : ''}">${number}</div>`);
+    const classes = ['calendar-day', other ? 'other' : '', date === today() ? 'today' : '', state.checkins[date] ? 'checked' : '', state.daily[date]?.points?.length ? 'has-activity' : ''].join(' ');
+    cells.push(`<div class="${classes}" title="${date}${state.daily[date]?.points?.length ? ` · 掌握 ${state.daily[date].points.length} 个知识点` : ''}">${number}</div>`);
   }
   $('#calendar-grid').innerHTML = cells.join('');
 }
 
 function librarySubjectStats() {
   const totals = Object.fromEntries(Object.keys(SUBJECTS).map((subject) => [subject, 0]));
-  const reads = Object.fromEntries(Object.keys(SUBJECTS).map((subject) => [subject, 0]));
-  function countNode(node) {
-    if (node.type === 'subject') totals[node.name] = node.count;
-    node.documents.forEach((doc) => { if (state.documents[doc.path]?.reads) reads[node.subject || doc.subject] += 1; });
-    node.children.forEach(countNode);
-  }
-  library.tree.forEach(countNode);
-  return { totals, reads };
+  const mastered = Object.fromEntries(Object.keys(SUBJECTS).map((subject) => [subject, 0]));
+  library.tree.forEach((subject) => { totals[subject.name] = subject.count; });
+  Object.values(state.points).forEach((point) => {
+    if (Object.hasOwn(mastered, point.subject)) mastered[point.subject] += 1;
+  });
+  return { totals, mastered };
 }
 
 function renderSubjects() {
   const stats = librarySubjectStats();
   $('#subject-progress').innerHTML = Object.keys(SUBJECTS).map((subject) => {
     const total = stats.totals[subject] || 0;
-    const done = stats.reads[subject] || 0;
+    const done = stats.mastered[subject] || 0;
     const width = total ? done / total * 100 : 0;
     return `<div class="progress-row"><span>${subject}</span><div class="progress-track"><div class="progress-fill" style="--subject:${SUBJECTS[subject]};width:${width}%"></div></div><small>${done} / ${total || '—'}</small></div>`;
   }).join('');
@@ -1070,7 +1236,7 @@ function renderRecords() {
   const records = allRecords();
   const html = records.length
     ? records.slice(0, 80).map((record) => `<div class="record"><div class="record-icon">${icon(record.kind === 'redeem' ? 'gift' : 'spark')}</div><div><strong>${esc(record.label)}</strong><small>${formatDate(record.ts)} · ${new Date(record.ts).toLocaleDateString('zh-CN')}</small></div><div class="record-value">${record.xp ? `<div class="plus">+${record.xp} XP</div>` : ''}${record.coins ? `<div class="${record.coins > 0 ? 'plus' : 'minus'}">${record.coins > 0 ? '+' : ''}${record.coins} 叶币</div>` : ''}</div></div>`).join('')
-    : `<div class="empty">${icon('spark')}成长记录会在这里出现。读完一篇完整的复习资料，就会有第一笔经验入账。</div>`;
+    : `<div class="empty">${icon('spark')}成长记录会在这里出现。掌握一个知识点，就会有第一笔经验入账。</div>`;
   $('#full-records').innerHTML = html;
   $('#activity-records').innerHTML = records.length
     ? records.slice(0, 5).map((record) => `<div class="record"><div class="record-icon">${icon(record.kind === 'redeem' ? 'gift' : 'spark')}</div><div><strong>${esc(record.label)}</strong><small>${formatDate(record.ts)}</small></div><div class="record-value">${record.xp ? `<span class="plus">+${record.xp} XP</span>` : `<span class="${record.coins > 0 ? 'plus' : 'minus'}">${record.coins > 0 ? '+' : ''}${record.coins} 叶币</span>`}</div></div>`).join('')
@@ -1091,7 +1257,7 @@ function renderProfile() {
   $('#profile-bio').textContent = state.profile.bio || '还没有写下学习签名';
   $('#profile-level').textContent = `LV.${lv.level} · ${lv.name}`;
   $('#profile-days').textContent = snapshot.checkinDays;
-  $('#profile-mastered').textContent = snapshot.uniqueDocuments;
+  $('#profile-mastered').textContent = snapshot.masteredPoints;
   $('#profile-honors').textContent = Object.keys(state.achievements).length;
   $('#display-name').value = name === '本机访客' ? '' : name;
   $('#profile-bio-input').value = state.profile.bio || '';
@@ -1118,9 +1284,9 @@ function renderAll() {
   $('#top-streak').textContent = snapshot.streak;
   $('#top-xp').textContent = state.xp + ' XP';
   $('#top-coins').textContent = state.coins;
-  $('#stat-today').innerHTML = (state.daily[today()]?.reads?.length || 0) + ' <small>篇</small>';
-  $('#stat-mastered').innerHTML = snapshot.uniqueDocuments + ` <small>${library.total ? '/ ' + library.total : '篇'}</small>`;
-  $('#stat-views').innerHTML = snapshot.totalReads + ' <small>次</small>';
+  $('#stat-today').innerHTML = (state.daily[today()]?.points?.length || 0) + ' <small>个</small>';
+  $('#stat-mastered').innerHTML = snapshot.masteredPoints + ` <small>${library.total ? '/ ' + library.total : '个'}</small>`;
+  $('#stat-views').innerHTML = snapshot.totalOpens + ' <small>次</small>';
   $('#greeting').textContent = (hour < 11 ? '早上好' : hour < 14 ? '中午好' : hour < 18 ? '下午好' : '晚上好') + '，' + (currentUser ? name : '学习者') + '。';
   $('#date-day').textContent = String(new Date().getDate()).padStart(2, '0');
   $('#date-full').textContent = new Date().toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit' }).replaceAll('/', '.') + ' / ' + new Date().toLocaleDateString('zh-CN', { weekday: 'long' });
@@ -1128,6 +1294,7 @@ function renderAll() {
   renderQuests();
   renderRecent();
   renderWeek();
+  renderQuiz();
   renderScene();
   renderCheckin();
   renderCalendar();
@@ -1136,6 +1303,7 @@ function renderAll() {
   renderRecords();
   renderProfile();
   renderLibrary();
+  updateReaderMasterButton();
   const picks = ['first', 'streak3', 'master5'];
   $('#mini-honors').innerHTML = picks.map((id) => {
     const achievement = ACHIEVEMENTS.find((entry) => entry.id === id);
@@ -1191,10 +1359,7 @@ function bindEvents() {
     goPage('library');
     if (!library.total) {
       toast('先连接你的复习资料库', '选择「高中校内」文件夹后，所有完整复习资料会出现在左侧目录。');
-      return;
     }
-    const firstUnread = [...library.documents.values()].find((doc) => !(Number(state.documents[doc.path]?.reads) > 0));
-    if (firstUnread) openDocument(firstUnread.path);
   });
   $('#toggle-graph').addEventListener('click', () => {
     if (graphOpen) {
@@ -1240,6 +1405,13 @@ function bindEvents() {
     renderLibrary();
   });
   $('#random-review').addEventListener('click', randomDocument);
+  $('#quiz-restart').addEventListener('click', startQuiz);
+  $('#spark-quiz').addEventListener('click', (event) => {
+    const option = event.target.closest('[data-quiz-subject]');
+    if (option && !option.disabled) answerQuiz(option.dataset.quizSubject);
+    if (event.target.closest('#quiz-again')) startQuiz();
+    if (event.target.closest('#quiz-pick')) goPage('library');
+  });
   $('#pick-library').addEventListener('click', chooseLibrary);
   $$('.pick-library').filter((button) => button.id !== 'pick-library').forEach((button) => button.addEventListener('click', chooseLibrary));
   $('#library-folder-input').addEventListener('change', (event) => importFolderFiles(event.target.files));
@@ -1267,6 +1439,11 @@ function bindEvents() {
       }, 0);
       return;
     }
+    const master = event.target.closest('[data-master-path]');
+    if (master) {
+      masterPointByPath(master.dataset.masterPath);
+      return;
+    }
     const doc = event.target.closest('[data-doc-path]');
     if (doc) openDocument(doc.dataset.docPath);
   });
@@ -1278,12 +1455,18 @@ function bindEvents() {
   });
   $('#close-reader').addEventListener('click', closeReader);
   window.addEventListener('message', handleReaderMessage);
+  $('#reader-fullscreen').addEventListener('click', toggleReaderFullscreen);
+  document.addEventListener('fullscreenchange', updateFullscreenButton);
+  document.addEventListener('webkitfullscreenchange', updateFullscreenButton);
   $('#reader-reload').addEventListener('click', () => {
     if (activeDocument) {
       const path = activeDocument.path;
       closeReader();
       openDocument(path);
     }
+  });
+  $('#reader-master').addEventListener('click', () => {
+    if (activeDocument?.isPoint) masterPointByPath(activeDocument.path);
   });
   $('#loot-chest').addEventListener('click', claimChest);
   $('#loot-chest').addEventListener('keydown', (event) => {
@@ -1316,6 +1499,10 @@ function bindEvents() {
   }));
   document.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape') return;
+    if (isReaderFullscreen()) {
+      exitReaderFullscreen();
+      return;
+    }
     const open = $$('.modal-backdrop.open').pop();
     if (open) closeModal(open.id);
     else if (activeDocument) closeReader();
@@ -1361,7 +1548,27 @@ function esc(value) {
 
 hydrateIcons();
 bindEvents();
+let packLoaded = false;
+const packNode = document.getElementById('knowledge-pack-data');
+if (packNode && packNode.textContent.trim()) {
+  try {
+    const pack = JSON.parse(packNode.textContent || '{}');
+    packLoaded = activatePack(pack, packNode.dataset.packBase || 'knowledge-pack/');
+  } catch (error) {
+    console.error('无法载入知识点包', error);
+  }
+}
 save();
 renderAll();
 goPage(location.hash.slice(1) || 'dashboard');
-restoreSavedLibrary();
+if (!packLoaded) restoreSavedLibrary();
+
+const bootVeil = document.getElementById('boot-veil');
+if (bootVeil) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    bootVeil.remove();
+  } else {
+    setTimeout(() => bootVeil.classList.add('leaving'), 950);
+    setTimeout(() => bootVeil.remove(), 1450);
+  }
+}

@@ -2,172 +2,166 @@
 
 ## 1. 设计目标
 
-知屿要同时满足四种要求：
-
-1. **读完整内容**：直接打开复习 HTML 原文，而不是把内容二次切碎。
-2. **本机隐私**：完整笔记留在本机；public 仓库不携带任何复习资料。
-3. **可核验奖励**：只有从顶部滚动到底部才算通读；重复访问不能刷奖励。
-4. **可维护、可携带**：源码分层，仍能构建成可离线启动的单文件应用。
+1. **知识点粒度**：把完整 HTML 的叶级标题拆成独立小页面，一次只读一节。
+2. **侧栏即原文目录**：原文档内部目录不再出现在内容页，而是提升为学科、资料、章节、知识点层级。
+3. **掌握才奖励**：奖励只来自主动标记掌握一个知识点；任何滚动、停留或打开行为都不发奖。
+4. **内容随站点发布**：知识点小页面和索引与代码一起发布到 GitHub Pages，打开网址即用，无需本机选择文件夹。
+5. **可定位与全屏**：outline、知识点搜索、逐层星图三种查找方式共用同一内容入口；阅读器支持浏览器全屏。
 
 ## 2. 模块图
 
 ```mermaid
 flowchart TB
-  subgraph Source["本机内容"]
-    FS[文件夹 / File System Access] --> SRC[content-source.js]
-  end
-  SRC --> LIB[library.js<br/>路径过滤 + 分层索引]
-  LIB --> APP[app.js<br/>目录 / 阅读器 / 账号]
-  DATA[data.js<br/>学科 · 成就 · 奖励] --> ENGINE[engine.js<br/>学习引擎]
-  APP --> ENGINE
-  APP <--> STORE[storage.js<br/>Web Storage 适配器]
-  ENGINE --> TEST[tests<br/>23 passing]
-  BUILD[build.mjs] --> DIST[dist/index.html<br/>离线应用外壳]
-  APP --> BUILD
+  SRC[原始复习 HTML] --> PACK[build-knowledge-pack<br/>标题切片 + 小页面]
+  PACK --> MANIFEST[manifest + points/]
+  MANIFEST -->|构建时内嵌索引| APP[app.js]
+  LIB[library.js<br/>知识点树 / 搜索] --> APP
+  APP --> ENGINE[engine.js<br/>掌握 · 动态委托 · 奖励]
+  APP <--> STORE[storage.js]
+  APP --> BUILD[build.mjs]
+  BUILD --> PUBLIC[dist/index.html<br/>公开外壳]
+  BUILD --> LOCAL[知屿学习营地.html<br/>内嵌 2,868 点索引]
+  ENGINE --> TESTS[27 Node tests]
 ```
 
-## 3. 核心接缝
+## 3. 知识点内容包
 
-### 3.1 两种目录导航
+### 3.1 生成流程
 
-界面层提供两种互相独立、最终都落到 `openDocument(path)` 的导航方式：
+`scripts/build-knowledge-pack.mjs`：
 
-- **大纲（Outline）**：左侧按学科分 tab，每个学科内部是可折叠的「教材 / 专题 → 章节 → 文档」树。适合按顺序扫读和搜索。
-- **星图（Constellation）**：右侧以当前层级为中心节点，子目录与文档围绕成一个可点击的网状图；点击分支进入下一层，面包屑与返回按钮可随时退回。适合从模糊记忆逐层定位。
+1. 扫描五科目录，复用 `library.isReviewHtml()` 过滤完整资料；
+2. 用 Chromium 加载原文，等待动态 KaTeX / Markdown 渲染；
+3. 在渲染后 DOM 中收集 `h1–h4`，排除导航、侧栏和 TOC；
+4. 识别叶级标题（其后没有更深标题）；
+5. 用 `Range.cloneContents()` 只截取该标题到下一个同级/更高级标题之间的内容；
+6. 移除截取片段中的 `script/nav/aside/header/footer` 与 `toc/rail/sidebar`；
+7. 将共享样式写到 `styles/<docId>.css`，每个知识点写成一个独立小 HTML；
+8. 为每篇资料写 sidecar，最后汇总 `manifest.json`。
 
-两者都不持有奖励规则：它们只改变“显示的层级”和最终传入的文档路径。星图层级保存在 UI 的 `graphTrail` 中，不写入学习进度。
+当前实测：**99 篇资料 → 2,868 个知识点**。
 
-### 3.2 学习引擎
+极个别把全文放在 `script#md-src[type=text/markdown]` 的超大数学页无法在受限内存下完成浏览器渲染，使用 `scripts/build-markdown-shell-pack.py` 直接拆分 Markdown 源，生成同形状的 sidecar 与小页面。
 
-**模块**：`createEngine({ achievements, rewards, levelNames, subjects })`
+### 3.2 小页面约束
 
-**接口**：
+- 只包含一个叶级标题及其内容；
+- 不包含原文导航、章节侧栏或“目录”条目；
+- 共享原资料样式，保留公式、图片、表格、提示框与学科配色；
+- 数学 Markdown-shell 页保留原页的 KaTeX 渲染脚本，因此该 iframe 需要 `allow-scripts allow-same-origin`；
+- 知识点页面的 URL 与索引通过 `manifest.json` 注入本地完整入口。
+
+### 3.3 完整入口
+
+`build.mjs` 的行为：
+
+- 生成公开的 `dist/index.html`，内嵌 `knowledge-pack` 的索引 JSON；
+- 同时生成内容相同的 `知屿学习营地.html`；
+- 正文仍从相对路径 `knowledge-pack/points/` 读取，不把它塞进 HTML；
+- GitHub Pages 工作流在部署前把 `knowledge-pack/` 复制进 `dist/`，因此在线地址直接载入全部知识点。
+
+因此 `知屿学习营地.html` 必须与 `knowledge-pack/` 文件夹一起移动。
+
+## 4. 核心接缝
+
+### 4.1 知识点索引
+
+`library.buildPointLibrary(manifest)` 把 manifest 转成统一目录树：
+
+```text
+学科 → 来源目录 → 原资料 → 标题分支 → 叶级知识点
+```
+
+每个叶级知识点记录：
+
+```text
+id, title, subject, documentPath, documentTitle, headingPath,
+excerpt, level, url, isPoint=true
+```
+
+搜索使用标题、路径与正文摘要。原始整篇导入模式仍由 `buildLibrary()` 支持，但不提供知识点级掌握。
+
+### 4.2 学习引擎
 
 | 操作 | 责任 | 奖励 |
 | --- | --- | --- |
-| `openDocument(state, opts)` | 记录打开次数、最近打开时间 | 不发 |
-| `completeDocument(state, opts)` | 记录一次完整通读，计入当日唯一篇目 | 首次通读 + 每日委托 |
-| `checkIn(state, opts)` | 打卡、连续天数 | 打卡奖励 |
-| `openChest(state, opts)` | 校验三项每日委托 | 宝箱奖励 |
-| `redeem(state, opts)` | 扣币、库存、兑换记录 | 不发 |
-| `snapshot(state)` | 给 UI 的只读汇总 | — |
+| `openDocument` | 记录打开次数 | 不发 |
+| `masterPoint` | 首次掌握一个知识点，加入当日唯一集合 | +10 XP / +3 叶币 |
+| `checkIn` | 打卡 | +20 / +10 |
+| `openChest` | 三项委托完成后开箱 | +20 / +10 |
+| `redeem` | 兑换装扮或自我奖励 | 不发 |
 
-**关键不变量**：
+每日委托：
 
-- `openDocument` 永不发放阅读奖励；只有 `completeDocument` 能记一次通读。
-- `awarded` 账本以 `read:<path>`、`quest:read1:<day>`、`chest:<day>` 等键保证幂等。
-- 同一天重读同一篇会累加 `reads`，但不会重复计入当日委托，也不会重复发首次奖励。
-- 所有操作允许注入 `at`，因此跨日、跨月、连续打卡可以脱离浏览器测试。
+- 当日掌握 3 个知识点：+30 / +10；
+- 当日掌握 6 个知识点：+25 / +8；
+- 打卡 + 掌握 6 个：全航线 +40 / +15。
 
-### 3.3 分层索引
+关键不变量：
 
-**模块**：`ZYLibrary`（`src/library.js`）
+- 同一 `pointId` 永久只能获得一次掌握奖励；
+- 滚动、打开、重载不调用奖励接口；
+- 每日只统计不同 `pointId`；
+- 操作可注入时间，跨日测试不依赖系统时钟。
 
-接收文件路径，不读取文件内容，输出：
+### 4.3 阅读器
 
-```js
-{ tree, documents, total, ignored, folders }
-```
-
-职责包括：
-
-- 将选择根目录后的路径归一化到五科之一；
-- 排除打印版、原页扫描、备份、中间构建目录；
-- 按「学科 → 教材 / 专题 → 章节」建树；
-- 从文件名提取可读标题与标签（全书 / 速览 / 完整 / 图谱）。
-
-这是纯函数模块，Node 可以直接测试真实路径，不需要浏览器。
-
-### 3.4 内容来源适配器
-
-**模块**：`ZYContentSource`
-
-当前有两个真实**适配器**：
-
-1. File System Access 目录句柄：支持持久授权；
-2. `<input webkitdirectory>` 的 `FileList`：不支持目录句柄时的会话级回退。
-
-两者都产出相同的 `records[]` 形状。这不是假想接缝，因为已经有两个实际变化来源。
-
-完整 HTML 不进入 `localStorage`：目录句柄只保存在 IndexedDB；打开文档时读取文本并生成 Blob URL，关闭时立即撤销。
-
-### 3.5 进度仓储
-
-`createStore(storage)` 仍只封装账号、会话和按学习者分隔的进度。学习规则和文件内容都不经过它。
-
-## 4. 阅读与完成流程
-
-```mermaid
-sequenceDiagram
-  actor Learner
-  participant UI as app.js
-  participant Source as content-source.js
-  participant Engine as engine.js
-  participant Store as storage.js
-
-  Learner->>UI: 展开目录并点击一篇资料
-  UI->>Engine: openDocument(state, {path})
-  UI->>Source: readHtml(handle/file)
-  Source-->>UI: Blob URL
-  UI->>Learner: iframe 显示完整 HTML
-  Learner->>UI: 从顶部滚动到底部
-  UI->>UI: 轮询/读取 iframe 滚动比例
-  UI->>Engine: completeDocument(state, {path})
-  Engine-->>UI: { ok, effects }
-  UI->>Store: saveProgress(currentUser, state)
-  UI->>Learner: 100% + 奖励反馈 + 目录已读
-```
-
-滚动完成由注入资料页末尾的一小段 **阅读桥** 上报：它在沙箱 iframe 中读取文档根滚动区与大型内部滚动容器，通过 `postMessage` 发送比例；父页面校验 iframe source 与一次性 token 后才调用 `completeDocument`。父页面不直接访问 iframe DOM，也没有把账号存储暴露给资料页。短文档在停留足够时间后视为读完；阅读桥没有回传时，应用会明确显示提示，不会伪造完成。
+- 知识点模式：iframe 直接加载 `knowledge-pack/points/<id>.html`；顶部显示「掌握」，底部不显示滚动进度。
+- 原始整篇回退模式：通过 `readHtml` 创建 Blob；滚动桥只回传位置，不发奖励。
+- 浏览器全屏：对 `#reader-panel` 调用 Fullscreen API；拒绝时降级为 fixed 的全页 layer。
+- 关闭阅读器会退出全屏并返回原 outline / 星图层级。
 
 ## 5. 数据模型
 
 ```text
-version=3, xp, coins, lastLevel, createdAt
-profile { name, bio, theme }
-documents[path] { opens, reads, lastOpen, lastRead, title, subject }
+version=4, xp, coins, lastLevel
+documents[path] { opens, lastOpen, title, subject }
+points[pointId] { documentPath, headingId, title, subject, masteredAt }
 checkins[YYYY-MM-DD] { ts }
-daily[YYYY-MM-DD] { reads: [path] }
+daily[YYYY-MM-DD] { points: [pointId] }
 achievements[id] = unlockedAt
 awarded[key] = grantedAt
 rewards[id] = count
 redemptions[] / transactions[]
 ```
 
-路径是文档的稳定 ID。目录迁移时路径会变，历史记录不会自动映射；这是当前版本接受的范围。
+旧版按“读完文档”产生的 XP/成就保留；旧 `reads` 不再参与奖励，迁移后从 0 个已掌握知识点开始。
 
-## 6. 测试
+## 6. 测试与验证
 
 ```bash
 npm test
 ```
 
-共 23 条：
+共 27 条：
 
-- 12 条学习领域规则：打开、通读、重复、每日委托、宝箱、连续、五科成就、兑换、规范化、等级、日期；
-- 7 条目录索引规则：根路径归一化、过滤、标题、层级、重复、搜索、排序；
-- 4 条仓储规则：账号、会话、用户隔离、异常回退。
+- 15 条学习领域规则：打开不发奖、首次掌握、重复掌握、每日 3/6、宝箱、连续、学科、兑换、规范化、等级、日期；
+- 8 条目录/知识点索引规则：扁平原文导入、知识点树、标题清洗、搜索摘要、排序；
+- 4 条仓储规则。
 
-浏览器验证使用真实 Chromium，已验证：
+浏览器验证使用真实 Chromium / 本地完整入口：
 
-- 导入含两科的文件夹后，目录树正确显示 2 篇；
-- Blob iframe 可访问 `contentWindow`，滚动到底触发 100%；
-- 读完两篇 + 打卡后，3/3 委托、宝箱启用并正确发放；
-- 390px 视口无横向溢出，阅读器全屏且不与底部导航重叠。
-
-尚缺：把浏览器烟测固定为 CI 的 Playwright job。
+- 自动载入 2,868 个知识点；
+- 搜索“施旺”命中 15 个知识点；
+- 侧栏掌握与阅读器掌握都能发奖，重复点击禁用；
+- 数学知识点页 KaTeX 正常渲染且无可见旧目录；
+- 全屏覆盖 1440×1000；
+- 390px 视口无横向溢出，阅读器底部不与导航重叠；
+- 17 个直属知识点时星图自动切换网格模式。
 
 ## 7. 已知边界
 
-- **本机账号不是安全边界**：拥有浏览器存储访问权的人可以修改进度。
-- **资料页是用户自己的 HTML**：它运行在没有 `allow-same-origin` 的 sandbox iframe 中，无法读取父页面账号存储；但它仍可向父页面回传伪造的滚动比例。完成记录适合个人习惯，不足以承载可兑换真实权益的防作弊。
-- **目录路径是身份**：重命名文件或移动目录会被视为新文档，之前的通读记录不会跟随。
-- **多标签页写入采用最后写入者覆盖**：尚无语义合并或冲突解决。
-- **Safari / Firefox 不持久保存目录句柄**：刷新后需要重新选择文件夹，但通读记录会保留。
-- **没有服务端校验**：若未来开放排行榜、真实奖品或多人竞争，奖励规则必须迁到可信服务端。
+- 标题切片以叶级标题为边界；父标题下的少量前言内容可能不会成为独立知识点。
+- 同一内容在“全书合订本”和分章资料中各生成一份知识点，搜索会出现重复命中。
+- 知识点 ID 基于源路径与标题位置；原文件重命名/大量重排后旧掌握记录不会自动映射。
+- 数学 Markdown-shell 点页需要执行原页脚本，iframe 因此允许脚本与同源访问；只应加载自己的本地资料。
+- 掌握是自我报告行为，适合个人成长记录，不是可兑换真实权益的防作弊系统。
+- `knowledge-pack/` 约 250 MB，需与完整入口一起保留。
 
 ## 8. 架构决策记录
 
 - [ADR-0001：本地优先与单文件交付](adr/0001-local-first-single-file.md)
 - [ADR-0002：以学习引擎作为领域接缝](adr/0002-learning-engine-seam.md)
 - [ADR-0003：复习内容不进入公开仓库](adr/0003-local-content-boundary.md)
+- [ADR-0004：将原文实体化为知识点小页面](adr/0004-knowledge-point-pack.md)
+- [ADR-0005：把知识点包作为公开站点内容发布](adr/0005-publish-knowledge-pack.md)

@@ -1,0 +1,84 @@
+{
+  "id": "d-88cfeae311",
+  "source": "物理/必修三/00-必修三总览.html",
+  "fileName": "00-必修三总览.html",
+  "title": "必修三总览",
+  "pageTitle": "物理必修三《电磁学》总览",
+  "subject": "物理",
+  "folderPath": "必修三",
+  "sourceModified": 1791685468317.0552,
+  "css": "styles/d-88cfeae311.css",
+  "points": [
+    {
+      "id": "p-e1ec61f4206e3d",
+      "title": "电场",
+      "level": 3,
+      "order": 0,
+      "file": "points/p-e1ec61f4206e3d.html",
+      "headingPath": [
+        "01一、模块索引"
+      ],
+      "excerpt": "电场 核心定位：必修三第 9、10 章。静电场全貌：从电荷守恒与库仑定律，到电场强度、电势、电容器与带电粒子在电场中的运动 电场-知识点整理"
+    },
+    {
+      "id": "p-e58987870ed6bd",
+      "title": "电路",
+      "level": 3,
+      "order": 1,
+      "file": "points/p-e58987870ed6bd.html",
+      "headingPath": [
+        "01一、模块索引"
+      ],
+      "excerpt": "电路 核心定位：必修三第 11、12 章。恒定电流与能量守恒：从电流的微观模型、串并联与电表改装，到闭合电路欧姆定律与全套电学实验 电路-知识点整理"
+    },
+    {
+      "id": "p-1c4f4478d567b9",
+      "title": "磁场",
+      "level": 3,
+      "order": 2,
+      "file": "points/p-1c4f4478d567b9.html",
+      "headingPath": [
+        "01一、模块索引"
+      ],
+      "excerpt": "磁场 核心定位：必修三第 13 章（磁场基础）＋ 选择性必修二第一章（安培力、洛伦兹力）。从磁感线、磁通量，到带电粒子在磁场中的圆周运动与现代科技 磁场-知识点整理"
+    },
+    {
+      "id": "p-7c1fea5fb56363",
+      "title": "强基与竞赛专题",
+      "level": 3,
+      "order": 3,
+      "file": "points/p-7c1fea5fb56363.html",
+      "headingPath": [
+        "01一、模块索引"
+      ],
+      "excerpt": "强基与竞赛专题 核心定位：方法专题：镜像法与高斯定理、等效重力场、基尔霍夫与戴维南等效、无限网络与 RC 暂态、磁聚焦与螺旋线运动 强基与竞赛专题-知识点整理"
+    },
+    {
+      "id": "p-f76da8e3f6b54b",
+      "title": "02二、全书装配文件",
+      "level": 2,
+      "order": 4,
+      "file": "points/p-f76da8e3f6b54b.html",
+      "headingPath": [],
+      "excerpt": "02二、全书装配文件 全书汇总（速览版） —— 把四模块压缩成一份：思维导图 + 结论速记 + 易错总集 + 模型速览 + 速查表 + 冲刺卡。考前突击 / 建立框架全书合订本（完整版） —— 四模块原文按层级合并，含全部公式推导、示意图与原页对照。逐字精读 / 打印装订示意图总览 —— 全部自绘示意图集中一页，便于核对图的归属与整体风格原页总览 —— 全部原页集中一页，便于核对知识点与页序的对应"
+    },
+    {
+      "id": "p-1f311484cbfee0",
+      "title": "03三、跨模块易错（高频混淆点）",
+      "level": 2,
+      "order": 5,
+      "file": "points/p-1f311484cbfee0.html",
+      "headingPath": [],
+      "excerpt": "03三、跨模块易错（高频混淆点） #混淆点正确认识1电场力方向与电场方向正电荷受力与 EEE 同向，负电荷反向——每道题先看电荷正负2电势能正负的含义Ep=qφE_p=q\\varphiEp​=qφ，q<0q<0q<0 时 EpE_pEp​ 与 φ\\varphiφ 反号；电势能是标量3场强与电势的关系场强大处电势不一定高；场强为零处电势不一定为零4U=EdU=EdU=Ed 里的 ddd是两点沿电场方向的投影距离，不是两点间的直线距离5电容器两类动态接电源 UUU 不变，断开电源 QQQ 不变；断开时 EEE 与板距无"
+    },
+    {
+      "id": "p-5caa5ed4c15b2e",
+      "title": "04四、四模块的统一分析框架",
+      "level": 2,
+      "order": 6,
+      "file": "points/p-5caa5ed4c15b2e.html",
+      "headingPath": [],
+      "excerpt": "04四、四模块的统一分析框架 三个知识模块看似各自独立，实际共用同一套推理范式： 步骤电场电路磁场① 定研究对象电荷 / 带电粒子某段电路 / 某个元件电流 / 运动电荷② 找场的量EEE、φ\\varphiφ、UUUIII、UUU、RRRBBB、Φ\\PhiΦ③ 列基本方程E=F/qE=F/qE=F/q、U=EdU=EdU=Ed、qU=ΔEkqU=\\Delta E_kqU=ΔEk​I=U/RI=U/RI=U/R、E=U外+IrE=U_{\\text{外}}+IrE=U外​+IrF=BILF=BILF=BIL、f=qvB"
+    }
+  ]
+}

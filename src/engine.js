@@ -1,8 +1,8 @@
 /* Zhiyu Study Camp — learning engine.
  *
- * A DOM-free, storage-free module. The app talks to this module through a
- * small interface: openDocument, completeDocument, checkIn, openChest, redeem,
- * snapshot. Reading counts only after the reader reports reaching the end.
+ * A DOM-free, storage-free module. Rewards come from mastering individual
+ * knowledge points. Opening a document or scrolling through it never grants
+ * XP; only masterPoint does.
  */
 (function (root, factory) {
   const api = factory();
@@ -11,9 +11,10 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   'use strict';
 
-  const VERSION = 3;
-  const METRICS = new Set(['documents', 'subjectsSeen', 'streakPeak', 'level']);
+  const VERSION = 4;
+  const METRICS = new Set(['points', 'subjectsSeen', 'streakPeak', 'level']);
   const DATE_KEY = /^\d{4}-\d{2}-\d{2}$/;
+  const DAILY_POINT_TARGETS = Object.freeze([3, 6]);
 
   function pad(value) {
     return String(value).padStart(2, '0');
@@ -43,8 +44,8 @@
     return Array.isArray(value) ? value : [];
   }
 
-  function documentId(value) {
-    return typeof value === 'string' && value.trim() ? value.trim().slice(0, 500) : null;
+  function normalizeId(value, limit = 600) {
+    return typeof value === 'string' && value.trim() ? value.trim().slice(0, limit) : null;
   }
 
   function uniqueStrings(values) {
@@ -75,6 +76,7 @@
         xp: 0,
         coins: 30,
         documents: {},
+        points: {},
         checkins: {},
         daily: {},
         achievements: {},
@@ -102,17 +104,30 @@
 
       state.documents = {};
       for (const [id, value] of Object.entries(asObject(raw.documents))) {
-        const key = documentId(id);
+        const key = normalizeId(id);
         if (!key) continue;
         const entry = asObject(value);
-        const subject = subjects.has(entry.subject) ? entry.subject : '';
         state.documents[key] = {
           opens: Math.max(0, Number(entry.opens) || 0),
-          reads: Math.max(0, Number(entry.reads) || 0),
           lastOpen: typeof entry.lastOpen === 'string' ? entry.lastOpen : null,
-          lastRead: typeof entry.lastRead === 'string' ? entry.lastRead : null,
           title: typeof entry.title === 'string' ? entry.title.slice(0, 160) : '',
-          subject,
+          subject: subjects.has(entry.subject) ? entry.subject : '',
+        };
+      }
+
+      state.points = {};
+      for (const [id, value] of Object.entries(asObject(raw.points))) {
+        const key = normalizeId(id, 700);
+        if (!key) continue;
+        const entry = asObject(value);
+        const masteredAt = typeof entry.masteredAt === 'string' ? entry.masteredAt : null;
+        if (!masteredAt) continue;
+        state.points[key] = {
+          documentPath: normalizeId(entry.documentPath) || '',
+          headingId: normalizeId(entry.headingId, 300) || '',
+          title: typeof entry.title === 'string' ? entry.title.slice(0, 200) : '',
+          subject: subjects.has(entry.subject) ? entry.subject : '',
+          masteredAt,
         };
       }
 
@@ -125,9 +140,7 @@
       state.daily = {};
       for (const [day, value] of Object.entries(asObject(raw.daily))) {
         if (!DATE_KEY.test(day)) continue;
-        state.daily[day] = {
-          reads: uniqueStrings(asObject(value).reads).map((id) => id.slice(0, 500)),
-        };
+        state.daily[day] = { points: uniqueStrings(asObject(value).points).map((id) => id.slice(0, 700)) };
       }
 
       state.achievements = {};
@@ -187,22 +200,15 @@
     function documentProgress(state, id) {
       state.documents = asObject(state.documents);
       if (!state.documents[id]) {
-        state.documents[id] = {
-          opens: 0,
-          reads: 0,
-          lastOpen: null,
-          lastRead: null,
-          title: '',
-          subject: '',
-        };
+        state.documents[id] = { opens: 0, lastOpen: null, title: '', subject: '' };
       }
       return state.documents[id];
     }
 
     function daily(state, day = dayKey()) {
       state.daily = asObject(state.daily);
-      if (!state.daily[day]) state.daily[day] = { reads: [] };
-      state.daily[day].reads = asArray(state.daily[day].reads);
+      if (!state.daily[day]) state.daily[day] = { points: [] };
+      state.daily[day].points = asArray(state.daily[day].points);
       return state.daily[day];
     }
 
@@ -246,12 +252,13 @@
     }
 
     function metrics(state) {
-      const entries = Object.values(state.documents);
-      const read = entries.filter((entry) => entry.reads > 0);
+      const points = Object.values(state.points);
+      const documents = new Set(points.map((entry) => entry.documentPath).filter(Boolean));
       return {
-        uniqueDocuments: read.length,
-        totalReads: entries.reduce((sum, entry) => sum + (Number(entry.reads) || 0), 0),
-        subjectsSeen: new Set(read.map((entry) => entry.subject).filter(Boolean)).size,
+        masteredPoints: points.length,
+        masteredDocuments: documents.size,
+        subjectsSeen: new Set(points.map((entry) => entry.subject).filter(Boolean)).size,
+        totalOpens: Object.values(state.documents).reduce((sum, entry) => sum + (Number(entry.opens) || 0), 0),
         streak: currentStreak(state),
         bestStreak: bestStreak(state),
         checkinDays: Object.keys(state.checkins).length,
@@ -261,23 +268,24 @@
     function quests(state, day = dayKey()) {
       const entry = daily(state, day);
       const checked = Boolean(state.checkins[day]);
-      const readOne = entry.reads.length >= 1;
-      const readTwo = entry.reads.length >= 2;
+      const points = entry.points.length;
+      const three = points >= DAILY_POINT_TARGETS[0];
+      const six = points >= DAILY_POINT_TARGETS[1];
       return {
         checkin: checked,
-        reads: entry.reads.length,
-        readOne,
-        readTwo,
-        allDone: checked && readOne && readTwo,
-        progress: [checked, readOne, readTwo].filter(Boolean).length,
+        points,
+        three,
+        six,
+        allDone: checked && six,
+        progress: [checked, three, six].filter(Boolean).length,
       };
     }
 
     function achievementValue(state, achievement) {
       const snapshot = metrics(state);
       switch (achievement.metric) {
-        case 'documents':
-          return snapshot.uniqueDocuments;
+        case 'points':
+          return snapshot.masteredPoints;
         case 'subjectsSeen':
           return snapshot.subjectsSeen;
         case 'streakPeak':
@@ -347,13 +355,13 @@
     function settleDaily(state, at, effects) {
       const day = dayKey(at);
       const entry = daily(state, day);
-      if (entry.reads.length >= 1) {
-        grant(state, `quest:read1:${day}`, 30, 10, '今日航线 · 精读一篇', at, effects);
+      if (entry.points.length >= DAILY_POINT_TARGETS[0]) {
+        grant(state, `quest:points3:${day}`, 30, 10, '今日航线 · 掌握三个知识点', at, effects);
       }
-      if (entry.reads.length >= 2) {
-        grant(state, `quest:read2:${day}`, 25, 8, '今日航线 · 再读一篇', at, effects);
+      if (entry.points.length >= DAILY_POINT_TARGETS[1]) {
+        grant(state, `quest:points6:${day}`, 25, 8, '今日航线 · 掌握六个知识点', at, effects);
       }
-      if (state.checkins[day] && entry.reads.length >= 2) {
+      if (state.checkins[day] && entry.points.length >= DAILY_POINT_TARGETS[1]) {
         grant(state, `quest:all:${day}`, 40, 15, '今日全航线完成', at, effects);
       }
       evaluateAchievements(state, at, effects);
@@ -366,7 +374,7 @@
 
     function openDocument(state, options) {
       const input = asObject(options);
-      const id = documentId(input.documentId);
+      const id = normalizeId(input.documentId);
       const at = toDate(input.at);
       if (!id) return result(false, [{ kind: 'info', title: '无法打开资料', text: '资料路径为空。' }], 'invalid-document');
       const entry = documentProgress(state, id);
@@ -377,22 +385,25 @@
       return result(true, []);
     }
 
-    function completeDocument(state, options) {
+    function masterPoint(state, options) {
       const input = asObject(options);
-      const id = documentId(input.documentId);
+      const pointId = normalizeId(input.pointId, 700);
       const at = toDate(input.at);
-      if (!id) return result(false, [{ kind: 'info', title: '无法记录阅读', text: '资料路径为空。' }], 'invalid-document');
-      const entry = documentProgress(state, id);
-      entry.reads += 1;
-      entry.lastRead = at.toISOString();
-      if (input.title) entry.title = String(input.title).slice(0, 160);
-      if (subjects.has(input.subject)) entry.subject = input.subject;
+      if (!pointId) return result(false, [{ kind: 'info', title: '无法记录掌握', text: '知识点 ID 为空。' }], 'invalid-point');
+      if (state.points[pointId]) {
+        return result(false, [{ kind: 'info', title: '这个知识点已经掌握', text: '它已经在你的知识星图里亮着了。' }], 'already-mastered');
+      }
+      state.points[pointId] = {
+        documentPath: normalizeId(input.documentPath) || '',
+        headingId: normalizeId(input.headingId, 300) || '',
+        title: String(input.title || '未命名知识点').slice(0, 200),
+        subject: subjects.has(input.subject) ? input.subject : '',
+        masteredAt: at.toISOString(),
+      };
       const dayEntry = daily(state, dayKey(at));
-      if (!dayEntry.reads.includes(id)) dayEntry.reads.push(id);
-
+      if (!dayEntry.points.includes(pointId)) dayEntry.points.push(pointId);
       const effects = [];
-      const title = entry.title || '复习资料';
-      grant(state, `read:${id}`, 15, 4, `读完全文 · ${title}`, at, effects);
+      grant(state, `point:${pointId}`, 10, 3, `掌握知识点 · ${state.points[pointId].title}`, at, effects);
       settleDaily(state, at, effects);
       return result(true, effects);
     }
@@ -414,7 +425,7 @@
       const at = toDate(options && options.at);
       const day = dayKey(at);
       const current = quests(state, day);
-      if (current.progress < 3) {
+      if (!current.allDone) {
         return result(false, [{
           kind: 'info',
           title: '宝箱还没有响应',
@@ -514,7 +525,7 @@
       currentStreak,
       bestStreak,
       openDocument,
-      completeDocument,
+      masterPoint,
       checkIn,
       openChest,
       redeem,
@@ -523,5 +534,5 @@
     });
   }
 
-  return Object.freeze({ createEngine, dayKey, addDays });
+  return Object.freeze({ createEngine, dayKey, addDays, DAILY_POINT_TARGETS });
 });

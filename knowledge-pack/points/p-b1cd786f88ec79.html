@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2.4 例题</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 2.4 例题
+
+**例 3（讲义题 1）**　椭圆 $E$ 的蒙日圆与坐标轴交于 $P$、$C$、$D$（$P$ 在 $y$ 轴上），$PC$、$PD$ 分别与 $E$ 相切于 $A$、$B$。若 $S_{\triangle PAB}:S_{\triangle PCD}=4:9$，求 $E$ 的离心率。
+
+**解：** 设 $R=\sqrt{a^2+b^2}$，则 $P(0,R)$、$C(R,0)$、$D(-R,0)$。
+
+**先求切点 $A$：** 点 $P(0,R)$ 的极线（即切点弦）为
+
+$$\dfrac{0\cdot x}{a^2}+\dfrac{Ry}{b^2}=1\quad\Longrightarrow\quad y=\dfrac{b^2}{R}$$
+
+代回椭圆得 $x^2=a^2\left(1-\dfrac{b^2}{R^2}\right)=\dfrac{a^4}{R^2}$，故
+
+$$A\left(\dfrac{a^2}{R},\dfrac{b^2}{R}\right),\qquad B\left(-\dfrac{a^2}{R},\dfrac{b^2}{R}\right)$$
+
+（验证：切线在 $A$ 处为 $\dfrac{x}{R}+\dfrac{y}{R}=1$，即 $x+y=R$，恰好经过 $P(0,R)$ 与 $C(R,0)$ ✓ 说明 $PC$ 确实是切线。）
+
+**算面积：**
+
+$$S_{\triangle PAB}=\dfrac12\cdot\dfrac{2a^2}{R}\cdot\left(R-\dfrac{b^2}{R}\right)=\dfrac12\cdot\dfrac{2a^2}{R}\cdot\dfrac{a^2}{R}=\dfrac{a^4}{R^2}$$
+
+$$S_{\triangle PCD}=\dfrac12\cdot2R\cdot R=R^2$$
+
+**用比值：**
+
+$$\dfrac{a^4/R^2}{R^2}=\dfrac49\quad\Longrightarrow\quad\dfrac{a^2}{R^2}=\dfrac23\quad\Longrightarrow\quad\dfrac{a^2}{a^2+b^2}=\dfrac23\quad\Longrightarrow\quad a^2=2b^2$$
+
+于是 $c^2=a^2-b^2=\dfrac{a^2}{2}$，
+
+$$e=\dfrac{c}{a}=\dfrac{1}{\sqrt2}=\dfrac{\sqrt2}{2}$$
+
+**答案：$\dfrac{\sqrt2}{2}$。**
+
+**例 4（讲义题 2）**　椭圆离心率 $e=\dfrac{\sqrt5}{5}$，$M$ 是蒙日圆上的动点，过 $M$ 作椭圆的两条切线，与蒙日圆分别交于 $P$、$Q$。若 $\triangle MPQ$ 面积的最大值为 $36$，求椭圆的长轴长。
+
+**解：** 由拓展 5，$S_{\max}=R^2=a^2+b^2=36$。
+
+又 $e^2=\dfrac{c^2}{a^2}=\dfrac{a^2-b^2}{a^2}=\dfrac15$，故 $b^2=\dfrac45a^2$。代入：
+
+$$a^2+\dfrac45a^2=36\quad\Longrightarrow\quad\dfrac95a^2=36\quad\Longrightarrow\quad a^2=20\quad\Longrightarrow\quad a=2\sqrt5$$
+
+所以长轴长 $2a=4\sqrt5$。
+
+**答案：$4\sqrt5$。**
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

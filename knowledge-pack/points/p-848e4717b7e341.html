@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>（拓展）倒角公式：先求夹角的正余弦，再求面积 ★★</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### （拓展）倒角公式：先求夹角的正余弦，再求面积 ★★
+
+**问题：** 题目要求 $\angle APB$ 的正弦/余弦/正切，或"已知 $P$ 到 $A$、$B$ 的距离求 $\triangle PAB$ 面积"，而 $PA$、$PB$ 的斜率容易写出——这时用**斜率直接算三角函数**，比算向量点积更快。
+
+**核心公式（设两条直线斜率为 $k_1$、$k_2$，夹角 $\theta$）：**
+
+$$\cos\theta=\frac{1+k_1k_2}{\sqrt{(1+k_1^2)(1+k_2^2)}}$$
+
+$$\sin\theta=\frac{\lvert k_1-k_2\rvert}{\sqrt{(1+k_1^2)(1+k_2^2)}}$$
+
+$$\tan\theta=\left\lvert\frac{k_1-k_2}{1+k_1k_2}\right\rvert$$
+
+**推导（课内方法）：**
+
+**① 余弦（数量积）：** 两直线的方向向量是 $(1,k_1)$、$(1,k_2)$，由数量积公式
+
+$$\cos\theta=\frac{(1,k_1)\cdot(1,k_2)}{\sqrt{1+k_1^2}\sqrt{1+k_2^2}}=\frac{1+k_1k_2}{\sqrt{(1+k_1^2)(1+k_2^2)}}$$
+
+**② 正弦（夹角公式 + 同角关系）：** 由直线与圆部分的夹角公式
+
+$$\tan\theta=\left\lvert\frac{k_2-k_1}{1+k_1k_2}\right\rvert$$
+
+再由同角关系 $\sin\theta=\dfrac{\tan\theta}{\sqrt{1+\tan^2\theta}}$：
+
+$$\sin\theta=\frac{\lvert k_2-k_1\rvert}{\sqrt{(1+k_1k_2)^2+(k_2-k_1)^2}}$$
+
+而根号内展开后
+
+$$(1+k_1k_2)^2+(k_2-k_1)^2=1+2k_1k_2+k_1^2k_2^2+k_2^2-2k_1k_2+k_1^2=(1+k_1^2)(1+k_2^2)$$
+
+故
+
+$$\sin\theta=\frac{\lvert k_2-k_1\rvert}{\sqrt{(1+k_1^2)(1+k_2^2)}}$$
+
+> **注意：** $\cos$ 的分子**不带绝对值**（能判锐钝），$\sin$ 的分子**必须带绝对值**（$\sin$ 恒正）。
+
+**由此得到面积公式：**
+
+$$\boxed{S_{\triangle PAB}=\frac12\lvert PA\rvert\lvert PB\rvert\sin\angle APB}$$
+
+若已知 $k_{PA}$、$k_{PB}$ 和 $P$ 的位置，先用上面公式求 $\sin$，再乘两段距离即可。
+
+**例**　抛物线 $y^2=4x$，过 $A(1,2)$、$B(4,-4)$ 的切线交于 $P(-2,-1)$。求 $\cos\angle APB$ 与 $S_{\triangle PAB}$。
+
+**解：**
+
+**第一步：算两条斜率。**
+
+$$k_{PA}=\frac{2-(-1)}{1-(-2)}=\frac33=1,\qquad k_{PB}=\frac{-4-(-1)}{4-(-2)}=\frac{-3}{6}=-\frac12$$
+
+**第二步：代入 $\cos$ 公式。**
+
+$$\cos\angle APB=\frac{1+1\times\left(-\frac12\right)}{\sqrt{(1+1)\left(1+\frac14\right)}}=\frac{\frac12}{\sqrt{2\times\frac54}}=\frac{\frac12}{\sqrt{\frac52}}=\frac{1}{\sqrt{10}}$$
+
+**第三步：求 $\sin$。**
+
+$$\sin\angle APB=\frac{\left\lvert1-\left(-\frac12\right)\right\rvert}{\sqrt{\frac52}}=\frac{\frac32}{\sqrt{\frac52}}=\frac{3}{\sqrt{10}}$$
+
+**第四步：算面积。**
+
+$$\lvert PA\rvert=\sqrt{3^2+3^2}=3\sqrt2,\qquad\lvert PB\rvert=\sqrt{6^2+(-3)^2}=3\sqrt5$$
+
+$$S=\frac12\cdot3\sqrt2\cdot3\sqrt5\cdot\frac{3}{\sqrt{10}}=\frac12\cdot9\sqrt{10}\cdot\frac{3}{\sqrt{10}}=\frac{27}{2}$$
+
+**答案：$\cos\angle APB=\dfrac{1}{\sqrt{10}}$，$S_{\triangle PAB}=\dfrac{27}{2}$。**
+
+> **交叉验证（向量法）：** $\overrightarrow{PA}=(3,3)$、$\overrightarrow{PB}=(6,-3)$，点积 $=18-9=9$，$\lvert PA\rvert\lvert PB\rvert=3\sqrt2\cdot3\sqrt5=9\sqrt{10}$，$\cos=\dfrac{9}{9\sqrt{10}}=\dfrac{1}{\sqrt{10}}$ ✓ 两种方法一致。
+>
+> **这也是阿基米德三角形的经典数据：** $S_{\triangle PAB}=\dfrac{27}{2}=13.5$，弓形面积 $=\dfrac23\times\dfrac{27}{2}=9$ ✓（与前面抛物线的结论完全吻合。）
+
+**什么时候用：**
+- 求 $\angle APB$ 的正弦/余弦/正切（尤其是要判锐钝）；
+- 已知 $\lvert PA\rvert$、$\lvert PB\rvert$ 求面积；
+- 反过来：**已知面积**，用 $S=\frac12\lvert PA\rvert\lvert PB\rvert\sin\theta$ 反解参数。
+
+> **易错：** 求 $\tan$ 时若 $1+k_1k_2=0$，说明两线**垂直**，$\theta=90°$，此时 $\tan$ 不存在，要单独注明。
+
+---
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

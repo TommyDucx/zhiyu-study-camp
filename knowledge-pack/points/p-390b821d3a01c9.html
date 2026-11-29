@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4.3 统一极坐标方程</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 4.3 统一极坐标方程
+
+以**焦点为极点**、对称轴为极轴，则三种曲线统一为
+
+$$\boxed{\rho=\dfrac{l}{1-e\cos\theta}}$$
+
+其中 $l$ 为半通径：椭圆、双曲线 $l=\dfrac{b^2}{a}$；抛物线 $l=p$。
+
+**推导：** 设焦点到准线的距离为 $d$，点 $P(\rho,\theta)$ 到准线的距离为 $\rho\cos\theta+d$（准线在焦点左侧）。由第二定义：
+
+$$\dfrac{\rho}{\rho\cos\theta+d}=e\quad\Longrightarrow\quad\rho(1-e\cos\theta)=ed$$
+
+而 $ed=l$（椭圆：$e\cdot\left(\dfrac{a^2}{c}-c\right)=e\cdot\dfrac{b^2}{c}=\dfrac{b^2}{a}$ ✓；抛物线：$1\cdot p=p$ ✓），故
+
+$$\rho=\dfrac{l}{1-e\cos\theta}$$
+
+**直接推论：** 焦点弦 $\lvert AB\rvert=\dfrac{l}{1-e\cos\theta}+\dfrac{l}{1+e\cos\theta}=\dfrac{2l}{1-e^2\cos^2\theta}$。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

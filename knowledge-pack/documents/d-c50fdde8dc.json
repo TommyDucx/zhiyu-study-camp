@@ -1,0 +1,49 @@
+{
+  "id": "d-c50fdde8dc",
+  "source": "物理/实验专题/00-总览.html",
+  "fileName": "00-总览.html",
+  "title": "总览",
+  "pageTitle": "物理 · 实验专题",
+  "subject": "物理",
+  "folderPath": "实验专题",
+  "sourceModified": 1795232041941.773,
+  "css": "styles/d-c50fdde8dc.css",
+  "points": [
+    {
+      "id": "p-eb3dc87bf9e316",
+      "title": "02怎么用",
+      "level": 2,
+      "order": 1,
+      "file": "points/p-eb3dc87bf9e316.html",
+      "headingPath": [],
+      "excerpt": "02怎么用 时间建议考前 1 小时只看每份文档末尾的「速查卡」——两份加起来不到 3 页考前 1 天过一遍两份的「例题精讲」，遮住解析自己做，错的重点看平时按小节顺序精读，重点在「误差分析」——这是实验题的主要得分点"
+    },
+    {
+      "id": "p-3c08e6928ffd11",
+      "title": "03两份文档的固定结构",
+      "level": 2,
+      "order": 2,
+      "file": "points/p-3c08e6928ffd11.html",
+      "headingPath": [],
+      "excerpt": "03两份文档的固定结构 每部分都是同样的七段，方便反复查： 实验原理 → 器材装置 → 实验步骤 → 数据处理 → 误差分析 → 注意事项 → 例题精讲 其中误差分析是实验题的核心考点，两份都单独成节，并且给出「操作 → 测量值偏大还是偏小」的对照表。"
+    },
+    {
+      "id": "p-5b970361ac8050",
+      "title": "04期中考频参考",
+      "level": 2,
+      "order": 3,
+      "file": "points/p-5b970361ac8050.html",
+      "headingPath": [],
+      "excerpt": "04期中考频参考 下表是从 6 所深圳名校近两年期中卷里统计出来的（详见《公式与重点速查》开头的「考频速览」）： 实验6 卷命中说明测电阻实验（伏安法 / 多用电表 / 电阻率）5/6电学部分最稳的得分点 → 见《电学实验综合》测电源电动势与内阻—期末必考；含三种误差分析与安阻/伏阻法单摆测重力加速度2/6宝安中学、多校联考出过电容器探究—与单摆同属「新教材必考实验」，答题模板通用"
+    },
+    {
+      "id": "p-010b200dea25c1",
+      "title": "05技术说明",
+      "level": 2,
+      "order": 4,
+      "file": "points/p-010b200dea25c1.html",
+      "headingPath": [],
+      "excerpt": "05技术说明 图全部是自绘 SVG（物理_work/figs_exp.py、figs_ckt.py），可无损缩放，打印清晰；公式用 KaTeX 渲染，Markdown 源文件里就是 $...$，改起来方便；校验：check_math.mjs（公式）+ check_phy.py（图的几何）+ quickcheck.mjs（成品渲染）。"
+    }
+  ]
+}

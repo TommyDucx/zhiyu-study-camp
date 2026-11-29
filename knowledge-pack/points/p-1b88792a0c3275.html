@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>（拓展）最值问题的四件工具</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### （拓展）最值问题的四件工具
+
+> **什么时候用：** 上面的判别式法／均值不等式都卡住时，按“参数方程 → 柯西 → 判别式 → 几何转化”的顺序试。
+
+**（1）参数方程 + 辅助角公式**
+
+椭圆上点设为 $(a\cos\theta, b\sin\theta)$，则形如 $\alpha x + \beta y$、$\dfrac{x^2}{\alpha} + \dfrac{y^2}{\beta}$ 的式子都化为 $A\sin(\theta+\varphi)$ 型，最值立得。
+
+**（2）柯西不等式**
+
+$$\left(\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2}\right)\left(A^2a^2 + B^2b^2\right) \geq (Ax + By)^2$$
+
+由 $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$ 得
+
+$$|Ax + By| \leq \sqrt{A^2a^2 + B^2b^2}$$
+
+**这正是"截距型最值" $\alpha x + \beta y$ 的通用公式**（比判别式法快）。
+
+**（3）判别式法（设目标量为参数）**
+
+令 $t = \alpha x + \beta y$，与曲线方程联立，由 $\Delta \geq 0$ 求 $t$ 的范围。
+
+**（4）几何转化**
+
+- 到定点距离：$d = \rvert PC\rvert \pm r$（$C$ 为中心）类；
+- 到定直线距离：用切线平行于该直线求解；
+- 面积：拆成同底三角形，或用仿射变换。
+
+**例（柯西不等式最快）：** 求 $P$ 在椭圆 $\dfrac{x^2}{9} + \dfrac{y^2}{4} = 1$ 上时，$3x + 4y$ 的最大值。
+
+**解：** 由柯西不等式：
+
+$$\left(\dfrac{x^2}{9} + \dfrac{y^2}{4}\right)\left(3^2\cdot 9 + 4^2\cdot 4\right) \geq (3x + 4y)^2$$
+
+$$1 \times (81 + 64) \geq (3x+4y)^2 \quad \Longrightarrow \quad |3x + 4y| \leq \sqrt{145}$$
+
+当 $\dfrac{x/3}{3\cdot 3} = \dfrac{y/4}{4\cdot 4}$（柯西取等条件），即 $x = \dfrac{27}{\sqrt{145}}$、$y = \dfrac{64}{\sqrt{145}}$ 时取到最大值 $\sqrt{145}$。
+
+**对比判别式法：** 需要设 $3x + 4y = t$、代入消元、算 $\Delta$、解不等式——柯西不等式**一步到位**。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

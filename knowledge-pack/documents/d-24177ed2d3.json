@@ -1,0 +1,49 @@
+{
+  "id": "d-24177ed2d3",
+  "source": "化学/必修一/示意图总览.html",
+  "fileName": "示意图总览.html",
+  "title": "示意图总览",
+  "pageTitle": "必修一《化学物质及其变化》 示意图总览",
+  "subject": "化学",
+  "folderPath": "必修一",
+  "sourceModified": 1795274738997.76,
+  "css": "styles/d-24177ed2d3.css",
+  "points": [
+    {
+      "id": "p-7df7eaeb5c5284",
+      "title": "0101-第1章-物质及其变化",
+      "level": 2,
+      "order": 0,
+      "file": "points/p-7df7eaeb5c5284.html",
+      "headingPath": [],
+      "excerpt": "0101-第1章-物质及其变化 图 2 分散系的分类与比较分散系分散质粒子直径外观能否透过滤纸能否透过半透膜稳定性溶液< 1 nm均一、透明能能稳定胶体1 ~ 100 nm较均一、透明能不能较稳定浊液> 100 nm不均一、不透明不能不能不稳定三种分散系的本质区别：分散质粒子直径大小胶体的本质特征 → 丁达尔效应、电泳、聚沉等性质b1-1-dispersion 图 4 电解质与非电解质电解质：在水溶液里或熔融状态下能导电的化合物强电解质完全电离，用「=」强酸、强碱、大多数盐如 NaCl、HCl、NaOH弱电解质部分"
+    },
+    {
+      "id": "p-6d8e98fc8c6314",
+      "title": "0202-第2章-海水中的重要元素",
+      "level": 2,
+      "order": 1,
+      "file": "points/p-6d8e98fc8c6314.html",
+      "headingPath": [],
+      "excerpt": "0202-第2章-海水中的重要元素 图 6 氯水的成分与漂白原理新制氯水的成分三分子的来源Cl2 —— 溶解的氯气（黄绿色）HClO —— 氯气与水反应生成H2O —— 溶剂四离子的来源H+、Cl−、ClO−、OH−（HCl 与 HClO 电离 + 水的漂白成分是 HClO① HClO 具有强氧化性，能使有色物质② HClO 是弱酸（比 H2CO3 还③ HClO 不稳定，见光分解： 2HClO —光照→ 2HCl + ④ 干燥的 Cl2 无漂白性，湿润的才有漂白液与漂白粉漂白液：Cl2 + 2NaOH = NaC"
+    },
+    {
+      "id": "p-8e34b144a8955c",
+      "title": "0303-第3章-铁-金属材料",
+      "level": 2,
+      "order": 2,
+      "file": "points/p-8e34b144a8955c.html",
+      "headingPath": [],
+      "excerpt": "0303-第3章-铁-金属材料 图 6 铝的化合物：两性氧化物与两性氢氧化物AlAl2O3Al(OH)3O2 / 加热Al(OH)3 —Δ→ Al2O3 + H2O两性的含义：既能与强酸反应，又能与强碱反应Al2O3 + 6H+ = 2Al3+ + 3H2O Al2O3 + 2OH− = 2AlO2− + H2OAl(OH)3 + 3H+ = Al3+ + 3H2O Al(OH)3 + OH− = AlO2− + 2H2OAl(OH)3 的制取：为什么不用 NaOH？若用 NaOH 溶液：Al3+ + 4OH− ="
+    },
+    {
+      "id": "p-c7585a47c74dcd",
+      "title": "0404-第4章-物质结构-元素周期律",
+      "level": 2,
+      "order": 3,
+      "file": "points/p-c7585a47c74dcd.html",
+      "headingPath": [],
+      "excerpt": "0404-第4章-物质结构-元素周期律 图 5 碱金属元素性质的递变碱金属（ⅠA 族）：Li、Na、K、Rb、Cs，最外层都是 1 个电子项目LiNaKRbCs与 O2 反应生成 Li2O常温 Na2O更剧烈，生成超氧化更剧烈最剧烈与水反应较慢剧烈更剧烈，轻微爆炸爆炸爆炸最高价氧化物对应水化LiOH 中强碱NaOH 强碱KOH 强碱RbOH 强碱CsOH 最强碱原子半径小→→→大金属性弱→→→强规律：同主族从上到下，金属性增强、与水（酸）反应越来越剧烈b1-4-alkali 图 1 原子的构成原子核质子 Z 个中子"
+    }
+  ]
+}

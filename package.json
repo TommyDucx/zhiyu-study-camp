@@ -1,14 +1,15 @@
 {
   "name": "zhiyu-study-camp",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
-  "description": "A local-first gamified reader for a complete hierarchical review library.",
+  "description": "A local-first knowledge-point reader with per-point mastery rewards, outline and constellation navigation.",
   "type": "commonjs",
   "scripts": {
     "test": "node --test",
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",
-    "verify": "npm test && npm run build && npm run check"
+    "verify": "npm test && npm run build && npm run check",
+    "pack": "node scripts/build-knowledge-pack.mjs"
   },
   "engines": {
     "node": ">=20"

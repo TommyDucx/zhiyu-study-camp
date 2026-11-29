@@ -1,0 +1,52 @@
+
+  @page { size: A4; margin: 17mm 16mm 15mm 16mm; }
+  * { box-sizing: border-box; }
+  body{
+    font-family:"Songti SC","STSong","SimSun",serif;
+    font-size:10.2pt; line-height:1.72; color:#1a1a1a; margin:0;
+    -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  h1{ font-family:"Heiti SC","STHeiti","Microsoft YaHei",sans-serif;
+      font-size:16pt; color:#1E4B3E; margin:0 0 8pt 0; padding-bottom:3pt;
+      border-bottom:1.4pt solid #1E4B3E; page-break-after:avoid; letter-spacing:.5pt;}
+  h2{ font-family:"Heiti SC","STHeiti",sans-serif; font-size:11.4pt; color:#1E4B3E;
+      margin:11pt 0 4pt; page-break-after:avoid;}
+  h3{ font-family:"Heiti SC","STHeiti",sans-serif; font-size:10.2pt; color:#2F5D8C;
+      margin:8pt 0 3pt; page-break-after:avoid;}
+  p{ margin:0 0 5pt; text-align:justify; }
+  .lead{ font-weight:bold; color:#1E4B3E; }
+  ul,ol{ margin:2pt 0 6pt; padding-left:15pt; }
+  li{ margin-bottom:2.5pt; text-align:justify;}
+  table{ width:100%; border-collapse:collapse; font-size:8.6pt; line-height:1.5; margin:4pt 0 9pt;}
+  th{ background:#EFEADD; border-top:.9pt solid #B9AF97; border-bottom:.9pt solid #B9AF97;
+      padding:3pt 4pt; text-align:left; font-family:"Heiti SC",sans-serif; font-weight:bold;}
+  td{ border-bottom:.4pt solid #DED6C4; padding:3pt 4pt; vertical-align:top;}
+  tr{ page-break-inside:avoid; }
+  .note{ border:.7pt solid #C9D8CE; background:#F2F6F3; padding:6pt 8pt; margin:5pt 0 8pt;
+         font-size:9.5pt; page-break-inside:avoid; }
+  .warn{ border:.7pt solid #E3C8C4; background:#FBF3F1; padding:6pt 8pt; margin:5pt 0 8pt;
+         font-size:9.5pt; page-break-inside:avoid; }
+  .speech{ background:#FCFAF4; border-left:3pt solid #C97B3D; padding:8pt 10pt 8pt 11pt;
+           margin:6pt 0 9pt; font-family:"Kaiti SC","STKaiti",serif; font-size:10.6pt;
+           line-height:1.72; page-break-inside:auto;}
+  .speech p{ margin:0 0 4pt; }
+  .speech.tight{ font-size:10.4pt; line-height:1.62; }
+  .speech.tight p{ margin:0 0 3.4pt; }
+  .tag{ display:inline-block; font-family:"Heiti SC",sans-serif; font-size:8pt;
+        color:#8A6A48; border:.5pt solid #DCC9AE; border-radius:2pt; padding:0 3pt; margin-right:4pt;}
+  .cover{ text-align:center; padding-top:22mm; }
+  .cover .t1{ font-family:"Heiti SC",sans-serif; font-size:20pt; color:#1E4B3E; letter-spacing:1pt;}
+  .cover .t2{ font-size:12pt; margin-top:6pt; color:#333;}
+  .cover .t3{ font-family:"Heiti SC",sans-serif; font-size:9.5pt; color:#8A8A8A; margin-top:9pt; letter-spacing:.6pt;}
+  .rule{ width:60%; margin:12pt auto; border-top:.8pt solid #C97B3D; }
+  .kicker{ font-family:"Heiti SC",sans-serif; font-size:9pt; color:#C97B3D; letter-spacing:1.5pt;}
+  .small{ font-size:8.6pt; color:#666; }
+  .pb{ page-break-before:always; }
+
+
+html,body{margin:0!important;padding:0!important;min-height:100%;overflow-x:hidden!important}
+body{display:block!important}
+.zy-point{max-width:980px;margin:0 auto;padding:30px clamp(16px,4vw,44px) 72px;box-sizing:border-box}
+.zy-point img,.zy-point svg,.zy-point table,.zy-point iframe{max-width:100%}
+.zy-point .shell,.zy-point .wrap,.zy-point .layout,.zy-point .page-shell{display:block!important;width:auto!important;max-width:none!important;margin:0!important;padding:0!important;background:none!important}
+.zy-point nav,.zy-point aside,.zy-point header,.zy-point footer,.zy-point script{display:none!important}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>题型 1｜基因频率与基因型频率的计算</title>
+<link rel="stylesheet" href="../styles/d-1349c9a226.css">
+</head>
+<body>
+<main class="zy-point">
+<h3 id="s4-1">题型 1｜基因频率与基因型频率的计算</h3>
+<p><strong>通法：</strong> 先判断是「常染色体」还是「性染色体」；再判断是否满足遗传平衡条件。</p>
+<div class="box liti"><div class="cap">例题</div><p>某昆虫种群中，基因型为 AA 的个体占 30%，Aa 的个体占 60%，aa 的个体占 10%。则该种群中 A 的基因频率是（　）</p>
+<p>A. 30%　B. 45%　C. 60%　D. 75%</p></div>
+<details class="ans"><summary>查看解析</summary><div><p><strong>答案：C</strong></p>
+<p><strong>用公式：A 的基因频率 = AA 频率 + 1/2 × Aa 频率</strong></p>
+<ul><li>A = 30% + 1/2 × 60% = 30% + 30% = <strong>60%</strong></li></ul>
+<p><strong>验证（用个数法）</strong>：设共 100 个个体</p>
+<ul><li>A 的数目 = 30×2 + 60×1 = 120 个</li><li>等位基因总数 = 100×2 = 200</li><li>A 的频率 = 120/200 = <strong>60%</strong> √</li></ul></div></details>
+<div class="box liti"><div class="cap">例题</div><p>某人群中，每 10000 人中有一个白化病患者（白化病为常染色体隐性遗传）。则这个人群中白化病基因的基因频率约为（　）</p>
+<p>A. 1%　B. 2%　C. 0.1%　D. 10%</p></div>
+<details class="ans"><summary>查看解析</summary><div><p><strong>答案：A</strong></p>
+<p><strong>白化病患者基因型为 aa，基因型频率 = 1/10000。</strong></p>
+<p><strong>利用遗传平衡定律</strong>：aa = q<sup>2</sup></p>
+<ul><li>q<sup>2</sup> = 1/10000</li><li>q = √(1/10000) = <strong>1/100 = 1%</strong></li></ul>
+<p>所以白化病基因（a）的频率约为 <strong>1%</strong>。</p>
+<p><strong>延伸</strong>：A 的频率 p = 99%，携带者 Aa = 2pq = 2 × 0.99 × 0.01 ≈ <strong>1.98%</strong>。</p>
+<p><strong>关键</strong>：<strong>隐性遗传病用 q<sup>2</sup> 开方求基因频率</strong>，这是最常用的技巧。</p></div></details>
+<div class="box liti"><div class="cap">例题</div><p>某人群中男女各 500 人，其中男性色盲患者（XᵇY）有 30 人，女性色盲患者（XᵇXᵇ）有 2 人，女性携带者（XᴮXᵇ）有 40 人。则该人群中色盲基因（b）的频率约为（　）</p>
+<p>A. 3.6%　B. 4.8%　C. 7.2%　D. 14.4%</p></div>
+<details class="ans"><summary>查看解析</summary><div><p><strong>答案：B</strong></p>
+<p><strong>关键：X 染色体上的基因，男性的 X 只算 1 个。</strong></p>
+<p><strong>第一步，数 b 的数目：</strong></p>
+<ul><li>男性患者 30 人（XᵇY）→ 每个含 <strong>1 个</strong> b → 30 个</li><li>女性患者 2 人（XᵇXᵇ）→ 每个含 <strong>2 个</strong> b → 4 个</li><li>女性携带者 40 人（XᴮXᵇ）→ 每个含 <strong>1 个</strong> b → 40 个</li><li><strong>b 总数 = 30 + 4 + 40 = 74 个</strong></li></ul>
+<p><strong>第二步，数 X 染色体的总数：</strong></p>
+<ul><li>男性 500 人 → 每人 1 条 X → <strong>500</strong></li><li>女性 500 人 → 每人 2 条 X → <strong>1000</strong></li><li><strong>X 总数 = 500 + 1000 = 1500</strong></li></ul>
+<p><strong>第三步</strong>：b 的频率 = 74 ÷ 1500 ≈ <strong>4.9%</strong>，最接近 <strong>4.8%（B）</strong>。</p>
+<p><strong>关键</strong>：<strong>X 染色体基因频率计算时，男性的 X 只能算 1 条！</strong> 这是最高频的失分点。</p></div></details>
+
+</main>
+</body>
+</html>

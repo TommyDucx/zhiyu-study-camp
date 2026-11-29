@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>（拓展）定比分点与定比点差法 ★★</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### （拓展）定比分点与定比点差法 ★★
+
+**定比分点（复习）：** 若 $\overrightarrow{AP}=\lambda\overrightarrow{PB}$（$\lambda\neq-1$），则
+
+$$x_P=\frac{x_1+\lambda x_2}{1+\lambda},\qquad y_P=\frac{y_1+\lambda y_2}{1+\lambda}$$
+
+$\lambda>0$ 是**内分**，$-1<\lambda<0$ 是外分（$P$ 在 $AB$ 延长线上）。
+
+**反过来用（更常用）：** 由坐标反求 $\lambda$
+
+$$\lambda = \frac{x_P - x_1}{x_2 - x_P} = \frac{y_P - y_1}{y_2 - y_P}$$
+
+两个分量算出来必须**相等**——这是检验"三点是否共线"的快办法。
+
+**定比分点在圆锥曲线里的三种考法**
+
+**考法 ①：向量条件翻译成坐标（最常见）**
+
+题目给 $\overrightarrow{AP} = \lambda\overrightarrow{PB}$ 或 $\overrightarrow{PA} = \lambda\overrightarrow{AB}$，先统一成同一形式，再写出"和"的关系：
+
+$$x_1 + \lambda x_2 = (1+\lambda)x_P,\qquad y_1 + \lambda y_2 = (1+\lambda)y_P$$
+
+$\lambda = 1$ 就是中点（$x_1 + x_2 = 2x_M$），所以**中点弦是定比分点的特例**。
+
+**考法 ②：焦点弦的定比（与离心率挂钩）★**
+
+过焦点 $F$ 的弦 $AB$，若 $\overrightarrow{AF} = \lambda\overrightarrow{FB}$（$\lambda > 0$，$A$、$B$ 在 $F$ 两侧），设弦的倾斜角为 $\theta$，则
+
+$$e\lvert\cos\theta\rvert = \frac{\lvert\lambda - 1\rvert}{\lambda + 1}$$
+
+- **抛物线**（$e = 1$）：$\lvert\cos\theta\rvert = \dfrac{\lvert\lambda-1\rvert}{\lambda+1}$，且 $|AB| = \dfrac{2p}{\sin^2\theta}$；
+- **椭圆/双曲线**：由上式解出 $\cos\theta$，再由 $\tan\theta$ 得斜率。
+
+**用途：** 题目给"焦点弦被焦点分成 $1:2$"这类条件，**不用联立**，直接由 $\lambda$ 求倾角或离心率。
+
+> **推导思路（一步）：** 由焦半径 $|AF| = a - ex_A$、$|BF| = a - ex_B$ 与 $x_A = c + |AF|\cos\theta$、$x_B = c - |BF|\cos\theta$ 联立消去 $x$，即得上式。
+
+**考法 ③：面积比 = 底边比**
+
+若 $A$、$B$、$P$ 共线且 $\overrightarrow{AP} = \lambda\overrightarrow{PB}$，$O$ 为任意一点，则
+
+$$\frac{S_{\triangle OAP}}{S_{\triangle OPB}} = \frac{|AP|}{|PB|} = \lvert\lambda\rvert$$
+
+**用途：** 求"三角形面积被分割成几比几"时，不必算两个面积，直接换成线段比，再用定比分点求坐标。
+
+**定比点差法：点差法的"分点版"**
+
+设 $A(x_1,y_1)$、$B(x_2,y_2)$ 在 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ 上，$P$ 满足 $\overrightarrow{AP}=\lambda\overrightarrow{PB}$。
+
+把 $A$ 的方程乘 $1$、$B$ 的方程乘 $\lambda^2$，**相减**：
+
+$$\frac{x_1^2-\lambda^2x_2^2}{a^2}+\frac{y_1^2-\lambda^2y_2^2}{b^2}=1-\lambda^2$$
+
+两边**因式分解**：
+
+$$\frac{(x_1-\lambda x_2)(x_1+\lambda x_2)}{a^2}+\frac{(y_1-\lambda y_2)(y_1+\lambda y_2)}{b^2}=1-\lambda^2$$
+
+用 $x_1+\lambda x_2=(1+\lambda)x_P$、$y_1+\lambda y_2=(1+\lambda)y_P$：
+
+$$(1+\lambda)\left[\frac{(x_1-\lambda x_2)x_P}{a^2}+\frac{(y_1-\lambda y_2)y_P}{b^2}\right]=(1-\lambda)(1+\lambda)$$
+
+约去 $1+\lambda$：
+
+$$\boxed{\frac{(x_1-\lambda x_2)x_P}{a^2}+\frac{(y_1-\lambda y_2)y_P}{b^2}=1-\lambda}$$
+
+**这条式子的价值：** 它把"两个点在曲线上"这个**二次**信息，压缩成一条关于 $x_2$、$y_2$ 的**一次**关系——比"把 $x_1=3-2x_2$ 代回椭圆"少一半计算。
+
+**中点弦是 $\lambda=1$ 的特例：** 代入 $\lambda=1$，右边为 $0$：
+
+$$\frac{(x_1-x_2)x_M}{a^2}+\frac{(y_1-y_2)y_M}{b^2}=0\quad\Longrightarrow\quad k_{AB}=-\frac{b^2x_M}{a^2y_M}$$
+
+正是熟悉的点差法结论（此时 $P$ 就是中点 $M$）。
+
+**例**　椭圆 $\dfrac{x^2}{4}+y^2=1$，过点 $P(1,0)$ 的直线交椭圆于 $A$、$B$，且 $\overrightarrow{AP}=2\overrightarrow{PB}$，求直线 $AB$ 的方程。
+
+**解：**
+
+**第一步：由定比分点写出"和"。** $\lambda=2$、$P(1,0)$：
+
+$$x_1+2x_2=3,\qquad y_1+2y_2=0\quad\Longrightarrow\quad y_1=-2y_2$$
+
+**第二步：套定比点差公式。** $a^2=4$、$b^2=1$、$x_P=1$、$y_P=0$：
+
+$$\frac{(x_1-2x_2)\cdot1}{4}+\frac{(y_1-2y_2)\cdot0}{1}=1-2=-1$$
+
+第二项因为 $y_P=0$ **直接消失**：
+
+$$x_1-2x_2=-4$$
+
+**第三步：联立求和、差。**
+
+$$\begin{cases}x_1+2x_2=3\\ x_1-2x_2=-4\end{cases}\quad\Longrightarrow\quad x_1=-\frac12,\quad x_2=\frac74$$
+
+**第四步：求 $y$ 与直线。** 由 $x_2=\dfrac74$ 在椭圆上：
+
+$$y_2^2=1-\frac{49/16}{4}=1-\frac{49}{64}=\frac{15}{64}\quad\Longrightarrow\quad y_2=\mp\frac{\sqrt{15}}{8}$$
+
+$y_1=-2y_2=\pm\dfrac{\sqrt{15}}{4}$，即 $A\left(-\dfrac12,\dfrac{\sqrt{15}}{4}\right)$、$B\left(\dfrac74,-\dfrac{\sqrt{15}}{8}\right)$。
+
+$$k=\frac{-\frac{\sqrt{15}}{8}-\frac{\sqrt{15}}{4}}{\frac74+\frac12}=\frac{-\frac{3\sqrt{15}}{8}}{\frac94}=-\frac{\sqrt{15}}{6}$$
+
+**答案：$y=\pm\dfrac{\sqrt{15}}{6}(x-1)$。**
+
+> **对比：** 不用定比点差的话，要把 $x_1=3-2x_2$、$y_1=-2y_2$ 代回椭圆解二次方程；定比点差**一行**给出 $x_1-2x_2=-4$，直接降为一次。
+
+**什么时候用：** 题目给"$\overrightarrow{AP}=\lambda\overrightarrow{PB}$"且 $\lambda$ **已知**，要求直线方程、某点坐标或弦长。
+
+---
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

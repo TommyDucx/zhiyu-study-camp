@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四、双曲线：形式完全相同 ★★</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 四、双曲线：形式完全相同 ★★
+
+**结论：** 双曲线 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ 的左、右顶点 $A(-a,0)$、$B(a,0)$，弦 $MN$ 交 $x$ 轴于 $Q(m,0)$，则
+
+$$\boxed{\frac{k_{AM}}{k_{BN}} = \frac{a-m}{a+m}}$$
+
+**与椭圆的公式一模一样**，连符号都相同。
+
+**证明（同参数法）：** 设 $M(a\sec\alpha,\,b\tan\alpha)$、$N(a\sec\beta,\,b\tan\beta)$，仍记 $u=\tan\dfrac\alpha2$、$v=\tan\dfrac\beta2$：
+
+$$k_{AM} = \frac{b\tan\alpha}{a\sec\alpha+a} = \frac{b}{a}\cdot\frac{\sin\alpha}{1+\cos\alpha} = \frac{b}{a}u,\qquad k_{BN} = \frac{b\tan\beta}{a\sec\beta-a} = \frac{b}{a}\cdot\frac{\sin\beta}{1-\cos\beta} = \frac{b}{a}\cdot\frac1v$$
+
+（注意：这里 **$k_{BN}$ 不带负号**，与椭圆不同！因为 $\sec\beta-1=\dfrac{1-\cos\beta}{\cos\beta}>0$ 的符号处理方式相反。）
+
+同样的截距计算给出
+
+$$m = a\cdot\frac{1-uv}{1+uv} \;\Longrightarrow\; uv = \frac{a-m}{a+m}$$
+
+（也与椭圆**互为倒数形式**。）于是
+
+$$\frac{k_{AM}}{k_{BN}} = \frac{\frac ba u}{\frac ba\cdot\frac1v} = uv = \frac{a-m}{a+m} \qquad\blacksquare$$
+
+> **两个"相反"恰好抵消：** 椭圆里 $k_{BN}$ 带负号、$uv=\frac{m-a}{m+a}$；双曲线里 $k_{BN}$ 不带负号、$uv=\frac{a-m}{a+m}$。一负一倒，结果殊途同归——这就是两种曲线结论完全同形的原因。
+
+> **双曲线的注意点：** ①同支上两点时 $k_{AM}$、$k_{BN}$ 都存在且公式成立；②异支时 $MN$ 必与 $x$ 轴相交于 $m$ 满足 $|m|<a$，公式仍然成立；③$m=\pm a$ 时 $MN$ 过顶点，退化为切线，需单独讨论。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

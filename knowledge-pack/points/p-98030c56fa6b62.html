@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>7.2 定比点差法（"分点弦"）</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 7.2 定比点差法（"分点弦"）
+
+**设定：** $A$、$B$ 在曲线上，$P$ 满足 $\overrightarrow{AP}=\lambda\overrightarrow{PB}$（$\lambda>0$，$\lambda\neq1$），即
+
+$$x_P=\dfrac{x_1+\lambda x_2}{1+\lambda},\qquad y_P=\dfrac{y_1+\lambda y_2}{1+\lambda}$$
+
+**推导：** 把 $A$、$B$ 的方程分别乘以 $1$ 与 $\lambda^2$ 后**相减**：
+
+$$\dfrac{x_1^2-\lambda^2x_2^2}{a^2}+\dfrac{y_1^2-\lambda^2y_2^2}{b^2}=1-\lambda^2$$
+
+左边因式分解：
+
+$$\dfrac{(x_1-\lambda x_2)(x_1+\lambda x_2)}{a^2}+\dfrac{(y_1-\lambda y_2)(y_1+\lambda y_2)}{b^2}=1-\lambda^2$$
+
+用 $x_1+\lambda x_2=(1+\lambda)x_P$、$y_1+\lambda y_2=(1+\lambda)y_P$：
+
+$$(1+\lambda)\left[\dfrac{(x_1-\lambda x_2)x_P}{a^2}+\dfrac{(y_1-\lambda y_2)y_P}{b^2}\right]=1-\lambda^2=(1-\lambda)(1+\lambda)$$
+
+$$\Longrightarrow\quad\boxed{\dfrac{(x_1-\lambda x_2)x_P}{a^2}+\dfrac{(y_1-\lambda y_2)y_P}{b^2}=1-\lambda}$$
+
+**用法：** 这个式子把"差向量"与"分点 $P$"联系起来。配合 $A$、$B$、$P$ 共线（同一条直线），可以不解出 $A$、$B$ 而直接求出参数。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

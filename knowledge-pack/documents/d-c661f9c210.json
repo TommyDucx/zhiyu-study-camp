@@ -1,0 +1,209 @@
+{
+  "id": "d-c661f9c210",
+  "source": "化学/必修二/03-第7章-有机化合物/第7章-有机化合物-知识点整理.html",
+  "fileName": "第7章-有机化合物-知识点整理.html",
+  "title": "第7章 · 有机化合物",
+  "pageTitle": "第7章 有机化合物",
+  "subject": "化学",
+  "folderPath": "必修二/03-第7章-有机化合物",
+  "sourceModified": 1795274721520.1814,
+  "css": "styles/d-c661f9c210.css",
+  "points": [
+    {
+      "id": "p-dcd274a9fe66e4",
+      "title": "7.1 认识有机化合物",
+      "level": 3,
+      "order": 0,
+      "file": "points/p-dcd274a9fe66e4.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "7.1 认识有机化合物 图 1 有机化合物的基本概念有机物 vs 无机物有机物：含碳的化合物（CO、CO2、碳特点：多数难溶于水、易溶于有机溶剂 熔点低、易燃烧、反应速率慢碳原子最外层 4 个电子，成 4 个共关键概念官能团：决定有机物特性的原子或原子团同系物：结构相似、组成相差 n 个 C同分异构体：分子式相同、结构不同烃：仅含 C、H 两种元素的有机物常见官能团官能团名称典型物质性质C=C碳碳双键乙烯加成、加聚—OH羟基乙醇与钠反应、酯化、氧化—COOH羧基乙酸酸性、酯化—CHO醛基乙醛氧化（银镜）图 1 有机"
+    },
+    {
+      "id": "p-0ffec8ffc79f2a",
+      "title": "7.2 乙烯与有机高分子材料",
+      "level": 3,
+      "order": 1,
+      "file": "points/p-0ffec8ffc79f2a.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "7.2 乙烯与有机高分子材料 图 5 乙烯的结构与加成反应结构特点CC6 个原子共平面，键角约 120°含碳碳双键（C=C），是乙烯的官能团双键不能旋转，故分子为平面结构化学性质① 氧化：燃烧，火焰明亮并伴有黑烟② 加成（使溴水褪色）： CH2=CH2 + Br2 → CH2B③ 加聚：n CH2=CH2 → [CH2—④ 能使酸性 KMnO4 褪色鉴别甲烷与乙烯的两把「尺子」① 通入溴水：褪色的是乙烯 ② 通入酸性 KMnO4：褪色的是乙烯注意：SO2 也能使两者褪色，故鉴别前须先除去 SO2加成反应：有机物分子"
+    },
+    {
+      "id": "p-44d86eff87f1bd",
+      "title": "7.3 乙醇与乙酸",
+      "level": 3,
+      "order": 2,
+      "file": "points/p-44d86eff87f1bd.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "7.3 乙醇与乙酸 图 8 乙醇的性质结构与物理性质CH3 — CH2 — OH官能团：羟基（—OH）无色有特殊香味的液体，密度比水小能与水以任意比互溶化学性质（四个反应）① 与钠：2CH3CH2OH + 2Na → 2② 燃烧：C2H5OH + 3O2 → 2CO2③ 催化氧化：2CH3CH2OH + O2 → ④ 酯化：与乙酸反应生成乙酸乙酯乙醇的「三断键」：与钠反应断 O—H；催化氧化断 O—H 与α-C 上的 C—H；酯化断 O—H注意：与钠反应比水与钠反应缓和（乙醇羟基上的 H 不如水活泼）乙醇的用途燃料"
+    },
+    {
+      "id": "p-b2a4b76bd0697e",
+      "title": "7.4 基本营养物质",
+      "level": 3,
+      "order": 3,
+      "file": "points/p-b2a4b76bd0697e.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "7.4 基本营养物质 图 10 糖类糖类：多羟基醛或多羟基酮，以及能水解生成它们的化合物（又称碳水化合物）类别代表物分子式关键性质单糖葡萄糖C6H12O6不能水解；含 —CHO，能发生银镜单糖果糖C6H12O6与葡萄糖互为同分异构体二糖蔗糖C12H22O11水解生成葡萄糖与果糖二糖麦芽糖C12H22O11水解只生成葡萄糖多糖淀粉(C6H10O5)n遇碘变蓝；水解最终生成葡萄糖多糖纤维素(C6H10O5)n水解最终生成葡萄糖；不能水解为单糖的是它注意：淀粉与纤维素分子式表示形式相同但 n 值不同，不互为同分异构体图 "
+    },
+    {
+      "id": "p-0310b902ee0cc4",
+      "title": "02二、规律与结论速记",
+      "level": 2,
+      "order": 4,
+      "file": "points/p-0310b902ee0cc4.html",
+      "headingPath": [],
+      "excerpt": "02二、规律与结论速记 ① 五个代表物一览 物质官能团特征反应现象甲烷无取代（光照）与 ClX2\\ce{Cl2}ClX2​ 光照生成混合物乙烯C=C\\ce{C=C}C=C加成使溴水褪色苯无（特殊）取代、加成溴水不褪色（萃取）乙醇−OH\\ce{-OH}−OH与钠、催化氧化与钠反应放 HX2\\ce{H2}HX2​乙酸−COOH\\ce{-COOH}−COOH酯化与乙醇生成有果香味的酯 ② 取代 vs 加成 取代反应加成反应特点分步、产物为混合物只上不下、产物唯一实例CHX4+ClX2\\ce{CH4 + Cl2}CHX4​"
+    },
+    {
+      "id": "p-038fabf739697b",
+      "title": "易错自测",
+      "level": 3,
+      "order": 5,
+      "file": "points/p-038fabf739697b.html",
+      "headingPath": [
+        "03三、易错易混清单"
+      ],
+      "excerpt": "易错自测 判断正误，并说明理由。 含有碳元素的化合物都是有机物。甲烷能使酸性 KMnOX4\\ce{KMnO4}KMnOX4​ 溶液褪色。甲烷与氯气在光照下反应，可得到纯净的一氯甲烷。烷烃的通式是 CXnHX2n+2\\ce{C_nH_{2n+2}}CXn​HX2n+2​​，随碳原子数增多，沸点逐渐升高。同系物的分子式相同，结构相似。CX4HX10\\ce{C4H10}CX4​HX10​ 只有一种结构。乙烯能使溴水和酸性 KMnOX4\\ce{KMnO4}KMnOX4​ 溶液都褪色。乙烯使酸性 KMnOX4\\ce{KMnO"
+    },
+    {
+      "id": "p-7b8d9700903547",
+      "title": "题型 1 有机物的结构与性质推断",
+      "level": 3,
+      "order": 6,
+      "file": "points/p-7b8d9700903547.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 1 有机物的结构与性质推断 通法：先找官能团，再由官能团推性质。"
+    },
+    {
+      "id": "p-53192cfede0de4",
+      "title": "题型 2 同分异构体的书写与计数",
+      "level": 3,
+      "order": 7,
+      "file": "points/p-53192cfede0de4.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 2 同分异构体的书写与计数 通法：按「主链由长到短」逐一列举，注意避免重复。"
+    },
+    {
+      "id": "p-3badf2e4244602",
+      "title": "题型 3 有机反应类型的判断",
+      "level": 3,
+      "order": 8,
+      "file": "points/p-3badf2e4244602.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 3 有机反应类型的判断 通法：看反应前后结构变化——「有原子被替换」是取代，「有不饱和键打开」是加成。"
+    },
+    {
+      "id": "p-06651ae4ac10cf",
+      "title": "题型 4 实验现象的描述与解释",
+      "level": 3,
+      "order": 9,
+      "file": "points/p-06651ae4ac10cf.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 4 实验现象的描述与解释 通法：写清「操作 + 现象 + 结论」三要素，注意实验安全的细节。"
+    },
+    {
+      "id": "p-df5bb6f1edee6a",
+      "title": "表 1 五个代表物速查",
+      "level": 3,
+      "order": 10,
+      "file": "points/p-df5bb6f1edee6a.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 1 五个代表物速查 物质分子式官能团特征反应关键现象甲烷CHX4\\ce{CH4}CHX4​无光照取代与 ClX2\\ce{Cl2}ClX2​ 生成混合物乙烯CX2HX4\\ce{C2H4}CX2​HX4​C=C\\ce{C=C}C=C加成使溴水褪色苯CX6HX6\\ce{C6H6}CX6​HX6​无取代、加成溴水不褪色乙醇CX2HX6O\\ce{C2H6O}CX2​HX6​O−OH\\ce{-OH}−OH与钠、氧化、酯化与钠缓慢放气乙酸CX2HX4OX2\\ce{C2H4O2}CX2​HX4​OX2​−COOH\\ce{-CO"
+    },
+    {
+      "id": "p-ff3ea1af5019eb",
+      "title": "表 2 反应类型速查",
+      "level": 3,
+      "order": 11,
+      "file": "points/p-ff3ea1af5019eb.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 2 反应类型速查 类型特点实例取代分步、产物为混合物CHX4+ClX2→光照CHX3Cl+HCl\\ce{CH4 + Cl2 ->[\\text{光照}] CH3Cl + HCl}CHX4​+ClX2​光照​CHX3​Cl+HCl加成只上不下、产物唯一CHX2=CHX2+BrX2→CHX2BrCHX2Br\\ce{CH2=CH2 + Br2 -> CH2BrCH2Br}CHX2​=CHX2​+BrX2​​CHX2​BrCHX2​Br加聚单体互相加成形成高分子nCHX2=CHX2→[CHX2−CHX2]Xnn\\ce{C"
+    },
+    {
+      "id": "p-113896bc295e10",
+      "title": "表 3 褪色反应速查",
+      "level": 3,
+      "order": 12,
+      "file": "points/p-113896bc295e10.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 3 褪色反应速查 试剂乙烯苯甲烷SOX2\\ce{SO2}SOX2​溴水褪色（加成）不褪色（萃取）不褪色褪色（还原）酸性 KMnOX4\\ce{KMnO4}KMnOX4​褪色（氧化）不褪色不褪色褪色（还原）"
+    },
+    {
+      "id": "p-2e7edd882e456a",
+      "title": "表 4 烷烃速查",
+      "level": 3,
+      "order": 13,
+      "file": "points/p-2e7edd882e456a.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 4 烷烃速查 项目内容通式CXnHX2n+2\\ce{C_nH_{2n+2}}CXn​HX2n+2​​结构特点碳碳单键，其余为 C−H\\ce{C-H}C−H 键物理性质递变随碳数增多：熔沸点升高、密度增大化学性质稳定；能燃烧；光照下可被卤素取代"
+    },
+    {
+      "id": "p-ecbd704d561c78",
+      "title": "表 5 糖类速查",
+      "level": 3,
+      "order": 14,
+      "file": "points/p-ecbd704d561c78.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 5 糖类速查 类别代表物分子式水解产物单糖葡萄糖CX6HX12OX6\\ce{C6H12O6}CX6​HX12​OX6​不水解单糖果糖CX6HX12OX6\\ce{C6H12O6}CX6​HX12​OX6​不水解二糖蔗糖CX12HX22OX11\\ce{C12H22O11}CX12​HX22​OX11​葡萄糖 + 果糖二糖麦芽糖CX12HX22OX11\\ce{C12H22O11}CX12​HX22​OX11​葡萄糖多糖淀粉(CX6HX10OX5)Xn\\ce{(C6H10O5)_n}(CX6​HX10​OX5​)Xn​"
+    },
+    {
+      "id": "p-6a679906b1c1a1",
+      "title": "表 6 蛋白质与油脂速查",
+      "level": 3,
+      "order": 15,
+      "file": "points/p-6a679906b1c1a1.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 6 蛋白质与油脂速查 项目内容蛋白质组成C\\ce{C}C、H\\ce{H}H、O\\ce{O}O、N\\ce{N}N（部分含 S\\ce{S}S）蛋白质官能团−NHX2\\ce{-NH2}−NHX2​、−COOH\\ce{-COOH}−COOH灼烧现象烧焦羽毛气味与浓硝酸显黄色变性条件加热、重金属盐、强酸碱（不可逆）盐析条件饱和 (NHX4)X2SOX4\\ce{(NH4)2SO4}(NHX4​)X2​SOX4​（可逆）油脂组成高级脂肪酸的甘油酯油与脂油含较多不饱和键（液态）；脂含较多饱和键（固态）皂化反应油脂在碱性条件下水"
+    },
+    {
+      "id": "p-88fc4435baf115",
+      "title": "表 7 重要方程式速查",
+      "level": 3,
+      "order": 16,
+      "file": "points/p-88fc4435baf115.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 7 重要方程式速查 反应方程式甲烷燃烧CHX4+2 OX2→点燃COX2+2 HX2O\\ce{CH4 + 2O2 ->[\\text{点燃}] CO2 + 2H2O}CHX4​+2OX2​点燃​COX2​+2HX2​O甲烷取代CHX4+ClX2→光照CHX3Cl+HCl\\ce{CH4 + Cl2 ->[\\text{光照}] CH3Cl + HCl}CHX4​+ClX2​光照​CHX3​Cl+HCl乙烯燃烧CX2HX4+3 OX2→点燃2 COX2+2 HX2O\\ce{C2H4 + 3O2 ->[\\text{点燃}"
+    },
+    {
+      "id": "p-e39254ac24af4b",
+      "title": "表 8 考前 30 秒自查",
+      "level": 3,
+      "order": 17,
+      "file": "points/p-e39254ac24af4b.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 8 考前 30 秒自查 [ ] 官能团找对了吗？（C=C\\ce{C=C}C=C、−OH\\ce{-OH}−OH、−COOH\\ce{-COOH}−COOH）[ ] 取代反应是「分步、混合物」；加成是「唯一」——记住了吗？[ ] 甲烷、苯都不能使 KMnOX4\\ce{KMnO4}KMnOX4​ 褪色，记住了吗？[ ] 乙烯使 KMnOX4\\ce{KMnO4}KMnOX4​ 褪色是氧化不是加成，对吧？[ ] 同分异构体的书写口诀用上了吗？[ ] 酯化实验：先乙醇、再浓硫酸、后乙酸，导管不插入液面——都对吗？[ ] 蔗糖"
+    }
+  ]
+}

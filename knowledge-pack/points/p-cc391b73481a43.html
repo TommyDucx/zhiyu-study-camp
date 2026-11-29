@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8.2 切线问题的完整结论</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 8.2 切线问题的完整结论
+
+**结论 1（相切条件）**　直线 $Ax+By+C=0$ 与椭圆相切 $\Longleftrightarrow$
+
+$$A^2a^2+B^2b^2=C^2$$
+
+**证明：** 由点到直线距离... 更直接：把 $y=\dfrac{-Ax-C}{B}$ 代入椭圆，令 $\Delta=0$ 化简即得。证毕。
+
+对双曲线：$A^2a^2-B^2b^2=C^2$；对抛物线 $y^2=2px$：$B^2p^2+2ACp=0$，即 $pB^2=2AC$。
+
+**结论 2（椭圆切线与坐标轴围成的三角形）**　椭圆在 $P(x_0,y_0)$ 处的切线与两坐标轴围成的三角形面积为
+
+$$S=\dfrac{a^2b^2}{2\lvert x_0y_0\rvert}\ \geq\ ab$$
+
+最小值为 $ab$，当 $x_0=\pm\dfrac{a}{\sqrt2}$、$y_0=\pm\dfrac{b}{\sqrt2}$ 时取到。
+
+**证明：** 切线 $\dfrac{x_0x}{a^2}+\dfrac{y_0y}{b^2}=1$ 的截距为 $\dfrac{a^2}{x_0}$、$\dfrac{b^2}{y_0}$，故 $S=\dfrac12\cdot\dfrac{a^2}{\lvert x_0\rvert}\cdot\dfrac{b^2}{\lvert y_0\rvert}$。
+
+又 $\dfrac{x_0^2}{a^2}+\dfrac{y_0^2}{b^2}=1$，由均值不等式 $\dfrac{\lvert x_0\rvert\lvert y_0\rvert}{ab}\leq\dfrac12$，即 $\lvert x_0y_0\rvert\leq\dfrac{ab}{2}$，故 $S\geq\dfrac{a^2b^2}{2\cdot ab/2}=ab$。证毕。
+
+**结论 3（双曲线切线与两渐近线围成的三角形）**　面积为**定值** $ab$。
+
+**证明：** 切线 $\dfrac{x_0x}{a^2}-\dfrac{y_0y}{b^2}=1$ 与渐近线 $y=\pm\dfrac bax$ 的交点横坐标分别为
+
+$$x_1=\dfrac{a^2b}{bx_0-ay_0},\qquad x_2=\dfrac{a^2b}{bx_0+ay_0}$$
+
+与原点构成的三角形面积
+
+$$S=\dfrac12\left\lvert x_1y_2-x_2y_1\right\rvert=\dfrac b a\lvert x_1x_2\rvert=\dfrac ba\cdot\dfrac{a^4b^2}{b^2x_0^2-a^2y_0^2}$$
+
+而由 $b^2x_0^2-a^2y_0^2=a^2b^2$，得 $S=\dfrac ba\cdot\dfrac{a^4b^2}{a^2b^2}=ab$。证毕。
+
+**结论 4（抛物线切线与 $x$ 轴的交点）**　$y^2=2px$ 在 $P(x_0,y_0)$ 处的切线与 $x$ 轴交于 $(-x_0,0)$。
+
+**证明：** 令 $y=0$ 代入 $y_0y=p(x+x_0)$，得 $x=-x_0$。证毕。
+
+> **几何意义：** 切点在 $x$ 轴上的投影是 $(x_0,0)$，交点与之关于原点对称。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四、调和性质（极线理论的核心）</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 四、调和性质（极线理论的核心）
+
+**定理：** 过点 $P$ 任作一条直线，与曲线交于 $A$、$B$ 两点，与 $P$ 的极线交于 $Q$，则 $A$、$B$、$P$、$Q$ 构成**调和点列**：
+
+$$\frac{2}{PQ}=\frac{1}{PA}+\frac{1}{PB} \qquad\text{（有向线段）}$$
+
+**证明（参数法，七行）：**
+
+设过 $P$ 的直线为 $\begin{cases}x=x_0+t\cos\theta\\ y=y_0+t\sin\theta\end{cases}$，其中 $t$ 表示有向线段 $\overline{PX}$ 的数量。
+
+代入椭圆并整理成关于 $t$ 的二次方程：
+
+$$\underbrace{\left(\frac{\cos^2\theta}{a^2}+\frac{\sin^2\theta}{b^2}\right)}_{A_0}t^2+2\underbrace{\left(\frac{x_0\cos\theta}{a^2}+\frac{y_0\sin\theta}{b^2}\right)}_{B_0}t+\underbrace{\left(\frac{x_0^2}{a^2}+\frac{y_0^2}{b^2}-1\right)}_{C_0}=0$$
+
+两根 $t_1,t_2$ 分别对应 $A$、$B$，由韦达：
+
+$$t_1+t_2=-\frac{2B_0}{A_0},\qquad t_1t_2=\frac{C_0}{A_0} \;\Longrightarrow\; \frac{1}{t_1}+\frac{1}{t_2}=\frac{t_1+t_2}{t_1t_2}=-\frac{2B_0}{C_0}$$
+
+再求 $Q$：$Q$ 在极线 $\dfrac{x_0x}{a^2}+\dfrac{y_0y}{b^2}=1$ 上，把参数式代入：
+
+$$\frac{x_0(x_0+t_Q\cos\theta)}{a^2}+\frac{y_0(y_0+t_Q\sin\theta)}{b^2}=1$$
+
+即 $C_0+t_QB_0=0$，故
+
+$$\frac{2}{t_Q}=-\frac{2B_0}{C_0}$$
+
+两式比较即得 $\dfrac{1}{t_1}+\dfrac{1}{t_2}=\dfrac{2}{t_Q}$，这正是调和关系。$\blacksquare$
+
+**三条直接推论：**
+
+1. **中点弦的极线解释**：若 $P$ 是弦 $AB$ 的中点，则 $Q$ 在**无穷远**（$t_Q=\infty$），于是 $\dfrac{1}{t_1}+\dfrac{1}{t_2}=0$，即 $t_1=-t_2$——两边等距，正是中点。反过来，$P$ 为 AB 中点 $\Longleftrightarrow$ $P$ 的极线与 $AB$ **平行**。
+2. **切线的中点性质**：$P$ 在曲线上时，极线是切线，$A=B=P$（$t_1=t_2=0$），调和关系退化为切线的经典性质。
+3. **求极线的新方法**：过 $P$ 任作一条割线，取 $A$、$B$，则 $Q$ 由 $\dfrac{2}{PQ}=\dfrac1{PA}+\dfrac1{PB}$ 唯一确定；再作另一条割线定出 $Q'$，直线 $QQ'$ 就是极线。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

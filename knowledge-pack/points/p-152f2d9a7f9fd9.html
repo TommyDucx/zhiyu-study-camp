@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>（拓展）非对称韦达定理：韦达不够用时怎么办 ★★</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### （拓展）非对称韦达定理：韦达不够用时怎么办 ★★
+
+**问题：** 韦达定理只给**对称式** $x_1+x_2$、$x_1x_2$。若目标出现在 $\dfrac{x_1}{x_2}$、$3x_1+x_2$、$x_1-2x_2$ 这类**非对称**位置，不能直接代入。
+
+**三种策略（按优先级）：**
+
+**策略 1（最常用）：设比值，造对称式**
+
+设 $\dfrac{x_1}{x_2}=t$（$x_1=tx_2$），则
+
+$$\frac{(x_1+x_2)^2}{x_1x_2}=\frac{(t+1)^2}{t}=t+\frac1t+2$$
+
+左边完全由韦达算出，右边只含 $t$ ⟹ 解出 $t$，再由 $x_1x_2=tx_2^2$ 反求 $x_2$。
+
+**策略 2：配凑对称式**
+
+$$\frac{x_1}{x_2}+\frac{x_2}{x_1}=\frac{(x_1+x_2)^2-2x_1x_2}{x_1x_2},\qquad
+x_1-x_2=\pm\sqrt{(x_1+x_2)^2-4x_1x_2}$$
+
+凡能化成"和、积、差"的组合，都能用韦达。
+
+**策略 3：用几何条件消元（最实用）**
+
+若已知 $\overrightarrow{AF}=\lambda\overrightarrow{FB}$（$F$ 在 $x$ 轴上），则 $y_1=-\lambda y_2$。代入：
+
+$$\frac{(y_1+y_2)^2}{y_1y_2}=\frac{(1-\lambda)^2y_2^2}{-\lambda y_2^2}=-\frac{(1-\lambda)^2}{\lambda}$$
+
+**左边由韦达算出是常数，右边只含 $\lambda$** ⟹ 直接解出 $\lambda$。这是"已知比值求参数"的标准套路。
+
+**例**　椭圆 $\dfrac{x^2}{4}+\dfrac{y^2}{3}=1$，过右焦点 $F(1,0)$ 的直线交椭圆于 $A$、$B$，且 $\overrightarrow{AF}=2\overrightarrow{FB}$，求 $\lvert AB\rvert$。
+
+**解：**
+
+**第一步：设直线并韦达。** 过 $x$ 轴定点，用 $x=my+1$（避免讨论斜率）：
+
+$$\frac{(my+1)^2}{4}+\frac{y^2}{3}=1\quad\Longrightarrow\quad(3m^2+4)y^2+6my-9=0$$
+
+$$y_1+y_2=-\frac{6m}{3m^2+4},\qquad y_1y_2=-\frac{9}{3m^2+4}$$
+
+**第二步：用比值条件。** 由 $\overrightarrow{AF}=2\overrightarrow{FB}$ 得 $F=\dfrac{A+2B}{3}$，纵坐标：
+
+$$0=\frac{y_1+2y_2}{3}\quad\Longrightarrow\quad y_1=-2y_2$$
+
+（这就是"非对称"的由来：$y_1$ 与 $y_2$ 地位不对等。）
+
+**第三步：造对称式解 $m$。**
+
+$$\frac{(y_1+y_2)^2}{y_1y_2}=\frac{\left(-\dfrac{6m}{3m^2+4}\right)^2}{-\dfrac{9}{3m^2+4}}=-\frac{4m^2}{3m^2+4}$$
+
+而由 $y_1=-2y_2$：$\dfrac{(y_1+y_2)^2}{y_1y_2}=\dfrac{(-y_2)^2}{-2y_2^2}=-\dfrac12$。
+
+$$-\frac{4m^2}{3m^2+4}=-\frac12\quad\Longrightarrow\quad8m^2=3m^2+4\quad\Longrightarrow\quad m^2=\frac45$$
+
+**第四步：求弦长。**
+
+$$\lvert AB\rvert=\sqrt{1+m^2}\cdot\lvert y_1-y_2\rvert,\qquad (y_1-y_2)^2=(y_1+y_2)^2-4y_1y_2$$
+
+代入 $m^2=\dfrac45$（$3m^2+4=\dfrac{32}{5}$）：
+
+$$(y_1+y_2)^2=\frac{36\cdot\frac45}{\left(\frac{32}{5}\right)^2}=\frac{45}{64},\qquad 4y_1y_2=4\cdot\frac{-9}{32/5}=-\frac{45}{8}$$
+
+$$(y_1-y_2)^2=\frac{45}{64}+\frac{45}{8}=\frac{405}{64},\qquad \lvert y_1-y_2\rvert=\frac{9\sqrt5}{8}$$
+
+$$\lvert AB\rvert=\sqrt{\frac95}\cdot\frac{9\sqrt5}{8}=\frac{3}{\sqrt5}\cdot\frac{9\sqrt5}{8}=\frac{27}{8}$$
+
+**答案：$\lvert AB\rvert=\dfrac{27}{8}$。**
+
+> **验证：** 用焦点弦公式，$k=\dfrac1m=\dfrac{\sqrt5}{2}$，$\cos^2\alpha=\dfrac{1}{1+k^2}=\dfrac49$：
+> $$\lvert AB\rvert=\frac{2ab^2}{a^2-c^2\cos^2\alpha}=\frac{2\cdot2\cdot3}{4-1\cdot\frac49}=\frac{12}{32/9}=\frac{27}{8}\ \checkmark$$
+
+**什么时候用：** 题目出现"$\overrightarrow{AF}=\lambda\overrightarrow{FB}$""弦被焦点分成两段之比""$x_1=3x_2$"这类**不对称条件**。
+
+---
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

@@ -1,0 +1,777 @@
+{
+  "id": "d-0778708cd0",
+  "source": "数学/直线与圆/直线与圆知识点整理.html",
+  "fileName": "直线与圆知识点整理.html",
+  "title": "直线与圆知识点整理",
+  "pageTitle": "直线与圆 · 知识点整理",
+  "subject": "数学",
+  "folderPath": "直线与圆",
+  "sourceModified": 1794682193274.6492,
+  "css": "styles/d-0778708cd0.css",
+  "points": [
+    {
+      "id": "p-644078030f03e0",
+      "title": "1. 直线的倾斜角与斜率",
+      "level": 4,
+      "order": 0,
+      "file": "points/p-644078030f03e0.html",
+      "headingPath": [
+        "一、直线的方程",
+        "（一）基础知识"
+      ],
+      "excerpt": "1. 直线的倾斜角与斜率 平面直角坐标系中，当直线 lll 与 xxx 轴相交时，取 xxx 轴作为基准，xxx 轴正向与直线 lll 向上的方向之间所成的角 α\\alphaα 叫做直线 lll 的倾斜角；当直线 lll 与 xxx 轴平行或重合时，规定它的倾斜角为 0°0°0°。因此，倾斜角的取值范围是： α∈[0°,180°)\\alpha \\in [0°, 180°)α∈[0°,180°) 直线的倾斜角 α\\alphaα 的正切值叫做这条直线的斜率，记作 kkk，即： k=tan⁡α(α≠90°)k = \\ta"
+    },
+    {
+      "id": "p-ae41006814edf0",
+      "title": "2. 直线方程的五种形式",
+      "level": 4,
+      "order": 1,
+      "file": "points/p-ae41006814edf0.html",
+      "headingPath": [
+        "一、直线的方程",
+        "（一）基础知识"
+      ],
+      "excerpt": "2. 直线方程的五种形式 名称 方程 适用条件 点斜式 y−y0=k(x−x0)y - y_0 = k(x - x_0)y−y0​=k(x−x0​) 不垂直于 xxx 轴 斜截式 y=kx+by = kx + by=kx+b 不垂直于 xxx 轴（bbb 为纵截距） 两点式 y−y1y2−y1=x−x1x2−x1\\dfrac{y - y_1}{y_2 - y_1} = \\dfrac{x - x_1}{x_2 - x_1}y2​−y1​y−y1​​=x2​−x1​x−x1​​ 不与坐标轴平行或垂直 截距式 xa+yb"
+    },
+    {
+      "id": "p-957ec946315aac",
+      "title": "3. 两条直线的位置关系",
+      "level": 4,
+      "order": 2,
+      "file": "points/p-957ec946315aac.html",
+      "headingPath": [
+        "一、直线的方程",
+        "（一）基础知识"
+      ],
+      "excerpt": "3. 两条直线的位置关系 设两条直线 l1l_1l1​、l2l_2l2​ 的斜率分别为 k1k_1k1​、k2k_2k2​： 平行： l1∥l2⇔k1=k2l_1 \\parallel l_2 \\Leftrightarrow k_1 = k_2l1​∥l2​⇔k1​=k2​ 且两直线不重合（即纵截距 b1≠b2b_1 \\neq b_2b1​=b2​，或直接验证不重合）； 垂直： l1⊥l2⇔k1k2=−1l_1 \\perp l_2 \\Leftrightarrow k_1 k_2 = -1l1​⊥l2​⇔k1​k2​"
+    },
+    {
+      "id": "p-cc91356941dc30",
+      "title": "4. 三个距离公式",
+      "level": 4,
+      "order": 3,
+      "file": "points/p-cc91356941dc30.html",
+      "headingPath": [
+        "一、直线的方程",
+        "（一）基础知识"
+      ],
+      "excerpt": "4. 三个距离公式 两点间的距离： ∣P1P2∣=(x2−x1)2+(y2−y1)2|P_1P_2| = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}∣P1​P2​∣=(x2​−x1​)2+(y2​−y1​)2​ 点到直线的距离： 点 P(x0,y0)P(x_0, y_0)P(x0​,y0​) 到直线 l:Ax+By+C=0l: Ax + By + C = 0l:Ax+By+C=0 的距离： d=∣Ax0+By0+C∣A2+B2d = \\dfrac{|Ax_0 + By_0 + C|}{"
+    },
+    {
+      "id": "p-bb05aa60b57dba",
+      "title": "结论1：点到直线的距离公式（垂线参数法证明）",
+      "level": 4,
+      "order": 4,
+      "file": "points/p-bb05aa60b57dba.html",
+      "headingPath": [
+        "一、直线的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论1：点到直线的距离公式（垂线参数法证明） 点 P(x0,y0)P(x_0, y_0)P(x0​,y0​) 到直线 l:Ax+By+C=0l: Ax + By + C = 0l:Ax+By+C=0（A2+B2≠0A^2 + B^2 \\neq 0A2+B2=0）的距离： d=∣Ax0+By0+C∣A2+B2d = \\dfrac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}}d=A2+B2​∣Ax0​+By0​+C∣​ 证明： 直线 lll 的一个法向量为 n⃗=(A,B)\\vec{n} "
+    },
+    {
+      "id": "p-a53dff81286d16",
+      "title": "结论2：两条平行线间的距离公式",
+      "level": 4,
+      "order": 5,
+      "file": "points/p-a53dff81286d16.html",
+      "headingPath": [
+        "一、直线的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论2：两条平行线间的距离公式 两平行直线 l1:Ax+By+C1=0l_1: Ax + By + C_1 = 0l1​:Ax+By+C1​=0 与 l2:Ax+By+C2=0l_2: Ax + By + C_2 = 0l2​:Ax+By+C2​=0 之间的距离为： d=∣C1−C2∣A2+B2d = \\dfrac{|C_1 - C_2|}{\\sqrt{A^2 + B^2}}d=A2+B2​∣C1​−C2​∣​ 证明： 在直线 l1l_1l1​ 上任取一点 P(x0,y0)P(x_0, y_0)P(x0​,y0​)"
+    },
+    {
+      "id": "p-180bc1622f7e36",
+      "title": "结论3：过两直线交点的直线系方程",
+      "level": 4,
+      "order": 6,
+      "file": "points/p-180bc1622f7e36.html",
+      "headingPath": [
+        "一、直线的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论3：过两直线交点的直线系方程 设直线 l1:A1x+B1y+C1=0l_1: A_1x + B_1y + C_1 = 0l1​:A1​x+B1​y+C1​=0 与 l2:A2x+B2y+C2=0l_2: A_2x + B_2y + C_2 = 0l2​:A2​x+B2​y+C2​=0 相交于点 PPP，则方程 A1x+B1y+C1+λ(A2x+B2y+C2)=0(λ∈R)A_1x + B_1y + C_1 + \\lambda(A_2x + B_2y + C_2) = 0 \\quad (\\lambda \\in \\"
+    },
+    {
+      "id": "p-a033a68b8b503c",
+      "title": "结论4：点关于直线的对称点",
+      "level": 4,
+      "order": 7,
+      "file": "points/p-a033a68b8b503c.html",
+      "headingPath": [
+        "一、直线的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论4：点关于直线的对称点 点 P(x0,y0)P(x_0, y_0)P(x0​,y0​) 关于直线 l:Ax+By+C=0l: Ax + By + C = 0l:Ax+By+C=0 的对称点为 P′(x′,y′)P'(x', y')P′(x′,y′)，则： x′=x0−2A(Ax0+By0+C)A2+B2,y′=y0−2B(Ax0+By0+C)A2+B2x' = x_0 - \\dfrac{2A(Ax_0 + By_0 + C)}{A^2 + B^2}, \\qquad y' = y_0 - \\dfrac{2B(Ax"
+    },
+    {
+      "id": "p-4654412ccac3c6",
+      "title": "结论5：中点坐标与定比分点",
+      "level": 4,
+      "order": 8,
+      "file": "points/p-4654412ccac3c6.html",
+      "headingPath": [
+        "一、直线的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论5：中点坐标与定比分点 中点坐标公式： 若 A(x1,y1)A(x_1, y_1)A(x1​,y1​)、B(x2,y2)B(x_2, y_2)B(x2​,y2​)，则线段 ABABAB 的中点 MMM 的坐标为： M(x1+x22, y1+y22)M\\left(\\dfrac{x_1 + x_2}{2},\\ \\dfrac{y_1 + y_2}{2}\\right)M(2x1​+x2​​, 2y1​+y2​​) 定比分点公式： 若点 PPP 在直线 ABABAB 上且 AP→=λPB→\\overrightarrow{"
+    },
+    {
+      "id": "p-50b7524edd392e",
+      "title": "1. 圆的方程",
+      "level": 4,
+      "order": 9,
+      "file": "points/p-50b7524edd392e.html",
+      "headingPath": [
+        "二、圆的方程",
+        "（一）基础知识"
+      ],
+      "excerpt": "1. 圆的方程 标准方程： 以 C(a,b)C(a, b)C(a,b) 为圆心、rrr 为半径的圆的标准方程为： (x−a)2+(y−b)2=r2(r>0)(x - a)^2 + (y - b)^2 = r^2 \\quad (r > 0)(x−a)2+(y−b)2=r2(r>0) 一般方程： 圆的一般方程为 x2+y2+Dx+Ey+F=0x^2 + y^2 + Dx + Ey + F = 0x2+y2+Dx+Ey+F=0 当且仅当 D2+E2−4F>0D^2 + E^2 - 4F > 0D2+E2−4F>0 时，该"
+    },
+    {
+      "id": "p-436dfd036efe5f",
+      "title": "2. 直线与圆的位置关系",
+      "level": 4,
+      "order": 10,
+      "file": "points/p-436dfd036efe5f.html",
+      "headingPath": [
+        "二、圆的方程",
+        "（一）基础知识"
+      ],
+      "excerpt": "2. 直线与圆的位置关系 设圆心 C(a,b)C(a, b)C(a,b) 到直线 lll 的距离为 ddd，圆的半径为 rrr： 位置关系 判定条件 公共点个数 相离 d>rd > rd>r 000 相切 d=rd = rd=r 111 相交 d<rd < rd<r 222 两种判定方法： 几何法： 求出圆心到直线的距离 ddd，与 rrr 比较； 代数法： 联立直线与圆的方程，消元后得到一元二次方程，由判别式 Δ\\DeltaΔ 判断：Δ>0\\Delta > 0Δ>0 相交，Δ=0\\Delta = 0Δ=0 相切，"
+    },
+    {
+      "id": "p-1d713f44cfacef",
+      "title": "3. 圆与圆的位置关系",
+      "level": 4,
+      "order": 11,
+      "file": "points/p-1d713f44cfacef.html",
+      "headingPath": [
+        "二、圆的方程",
+        "（一）基础知识"
+      ],
+      "excerpt": "3. 圆与圆的位置关系 设两圆的圆心距为 ddd，半径分别为 r1r_1r1​、r2r_2r2​（r1≥r2r_1 \\geq r_2r1​≥r2​）： 位置关系 判定条件 公共点个数 外离 d>r1+r2d > r_1 + r_2d>r1​+r2​ 000 外切 d=r1+r2d = r_1 + r_2d=r1​+r2​ 111 相交 r1−r2<d<r1+r2r_1 - r_2 < d < r_1 + r_2r1​−r2​<d<r1​+r2​ 222 内切 d=r1−r2d = r_1 - r_2d=r1​−r2"
+    },
+    {
+      "id": "p-44a5db05cb8f4d",
+      "title": "结论6：弦长公式（垂径定理）",
+      "level": 4,
+      "order": 12,
+      "file": "points/p-44a5db05cb8f4d.html",
+      "headingPath": [
+        "二、圆的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论6：弦长公式（垂径定理） 设圆 OOO 的半径为 rrr，直线 lll 与圆相交于 AAA、BBB 两点，圆心到 lll 的距离为 ddd（d<rd < rd<r），则： ∣AB∣=2r2−d2|AB| = 2\\sqrt{r^2 - d^2}∣AB∣=2r2−d2​ 证明： 设 MMM 是弦 ABABAB 的中点。因为 △OAB\\triangle OAB△OAB 中 ∣OA∣=∣OB∣=r|OA| = |OB| = r∣OA∣=∣OB∣=r，所以 OMOMOM 是等腰三角形的中线，也是底边上的高，即： OM⊥A"
+    },
+    {
+      "id": "p-652c38cafe3927",
+      "title": "结论7：圆上一点处的切线方程",
+      "level": 4,
+      "order": 13,
+      "file": "points/p-652c38cafe3927.html",
+      "headingPath": [
+        "二、圆的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论7：圆上一点处的切线方程 点 P(x0,y0)P(x_0, y_0)P(x0​,y0​) 在圆 x2+y2=r2x^2 + y^2 = r^2x2+y2=r2 上，则过点 PPP 的切线方程为： x0x+y0y=r2x_0x + y_0y = r^2x0​x+y0​y=r2 证明： （1）当 y0≠0y_0 \\neq 0y0​=0 时。 直线 OPOPOP 的斜率为 kOP=y0x0k_{OP} = \\dfrac{y_0}{x_0}kOP​=x0​y0​​，因为切线垂直于过切点的半径，所以切线的斜率为： k="
+    },
+    {
+      "id": "p-bf0c3eefe32cbc",
+      "title": "结论8：切点弦方程（\"设而不求\"的典型）",
+      "level": 4,
+      "order": 14,
+      "file": "points/p-bf0c3eefe32cbc.html",
+      "headingPath": [
+        "二、圆的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论8：切点弦方程（\"设而不求\"的典型） 过圆 x2+y2=r2x^2 + y^2 = r^2x2+y2=r2 外一点 M(x0,y0)M(x_0, y_0)M(x0​,y0​) 作圆的两条切线，切点分别为 T1T_1T1​、T2T_2T2​，则切点弦 T1T2T_1T_2T1​T2​ 所在直线的方程为： x0x+y0y=r2x_0x + y_0y = r^2x0​x+y0​y=r2 证明： 设切点 T1(x1,y1)T_1(x_1, y_1)T1​(x1​,y1​)。因为 T1T_1T1​ 在圆上，由结论7，过 "
+    },
+    {
+      "id": "p-f2411be5fad5b7",
+      "title": "结论9：切线长公式",
+      "level": 4,
+      "order": 15,
+      "file": "points/p-f2411be5fad5b7.html",
+      "headingPath": [
+        "二、圆的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论9：切线长公式 过圆 x2+y2=r2x^2 + y^2 = r^2x2+y2=r2 外一点 PPP 作圆的切线，切点为 TTT，则切线长为： ∣PT∣=∣OP∣2−r2|PT| = \\sqrt{|OP|^2 - r^2}∣PT∣=∣OP∣2−r2​ 特别地，过同一点 PPP 作圆的两条切线，切线长相等。 证明： 因为 PTPTPT 是切线，TTT 为切点，所以 OT⊥PTOT \\perp PTOT⊥PT（切线的性质：切线垂直于过切点的半径）。 在直角三角形 OPTOPTOPT 中，由勾股定理： ∣PT∣2=∣"
+    },
+    {
+      "id": "p-5eb0a17912d852",
+      "title": "结论10：过圆内定点的弦的中点轨迹",
+      "level": 4,
+      "order": 16,
+      "file": "points/p-5eb0a17912d852.html",
+      "headingPath": [
+        "二、圆的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论10：过圆内定点的弦的中点轨迹 设圆 OOO 的半径为 rrr，PPP 是圆内一定点（P≠OP \\neq OP=O），则过点 PPP 的所有弦的中点的轨迹是以 OPOPOP 为直径的圆（在圆 OOO 内）。 证明： （1）轨迹上的点在以 OPOPOP 为直径的圆上。 设 ABABAB 是过 PPP 的任意一条弦，MMM 是 ABABAB 的中点。由垂径定理（结论6的证明中已证）， OM⊥ABOM \\perp ABOM⊥AB 又因为 PPP、MMM、AAA 共线（MMM 是弦 ABABAB 的中点，而 PPP "
+    },
+    {
+      "id": "p-64820903c1748f",
+      "title": "结论11：阿波罗尼斯圆",
+      "level": 4,
+      "order": 17,
+      "file": "points/p-64820903c1748f.html",
+      "headingPath": [
+        "二、圆的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论11：阿波罗尼斯圆 已知两定点 AAA、BBB，若点 PPP 满足 ∣PA∣∣PB∣=λ\\dfrac{|PA|}{|PB|} = \\lambda∣PB∣∣PA∣​=λ（λ>0\\lambda > 0λ>0 且 λ≠1\\lambda \\neq 1λ=1），则点 PPP 的轨迹是一个圆（称为阿波罗尼斯圆）。 以 A(−a,0)A(-a, 0)A(−a,0)、B(a,0)B(a, 0)B(a,0)（a>0a > 0a>0）为例，轨迹圆的圆心为 (−a(1+λ2)1−λ2, 0)\\left(-\\dfrac{a(1 + "
+    },
+    {
+      "id": "p-e9214b99c107c2",
+      "title": "结论12：圆幂定理（相交弦、割线、切割线）",
+      "level": 4,
+      "order": 18,
+      "file": "points/p-e9214b99c107c2.html",
+      "headingPath": [
+        "二、圆的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论12：圆幂定理（相交弦、割线、切割线） 设圆 OOO 的半径为 rrr，PPP 为平面内一点，过 PPP 的任意一条直线与圆交于 AAA、BBB 两点（或相切于 TTT），则： ∣PA∣⋅∣PB∣=∣∣OP∣2−r2∣|PA| \\cdot |PB| = \\big||OP|^2 - r^2\\big|∣PA∣⋅∣PB∣=​∣OP∣2−r2​ 其有向形式为 PA‾⋅PB‾=∣OP∣2−r2\\overline{PA}\\cdot\\overline{PB} = |OP|^2 - r^2PA⋅PB=∣OP∣2−r2（规定点在"
+    },
+    {
+      "id": "p-f741b4e344c1b4",
+      "title": "结论13：两圆的公共弦（根轴）",
+      "level": 4,
+      "order": 19,
+      "file": "points/p-f741b4e344c1b4.html",
+      "headingPath": [
+        "二、圆的方程",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论13：两圆的公共弦（根轴） 设两圆 C1:x2+y2+D1x+E1y+F1=0,C2:x2+y2+D2x+E2y+F2=0C_1: x^2 + y^2 + D_1x + E_1y + F_1 = 0, \\qquad C_2: x^2 + y^2 + D_2x + E_2y + F_2 = 0C1​:x2+y2+D1​x+E1​y+F1​=0,C2​:x2+y2+D2​x+E2​y+F2​=0 相交于 AAA、BBB 两点，则公共弦 ABABAB 所在直线的方程为（两式相减）： (D1−D2)x+(E1−E2)y"
+    },
+    {
+      "id": "p-902ad2d1757cfd",
+      "title": "速查表：核心量与常用公式",
+      "level": 3,
+      "order": 20,
+      "file": "points/p-902ad2d1757cfd.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "速查表：核心量与常用公式 求解对象 公式 常用技巧 斜率 k=tan⁡α=y2−y1x2−x1k = \\tan\\alpha = \\dfrac{y_2 - y_1}{x_2 - x_1}k=tanα=x2​−x1​y2​−y1​​ 倾斜角范围 ⇒\\Rightarrow⇒ 斜率范围要分 α=90°\\alpha = 90°α=90° 讨论 点到直线距离 d=∣Ax0+By0+C∣A2+B2d = \\dfrac{\\lvert Ax_0 + By_0 + C\\rvert}{\\sqrt{A^2 + B^2}}d=A2+B2​∣"
+    },
+    {
+      "id": "p-da38e6d4bcc96e",
+      "title": "题型一：斜率与倾斜角（范围问题）",
+      "level": 3,
+      "order": 21,
+      "file": "points/p-da38e6d4bcc96e.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型一：斜率与倾斜角（范围问题） 经典设问： 已知直线过定点 PPP，与线段 ABABAB（或某区域）有公共点，求直线斜率的取值范围。 解法：三步走 求出过 PPP 的直线与区域边界相交时的斜率 k1k_1k1​、k2k_2k2​（临界值）； 判断从 k1k_1k1​ 转到 k2k_2k2​ 的过程中，直线是否经过\"竖直\"位置（斜率不存在）； 写出斜率的取值范围（注意是否需要分段，以及是否含端点）。 注意： 若旋转过程中直线会经过竖直方向，则取值范围要写成两段（如 k≥k1k \\geq k_1k≥k1​ 或 k≤k"
+    },
+    {
+      "id": "p-ed254c0e61f1f7",
+      "title": "题型二：直线的方程（含参讨论）",
+      "level": 3,
+      "order": 22,
+      "file": "points/p-ed254c0e61f1f7.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型二：直线的方程（含参讨论） 经典设问： 求满足某条件的直线方程。 常用方法： 待定系数法（点斜式／斜截式／截距式），注意先判断斜率是否存在； 直线系法：过两直线交点的直线设为 A1x+B1y+C1+λ(A2x+B2y+C2)=0A_1x + B_1y + C_1 + \\lambda(A_2x + B_2y + C_2) = 0A1​x+B1​y+C1​+λ(A2​x+B2​y+C2​)=0，避免求交点； 对称转化：涉及对称条件时先求对称点再写方程。 易错点： 斜截式、点斜式不能表示斜率不存在的直线，截距式不能表"
+    },
+    {
+      "id": "p-d68ca6449a3a23",
+      "title": "题型三：两直线平行与垂直（含参数）",
+      "level": 3,
+      "order": 23,
+      "file": "points/p-d68ca6449a3a23.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型三：两直线平行与垂直（含参数） 经典设问： 已知两直线平行／垂直，求参数的值。 方法： 用一般式判定，避免斜率讨论： l1∥l2⇔A1B2−A2B1=0l_1 \\parallel l_2 \\Leftrightarrow A_1B_2 - A_2B_1 = 0l1​∥l2​⇔A1​B2​−A2​B1​=0 且不重合（还需验证 B1C2≠B2C1B_1C_2 \\neq B_2C_1B1​C2​=B2​C1​ 或直接用坐标检验）； l1⊥l2⇔A1A2+B1B2=0l_1 \\perp l_2 \\Leftrighta"
+    },
+    {
+      "id": "p-197f12a47b3084",
+      "title": "题型四：距离问题",
+      "level": 3,
+      "order": 24,
+      "file": "points/p-197f12a47b3084.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型四：距离问题 三类设问： 求点到直线的距离——直接代公式； 求两平行线间的距离——先统一系数，再用 ∣C1−C2∣A2+B2\\dfrac{\\lvert C_1 - C_2\\rvert}{\\sqrt{A^2 + B^2}}A2+B2​∣C1​−C2​∣​； 已知距离求参数——注意绝对值会带来两个解。 易错点： 第 3 类问题中，方程 ∣Ax0+By0+C∣A2+B2=d\\dfrac{\\lvert Ax_0 + By_0 + C\\rvert}{\\sqrt{A^2 + B^2}} = dA2+B2​∣Ax0​+By0"
+    },
+    {
+      "id": "p-544333d15c2c19",
+      "title": "题型五：对称问题（四类）★",
+      "level": 3,
+      "order": 25,
+      "file": "points/p-544333d15c2c19.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型五：对称问题（四类）★ 对称问题是直线与圆部分的高频设问，共四类： 类型 条件 处理方法 (1) 点关于点对称 MMM 是 PQPQPQ 中点 中点坐标公式反解 (2) 点关于直线对称 PP′⊥lPP' \\perp lPP′⊥l 且中点在 lll 上 列方程组 {y′−y0x′−x0⋅kl=−1中点在 l 上\\begin{cases}\\dfrac{y'-y_0}{x'-x_0}\\cdot k_l = -1\\\\ \\text{中点在 } l \\text{ 上}\\end{cases}⎩⎨⎧​x′−x0​y′−y0​​"
+    },
+    {
+      "id": "p-3b9abeafdefa22",
+      "title": "题型六：直线与圆的位置关系（判定与含参）★",
+      "level": 3,
+      "order": 26,
+      "file": "points/p-3b9abeafdefa22.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型六：直线与圆的位置关系（判定与含参）★ 判定方法： 方法 步骤 适用场景 几何法 求圆心到直线的距离 ddd，与 rrr 比较 直线含参但形式简单时（如过定点） 代数法 联立消元，判断 Δ\\DeltaΔ 的符号 直线与圆都较复杂时 经典设问 1：过定点的直线与圆的位置关系 处理套路： 先看定点相对于圆的位置——点在圆内则必相交（所有直线都相交）；点在圆上则相交或相切；点在圆外则需要算切线斜率范围。 经典设问 2：已知位置关系求参数范围 分三种情形列不等式：相交 d<rd < rd<r，相切 d=rd = rd="
+    },
+    {
+      "id": "p-fbf7c29a69d048",
+      "title": "题型七：圆的方程（三种求法）",
+      "level": 3,
+      "order": 27,
+      "file": "points/p-fbf7c29a69d048.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型七：圆的方程（三种求法） 方法 1：几何条件法（推荐） 由圆心（两条垂直平分线／对称轴的交点）与半径（圆心到圆上一点的距离）直接写出标准方程 (x−a)2+(y−b)2=r2(x - a)^2 + (y - b)^2 = r^2(x−a)2+(y−b)2=r2 方法 2：待定系数法（一般式） 设 x2+y2+Dx+Ey+F=0x^2 + y^2 + Dx + Ey + F = 0x2+y2+Dx+Ey+F=0，代入已知点解方程组（三个点三个方程）；圆心为 (−D2,−E2)\\left(-\\dfrac{D}{2}"
+    },
+    {
+      "id": "p-046cecd5de16c8",
+      "title": "题型八：弦长问题（两种方法）★",
+      "level": 3,
+      "order": 28,
+      "file": "points/p-046cecd5de16c8.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型八：弦长问题（两种方法）★ 方法 1：几何法（垂径定理）—— 优先使用 ∣AB∣=2r2−d2\\lvert AB\\rvert = 2\\sqrt{r^2 - d^2}∣AB∣=2r2−d2​ 其中 ddd 是弦心距（圆心到直线的距离）。适用： 直线方程已知且形式简单（包括含参直线过定点，因为 ddd 可以用点到直线距离公式表示）。 方法 2：代数法（韦达定理） 联立直线与圆的方程，消元得关于 xxx 的二次方程 ax2+bx+c=0ax^2 + bx + c = 0ax2+bx+c=0： ∣AB∣=1+k2(x1"
+    },
+    {
+      "id": "p-28438ed1314f38",
+      "title": "题型九：切线问题（三类设问）★",
+      "level": 3,
+      "order": 29,
+      "file": "points/p-28438ed1314f38.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型九：切线问题（三类设问）★ 设问 1：过圆上一点作切线 直接用切线方程 x0x+y0y=r2\\ x_0x + y_0y = r^2 x0​x+y0​y=r2（对圆 x2+y2=r2x^2 + y^2 = r^2x2+y2=r2），或用\"切线与过切点的半径垂直\"求斜率。 设问 2：过圆外一点作切线（求切线方程） 方法： 设切线为 y−y0=k(x−x0)y - y_0 = k(x - x_0)y−y0​=k(x−x0​)（先讨论斜率不存在的情形！），由圆心到直线的距离等于半径解出 kkk： ∣kxC−yC+(y0"
+    },
+    {
+      "id": "p-509e52d486e002",
+      "title": "题型十：圆与圆的位置关系（公共弦）",
+      "level": 3,
+      "order": 30,
+      "file": "points/p-509e52d486e002.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型十：圆与圆的位置关系（公共弦） 判定： 计算圆心距 ddd 与 r1±r2r_1 \\pm r_2r1​±r2​ 比较（五种位置关系）。 公共弦问题的标准三步： 两圆方程相减得公共弦（根轴）所在直线：(D1−D2)x+(E1−E2)y+(F1−F2)=0(D_1 - D_2)x + (E_1 - E_2)y + (F_1 - F_2) = 0(D1​−D2​)x+(E1​−E2​)y+(F1​−F2​)=0； 把该直线与其中一个圆联立（或在其中一个圆中用弦长公式）； ∣AB∣=2r2−d2\\lvert AB\\rv"
+    },
+    {
+      "id": "p-4e17f10759f482",
+      "title": "题型十一：与圆有关的最值问题（四型）★",
+      "level": 3,
+      "order": 31,
+      "file": "points/p-4e17f10759f482.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型十一：与圆有关的最值问题（四型）★ 这类问题的通法思路是：把代数式赋予几何意义，转化为圆上的点到直线／点的距离问题。 ① 斜率型： 形如 y−y0x−x0\\dfrac{y - y_0}{x - x_0}x−x0​y−y0​​ 或 y−bx−a\\dfrac{y - b}{x - a}x−ay−b​ 几何意义是\"圆上的点与定点 P(x0,y0)P(x_0, y_0)P(x0​,y0​) 连线的斜率\"。最值在这两条切线上取到： 设 k 为参数, 由∣kx0−y0+(截距)∣k2+1=r 解出 k\\text{设 } k"
+    },
+    {
+      "id": "p-55fb9262be28b6",
+      "title": "题型十二：轨迹问题（三种方法）",
+      "level": 3,
+      "order": 32,
+      "file": "points/p-55fb9262be28b6.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型十二：轨迹问题（三种方法） ① 直接法（求谁设谁）： 设动点 P(x,y)P(x, y)P(x,y)，把题目的几何条件直接用坐标表示，化简即为轨迹方程。注意最后要说明 xxx、yyy 的取值范围（挖去不符合条件的点）。 ② 定义法： 判断动点轨迹符合某个已知曲线的定义（圆：到定点距离等于定长；椭圆：到两定点距离和为定值……），直接写出方程。 ③ 代入法（相关点法）： 已知动点 MMM 与另一动点 PPP 的关系，且 PPP 在已知曲线上： 设 M(x,y)M(x, y)M(x,y)、P(x0,y0)P(x_0,"
+    },
+    {
+      "id": "p-0d85b81334d2e6",
+      "title": "题型十三：隐圆问题（\"看不见的圆\"）★",
+      "level": 3,
+      "order": 33,
+      "file": "points/p-0d85b81334d2e6.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型十三：隐圆问题（\"看不见的圆\"）★ 有些题目中没有出现\"圆\"，但通过条件可以推出动点在某个圆上——这类问题叫隐圆问题，是压轴小题的常客。 ① 定弦定角型： 动点 PPP 满足 ∠APB=θ\\angle APB = \\theta∠APB=θ（AAA、BBB 固定），则 PPP 在以 ABABAB 为弦的圆弧上（圆心角为 2θ2\\theta2θ）。特别地： θ=90°\\theta = 90°θ=90°：PPP 在以 ABABAB 为直径的圆上； θ=60°\\theta = 60°θ=60°：PPP 在以 ABABA"
+    },
+    {
+      "id": "p-40523fd335bed9",
+      "title": "题型十四：阿波罗尼斯圆与轨迹",
+      "level": 3,
+      "order": 34,
+      "file": "points/p-40523fd335bed9.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型十四：阿波罗尼斯圆与轨迹 阿波罗尼斯圆： 动点 PPP 满足 ∣PA∣∣PB∣=λ\\dfrac{\\lvert PA\\rvert}{\\lvert PB\\rvert} = \\lambda∣PB∣∣PA∣​=λ（λ>0\\lambda > 0λ>0，λ≠1\\lambda \\neq 1λ=1），AAA、BBB 固定，则 PPP 的轨迹是圆。 求解步骤（直接法）： 建系（通常以 ABABAB 所在直线为 xxx 轴，AAA、BBB 关于原点对称放置）； 由 ∣PA∣2=λ2∣PB∣2\\lvert PA\\rvert^2 ="
+    },
+    {
+      "id": "p-c599b5bd023052",
+      "title": "方法选择速查",
+      "level": 3,
+      "order": 35,
+      "file": "points/p-c599b5bd023052.html",
+      "headingPath": [
+        "三、经典题型与解题方法归纳"
+      ],
+      "excerpt": "方法选择速查 遇到什么 想到什么 点关于直线对称 垂直 + 中点两个条件列方程组；或直接用公式 直线关于直线对称 先找交点（一个已知点），再求另一个对称点 光线反射／折线最短 作对称点，转化为两点间线段最短 含参直线 先看是否过定点（把参数分离） 过定点的直线与圆相交 比较定点到圆心的距离与半径；求斜率范围先求切线 求弦长 几何法 2r2−d22\\sqrt{r^2 - d^2}2r2−d2​ 优先；复杂情形用韦达定理 已知弦长求直线 先反解弦心距，再用点到直线距离公式（两个解不要漏） 过圆外一点作切线 先讨论斜率不"
+    },
+    {
+      "id": "p-ec67ec3e547638",
+      "title": "专题 1：直线的参数方程 ★",
+      "level": 3,
+      "order": 36,
+      "file": "points/p-ec67ec3e547638.html",
+      "headingPath": [
+        "四、强基竞赛专题"
+      ],
+      "excerpt": "专题 1：直线的参数方程 ★ 方程形式： 过点 P0(x0,y0)P_0(x_0, y_0)P0​(x0​,y0​)、倾斜角为 α\\alphaα 的直线： {x=x0+tcos⁡αy=y0+tsin⁡α(t∈R)\\begin{cases} x = x_0 + t\\cos\\alpha \\\\ y = y_0 + t\\sin\\alpha \\end{cases} \\quad (t \\in \\mathbb{R}){x=x0​+tcosαy=y0​+tsinα​(t∈R) ttt 的几何意义： ∣t∣=∣P0P∣|t| = |"
+    },
+    {
+      "id": "p-e6070a0df0a535",
+      "title": "专题 2：到角公式与夹角公式",
+      "level": 3,
+      "order": 37,
+      "file": "points/p-e6070a0df0a535.html",
+      "headingPath": [
+        "四、强基竞赛专题"
+      ],
+      "excerpt": "专题 2：到角公式与夹角公式 到角公式： 直线 l1l_1l1​ 按逆时针方向旋转到与 l2l_2l2​ 重合时所转的角 θ\\thetaθ 满足： tan⁡θ=k2−k11+k1k2\\tan\\theta = \\dfrac{k_2 - k_1}{1 + k_1k_2}tanθ=1+k1​k2​k2​−k1​​ 夹角公式： 两条直线的夹角 α\\alphaα（0°<α≤90°0° < \\alpha \\leq 90°0°<α≤90°）： tan⁡α=∣k2−k11+k1k2∣\\tan\\alpha = \\left\\lvert"
+    },
+    {
+      "id": "p-28a51f5feb2601",
+      "title": "3.1 三种圆系",
+      "level": 4,
+      "order": 38,
+      "file": "points/p-28a51f5feb2601.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 3：圆系方程 ★★★"
+      ],
+      "excerpt": "3.1 三种圆系 圆系 方程 说明 同心圆系 (x−a)2+(y−b)2=λ (λ>0)(x-a)^2+(y-b)^2=\\lambda\\ (\\lambda>0)(x−a)2+(y−b)2=λ (λ>0) 圆心固定，半径变 过两圆交点的圆系 C1+λC2=0 (λ≠−1)C_1+\\lambda C_2=0\\ (\\lambda\\neq-1)C1​+λC2​=0 (λ=−1) 过 C1C_1C1​、C2C_2C2​ 两交点的所有圆 过直线与圆交点的圆系 C+λl=0C+\\lambda l=0C+λl=0 过直线 lll"
+    },
+    {
+      "id": "p-3d6833826efd36",
+      "title": "3.2 为什么它表示\"所有圆\"——完备性证明",
+      "level": 4,
+      "order": 39,
+      "file": "points/p-3d6833826efd36.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 3：圆系方程 ★★★"
+      ],
+      "excerpt": "3.2 为什么它表示\"所有圆\"——完备性证明 这是圆系方程最容易被忽略、却最该搞清楚的地方。 命题 1（过两圆交点）： 设 C1C_1C1​、C2C_2C2​ 交于 AAA、BBB（A≠BA\\neq BA=B），则除 C2C_2C2​ 本身外，所有过 AAA、BBB 的圆都能写成 C1+λC2=0 (λ≠−1)C_1+\\lambda C_2=0\\ (\\lambda\\neq-1)C1​+λC2​=0 (λ=−1)。 证明： 设圆 SSS 过 AAA、BBB。把 SSS 与 C1C_1C1​ 都写成一般式，二次项系"
+    },
+    {
+      "id": "p-f236c73917a096",
+      "title": "3.3 退化情形：λ=−1\\lambda=-1λ=−1 得到根轴",
+      "level": 4,
+      "order": 40,
+      "file": "points/p-f236c73917a096.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 3：圆系方程 ★★★"
+      ],
+      "excerpt": "3.3 退化情形：λ=−1\\lambda=-1λ=−1 得到根轴 对 C1+λC2=0C_1+\\lambda C_2=0C1​+λC2​=0，令 λ=−1\\lambda=-1λ=−1： (1−1)(x2+y2)+(D1−D2)x+(E1−E2)y+(F1−F2)=0(1-1)(x^2+y^2)+(D_1-D_2)x+(E_1-E_2)y+(F_1-F_2)=0(1−1)(x2+y2)+(D1​−D2​)x+(E1​−E2​)y+(F1​−F2​)=0 二次项消失，剩下一次方程——这正是两圆的根轴（到两圆幂相等的点的"
+    },
+    {
+      "id": "p-31eeda7b3dbe57",
+      "title": "3.4 幂视角（圆系的本质）",
+      "level": 4,
+      "order": 41,
+      "file": "points/p-31eeda7b3dbe57.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 3：圆系方程 ★★★"
+      ],
+      "excerpt": "3.4 幂视角（圆系的本质） 设 PPP 在圆系 C1+λC2=0C_1+\\lambda C_2=0C1​+λC2​=0 上，则 Pow⁡C1(P)+λPow⁡C2(P)=0⟹Pow⁡C1(P)=−λ Pow⁡C2(P)\\operatorname{Pow}_{C_1}(P)+\\lambda\\operatorname{Pow}_{C_2}(P)=0\\quad\\Longrightarrow\\quad\\operatorname{Pow}_{C_1}(P)=-\\lambda\\,\\operatorname{Pow}_{C_2"
+    },
+    {
+      "id": "p-ed65a578e0df3e",
+      "title": "3.5 如何使用（三个场景 + 判断口诀）",
+      "level": 4,
+      "order": 42,
+      "file": "points/p-ed65a578e0df3e.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 3：圆系方程 ★★★"
+      ],
+      "excerpt": "3.5 如何使用（三个场景 + 判断口诀） 场景特征 用哪个圆系 圆过\"两圆交点\" C1+λC2=0C_1+\\lambda C_2=0C1​+λC2​=0（最常用） 圆过\"直线与圆交点\"（如弦） C+λl=0C+\\lambda l=0C+λl=0 求\"过定点、定圆心的圆族\" 标准式，令半径为参数 判断口诀： 看到\"过两圆交点\"五个字，立刻写圆系，绝不去解交点（解出来一定是根式，后面全乱）。"
+    },
+    {
+      "id": "p-cc7379855e3f32",
+      "title": "3.6 例题",
+      "level": 4,
+      "order": 43,
+      "file": "points/p-cc7379855e3f32.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 3：圆系方程 ★★★"
+      ],
+      "excerpt": "3.6 例题 例 1（讲义原题，直接用） 求过圆 C1:x2+y2−2x=0C_1: x^2+y^2-2x=0C1​:x2+y2−2x=0 与 C2:x2+y2−4y=0C_2: x^2+y^2-4y=0C2​:x2+y2−4y=0 的交点，且过点 P(3,0)P(3,0)P(3,0) 的圆的方程。 解： 设所求圆为 (x2+y2−2x)+λ(x2+y2−4y)=0(x^2+y^2-2x)+\\lambda(x^2+y^2-4y)=0(x2+y2−2x)+λ(x2+y2−4y)=0 代入 P(3,0)P(3,0)P("
+    },
+    {
+      "id": "p-511bd538dba457",
+      "title": "专题 4：根轴与根心 ★",
+      "level": 3,
+      "order": 44,
+      "file": "points/p-511bd538dba457.html",
+      "headingPath": [
+        "四、强基竞赛专题"
+      ],
+      "excerpt": "专题 4：根轴与根心 ★ 圆幂： 点 PPP 对圆（圆心 CCC、半径 rrr）的幂定义为 Pow⁡(P)=∣PC∣2−r2\\operatorname{Pow}(P) = \\lvert PC\\rvert^2 - r^2Pow(P)=∣PC∣2−r2 （圆外为正、圆上为零、圆内为负）。由圆幂定理，∣PA∣⋅∣PB∣=∣Pow⁡(P)∣\\lvert PA\\rvert\\cdot\\lvert PB\\rvert = \\lvert\\operatorname{Pow}(P)\\rvert∣PA∣⋅∣PB∣=∣Pow(P)∣。 根轴"
+    },
+    {
+      "id": "p-f419618922a195",
+      "title": "5.1 定义",
+      "level": 4,
+      "order": 45,
+      "file": "points/p-f419618922a195.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 5：极点与极线 ★★★"
+      ],
+      "excerpt": "5.1 定义 对圆 x2+y2=r2x^2+y^2=r^2x2+y2=r2（圆心 OOO、半径 rrr），点 P(x0,y0)P(x_0,y_0)P(x0​,y0​) 的极线是直线 x0x+y0y=r2\\boxed{x_0x+y_0y=r^2}x0​x+y0​y=r2​ 反过来，这条直线叫做点 PPP 的极线，PPP 叫做这条直线的极点。 记忆： 把圆方程里的 x2x^2x2 换成 x0xx_0xx0​x、y2y^2y2 换成 y0yy_0yy0​y——和切点弦方程完全同一个写法，所以前面结论 8 的切点弦公式其实"
+    },
+    {
+      "id": "p-24c4323e269e17",
+      "title": "5.2 三条基本性质（含证明）",
+      "level": 4,
+      "order": 46,
+      "file": "points/p-24c4323e269e17.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 5：极点与极线 ★★★"
+      ],
+      "excerpt": "5.2 三条基本性质（含证明） 性质 1：三种情形 点 PPP 的位置 极线的几何意义 在圆上 极线就是过 PPP 的切线 在圆外 极线就是过 PPP 所引两条切线的切点弦 在圆内 极线与圆无公共点（\"虚切点弦\"，但方程仍成立） 性质 2：极线垂直于 OPOPOP，且垂足是 PPP 的\"反演点\" 证明： 极线方程 x0x+y0y=r2x_0x+y_0y=r^2x0​x+y0​y=r2 的法向量是 (x0,y0)(x_0,y_0)(x0​,y0​)，而这正是 OP→\\overrightarrow{OP}OP 的方向向"
+    },
+    {
+      "id": "p-880ee07b416415",
+      "title": "5.3 距离与弦长公式",
+      "level": 4,
+      "order": 47,
+      "file": "points/p-880ee07b416415.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 5：极点与极线 ★★★"
+      ],
+      "excerpt": "5.3 距离与弦长公式 设 ρ=∣OP∣\\rho=\\lvert OP\\rvertρ=∣OP∣，则 圆心到极线的距离 dO=r2ρ,极点 P 到极线的距离 dP=∣ρ2−r2∣ρ\\text{圆心到极线的距离 }d_O=\\frac{r^2}{\\rho},\\qquad \\text{极点 }P\\text{ 到极线的距离 }d_P=\\frac{\\lvert\\rho^2-r^2\\rvert}{\\rho}圆心到极线的距离 dO​=ρr2​,极点 P 到极线的距离 dP​=ρ∣ρ2−r2∣​ 当 ρ>r\\rho>rρ>r（PPP "
+    },
+    {
+      "id": "p-c91712cf2c79d8",
+      "title": "5.4 拓展：圆锥曲线中的极点极线（统一形式）",
+      "level": 4,
+      "order": 48,
+      "file": "points/p-c91712cf2c79d8.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 5：极点与极线 ★★★"
+      ],
+      "excerpt": "5.4 拓展：圆锥曲线中的极点极线（统一形式） 同样的构造对所有圆锥曲线都成立，且方程形式与切线完全一致： 曲线 点 P(x0,y0)P(x_0,y_0)P(x0​,y0​) 的极线 圆 x2+y2=r2x^2+y^2=r^2x2+y2=r2 x0x+y0y=r2x_0x+y_0y=r^2x0​x+y0​y=r2 椭圆 x2a2+y2b2=1\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1a2x2​+b2y2​=1 x0xa2+y0yb2=1\\dfrac{x_0x}{a^2}+\\dfrac{y"
+    },
+    {
+      "id": "p-5981964237a522",
+      "title": "5.5 如何使用（四个场景 + 判断口诀）",
+      "level": 4,
+      "order": 49,
+      "file": "points/p-5981964237a522.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 5：极点与极线 ★★★"
+      ],
+      "excerpt": "5.5 如何使用（四个场景 + 判断口诀） 场景 用极线做什么 求切点弦方程 直接写极线，不解切点（结论 8 的升级） 求切点弦的中点 取垂足 H=r2ρ2PH=\\dfrac{r^2}{\\rho^2}PH=ρ2r2​P 证明\"直线过定点\" 把直线看作某动点的极线，用配极原理转化为\"动点在定直线上\" 求切点弦长、相关距离 用 dO=r2ρd_O=\\dfrac{r^2}{\\rho}dO​=ρr2​ 与弦长公式 判断口诀： 题目出现\"从圆外一点引两条切线\"\"切点连线\"\"证明直线过定点\"，先想极线。"
+    },
+    {
+      "id": "p-e4414e2cc53967",
+      "title": "5.6 例题",
+      "level": 4,
+      "order": 50,
+      "file": "points/p-e4414e2cc53967.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 5：极点与极线 ★★★"
+      ],
+      "excerpt": "5.6 例题 例 1（基础：直接求极线） 圆 x2+y2=9x^2+y^2=9x2+y2=9，点 P(4,3)P(4,3)P(4,3)，求 PPP 的极线方程。 解： 直接代入定义： 4x+3y=9\\boxed{4x+3y=9}4x+3y=9​ 验证（PPP 在圆外，极线应即切点弦）： ∣OP∣=5>3\\lvert OP\\rvert=5>3∣OP∣=5>3 ✓ 求交点： {4x+3y=9x2+y2=9⟹y=3 或 y=−0.84\\begin{cases}4x+3y=9\\\\x^2+y^2=9\\end{cases}\\L"
+    },
+    {
+      "id": "p-86f13009d53145",
+      "title": "专题 6：反演变换",
+      "level": 3,
+      "order": 51,
+      "file": "points/p-86f13009d53145.html",
+      "headingPath": [
+        "四、强基竞赛专题"
+      ],
+      "excerpt": "专题 6：反演变换 定义： 以 OOO 为反演中心、rrr 为反演半径的反演 I\\mathcal{I}I 把点 PPP 映到点 P′P'P′，满足： ∣OP∣⋅∣OP′∣=r2,O, P, P′ 三点共线（同侧射线）\\lvert OP\\rvert\\cdot\\lvert OP'\\rvert = r^2, \\qquad O,\\ P,\\ P' \\text{ 三点共线（同侧射线）}∣OP∣⋅∣OP′∣=r2,O, P, P′ 三点共线（同侧射线） ∣OP∣=r\\lvert OP\\rvert = r∣OP∣=r 的点是不动点"
+    },
+    {
+      "id": "p-48f8a432a4b0d3",
+      "title": "专题 7：三角形的\"五心\"与欧拉线 ★",
+      "level": 3,
+      "order": 52,
+      "file": "points/p-48f8a432a4b0d3.html",
+      "headingPath": [
+        "四、强基竞赛专题"
+      ],
+      "excerpt": "专题 7：三角形的\"五心\"与欧拉线 ★ 设 △ABC\\triangle ABC△ABC 的顶点为 AAA、BBB、CCC，角 AAA、BBB、CCC 的对边分别为 aaa、bbb、ccc。 心 定义 坐标（向量）表示 重心 GGG 三条中线的交点 G=A+B+C3G = \\dfrac{A + B + C}{3}G=3A+B+C​ 外心 OOO 三边中垂线的交点（∣OA∣=∣OB∣=∣OC∣\\lvert OA\\rvert = \\lvert OB\\rvert = \\lvert OC\\rvert∣OA∣=∣OB∣=∣OC"
+    },
+    {
+      "id": "p-1b2cfb8b59df01",
+      "title": "专题 8：托勒密定理",
+      "level": 3,
+      "order": 53,
+      "file": "points/p-1b2cfb8b59df01.html",
+      "headingPath": [
+        "四、强基竞赛专题"
+      ],
+      "excerpt": "专题 8：托勒密定理 定理： 圆内接四边形 ABCDABCDABCD 中，两条对角线之积等于两组对边乘积之和： AC⋅BD=AB⋅CD+AD⋅BCAC \\cdot BD = AB \\cdot CD + AD \\cdot BCAC⋅BD=AB⋅CD+AD⋅BC 证明（构造相似三角形）： 在 ACACAC 上取点 EEE，使 ∠ABE=∠DBC\\angle ABE = \\angle DBC∠ABE=∠DBC。 第一组相似： 因为 ∠ABE=∠DBC\\angle ABE = \\angle DBC∠ABE=∠DBC，且 ∠"
+    },
+    {
+      "id": "p-cbc1a5bd11b5b9",
+      "title": "专题 9：强基视角下的经典题型——一题多解",
+      "level": 3,
+      "order": 54,
+      "file": "points/p-cbc1a5bd11b5b9.html",
+      "headingPath": [
+        "四、强基竞赛专题"
+      ],
+      "excerpt": "专题 9：强基视角下的经典题型——一题多解 下面用一道题展示四种思路，体会竞赛方法与教材方法在计算量上的差别。 题目： 设 PPP 是圆 O:x2+y2=1O: x^2 + y^2 = 1O:x2+y2=1 上的动点，A(2,0)A(2, 0)A(2,0)、B(0,2)B(0, 2)B(0,2)，求 ∣PA∣2+∣PB∣2\\lvert PA\\rvert^2 + \\lvert PB\\rvert^2∣PA∣2+∣PB∣2 的最大值。 解法 1（参数方程 / 三角换元）： 设 P(cos⁡θ,sin⁡θ)P(\\cos\\t"
+    },
+    {
+      "id": "p-c9de387a35dbf8",
+      "title": "专题 10：强基视角下的隐圆与阿波罗尼斯圆",
+      "level": 3,
+      "order": 55,
+      "file": "points/p-c9de387a35dbf8.html",
+      "headingPath": [
+        "四、强基竞赛专题"
+      ],
+      "excerpt": "专题 10：强基视角下的隐圆与阿波罗尼斯圆 阿波罗尼斯圆的两种处理： （1）代数法（教材法）： 设 P(x,y)P(x, y)P(x,y)，由 ∣PA∣2=λ2∣PB∣2\\lvert PA\\rvert^2 = \\lambda^2\\lvert PB\\rvert^2∣PA∣2=λ2∣PB∣2 展开配方。 （2）几何法（竞赛技巧）： 在直线 ABABAB 上取两组点：内分点 MMM（∣MA∣:∣MB∣=λ\\lvert MA\\rvert : \\lvert MB\\rvert = \\lambda∣MA∣:∣MB∣=λ，MMM "
+    },
+    {
+      "id": "p-d76ecfced3e50f",
+      "title": "小结论 1：三点共线的行列式判定",
+      "level": 4,
+      "order": 56,
+      "file": "points/p-d76ecfced3e50f.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 11：其他高频小结论速查"
+      ],
+      "excerpt": "小结论 1：三点共线的行列式判定 x1y2+x2y3+x3y1−x2y1−x3y2−x1y3=0\\boxed{x_1y_2+x_2y_3+x_3y_1-x_2y_1-x_3y_2-x_1y_3=0}x1​y2​+x2​y3​+x3​y1​−x2​y1​−x3​y2​−x1​y3​=0​ 等价形式：∣x1y11x2y21x3y31∣=0\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=0​x1​x2​x3​​y1​y2​y3​​111​​=0 证明"
+    },
+    {
+      "id": "p-f2418492ab0bf6",
+      "title": "小结论 2：直线与坐标轴围成的三角形面积",
+      "level": 4,
+      "order": 57,
+      "file": "points/p-f2418492ab0bf6.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 11：其他高频小结论速查"
+      ],
+      "excerpt": "小结论 2：直线与坐标轴围成的三角形面积 直线 Ax+By+C=0Ax+By+C=0Ax+By+C=0（A,B,C≠0A,B,C\\neq0A,B,C=0）在两轴上的截距分别为 −CA-\\dfrac CA−AC​、−CB-\\dfrac CB−BC​，围成的三角形面积 S=C22∣AB∣\\boxed{S=\\frac{C^2}{2\\lvert AB\\rvert}}S=2∣AB∣C2​​ 证明： S=12∣−CA∣⋅∣−CB∣=C22∣AB∣S=\\dfrac12\\left\\lvert-\\dfrac CA\\right\\rv"
+    },
+    {
+      "id": "p-5726844061b20f",
+      "title": "小结论 3：分离参数法定定点",
+      "level": 4,
+      "order": 58,
+      "file": "points/p-5726844061b20f.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 11：其他高频小结论速查"
+      ],
+      "excerpt": "小结论 3：分离参数法定定点 把含参直线方程整理成 A(x,y)+λB(x,y)=0A(x,y)+\\lambda B(x,y)=0A(x,y)+λB(x,y)=0 则它恒过 A(x,y)=0A(x,y)=0A(x,y)=0 与 B(x,y)=0B(x,y)=0B(x,y)=0 的交点（联立解出即为定点）。 证明： 定点与 λ\\lambdaλ 无关，故须 B(x,y)=0B(x,y)=0B(x,y)=0（消去含 λ\\lambdaλ 的项），再代入 A(x,y)=0A(x,y)=0A(x,y)=0。证毕。 例： 直线 "
+    },
+    {
+      "id": "p-e9563fc233cb60",
+      "title": "小结论 4：圆关于点、直线对称",
+      "level": 4,
+      "order": 59,
+      "file": "points/p-e9563fc233cb60.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 11：其他高频小结论速查"
+      ],
+      "excerpt": "小结论 4：圆关于点、直线对称 结论： 圆关于点 MMM 对称的圆，半径不变，圆心变为 CCC 关于 MMM 的对称点；关于直线 lll 对称的圆，半径不变，圆心变为 CCC 关于 lll 的对称点。 证明： 圆的方程只由圆心与半径决定，对称变换把圆心映到对称点、保持半径，故结论显然。证毕。 例： 圆 x2+y2=1x^2+y^2=1x2+y2=1 关于直线 y=2xy=2xy=2x 对称的圆的方程？ 解： 圆心 O(0,0)O(0,0)O(0,0) 在直线 y=2xy=2xy=2x 上，故对称后圆心仍是 OOO，"
+    },
+    {
+      "id": "p-cf21ae9fb7a419",
+      "title": "小结论 5：圆上点的参数方程",
+      "level": 4,
+      "order": 60,
+      "file": "points/p-cf21ae9fb7a419.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 11：其他高频小结论速查"
+      ],
+      "excerpt": "小结论 5：圆上点的参数方程 圆 (x−a)2+(y−b)2=r2(x-a)^2+(y-b)^2=r^2(x−a)2+(y−b)2=r2 上的点可设为 (a+rcos⁡θ, b+rsin⁡θ)\\boxed{(a+r\\cos\\theta,\\ b+r\\sin\\theta)}(a+rcosθ, b+rsinθ)​ 用途： 求圆上点到定点／定直线的距离最值时，代入后化为 Asin⁡θ+Bcos⁡θA\\sin\\theta+B\\cos\\thetaAsinθ+Bcosθ 型，用辅助角公式一步得最值。 例： 求圆 x2+y2=4x"
+    },
+    {
+      "id": "p-6e08bb59074315",
+      "title": "小结论 6：圆的直径式方程",
+      "level": 4,
+      "order": 61,
+      "file": "points/p-6e08bb59074315.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 11：其他高频小结论速查"
+      ],
+      "excerpt": "小结论 6：圆的直径式方程 已知圆的直径两端点为 A(x1,y1)A(x_1,y_1)A(x1​,y1​)、B(x2,y2)B(x_2,y_2)B(x2​,y2​)，则圆的方程为 (x−x1)(x−x2)+(y−y1)(y−y2)=0\\boxed{(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0}(x−x1​)(x−x2​)+(y−y1​)(y−y2​)=0​ 证明： 设 P(x,y)P(x,y)P(x,y) 在圆上，由\"直径所对圆周角为直角\"得 PA⊥PBPA\\perp PBPA⊥PB： PA→⋅P"
+    },
+    {
+      "id": "p-6f98f2b8971878",
+      "title": "小结论 7：垂径定理的坐标形式",
+      "level": 4,
+      "order": 62,
+      "file": "points/p-6f98f2b8971878.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 11：其他高频小结论速查"
+      ],
+      "excerpt": "小结论 7：垂径定理的坐标形式 圆中，若 MMM 为弦 ABABAB 的中点，OOO 为圆心，则 kOM⋅kAB=−1\\boxed{k_{OM}\\cdot k_{AB}=-1}kOM​⋅kAB​=−1​ 证明： 由垂径定理 OM⊥ABOM\\perp ABOM⊥AB，斜率乘积为 −1-1−1（斜率存在时）。证毕。 用途： ① 求弦所在直线方程（已知弦中点）；② 求弦长：∣AB∣=2r2−∣OM∣2\\lvert AB\\rvert=2\\sqrt{r^2-\\lvert OM\\rvert^2}∣AB∣=2r2−∣OM∣2​。"
+    },
+    {
+      "id": "p-6f9ac40b4e2d28",
+      "title": "小结论 8：切线与 OPOPOP 的夹角",
+      "level": 4,
+      "order": 63,
+      "file": "points/p-6f9ac40b4e2d28.html",
+      "headingPath": [
+        "四、强基竞赛专题",
+        "专题 11：其他高频小结论速查"
+      ],
+      "excerpt": "小结论 8：切线与 OPOPOP 的夹角 过圆外一点 PPP 引圆的两条切线，切线与 OPOPOP 的夹角 θ\\thetaθ 满足 sin⁡θ=r∣OP∣\\boxed{\\sin\\theta=\\frac{r}{\\lvert OP\\rvert}}sinθ=∣OP∣r​​ 证明： 在 Rt△OPT\\mathrm{Rt}\\triangle OPTRt△OPT 中（TTT 为切点），∣OT∣=r\\lvert OT\\rvert=r∣OT∣=r 为对边，∣OP∣\\lvert OP\\rvert∣OP∣ 为斜边。证毕。 用途： 求两"
+    },
+    {
+      "id": "p-017be2becada92",
+      "title": "方法选择速查（强基）",
+      "level": 3,
+      "order": 64,
+      "file": "points/p-017be2becada92.html",
+      "headingPath": [
+        "四、强基竞赛专题"
+      ],
+      "excerpt": "方法选择速查（强基） 题目特征 首选竞赛方法 直线过定点、求弦长／中点／乘积 直线的参数方程 + 韦达定理 求角、判断形状、处理对称轴 到角／夹角公式 过两圆（或直线与圆）交点的圆 圆系方程（一参数） 三点共线、动点恒在某直线上 根轴（两方程相减） \"直线过定点\" 与 \"点在直线上\" 互化 极点极线 + 配极原理 含乘积为定值、圆与直线相切 反演变换 与三角形的\"心\"有关 五心向量公式 + 欧拉线 线段乘积之和的最值 托勒密不等式 平方和形式的最值 中线长公式（降维成单个距离） 比值型的轨迹 阿波罗尼斯圆的内外分点"
+    },
+    {
+      "id": "p-fc6949659843fd",
+      "title": "附录：常用公式速查",
+      "level": 2,
+      "order": 65,
+      "file": "points/p-fc6949659843fd.html",
+      "headingPath": [],
+      "excerpt": "附录：常用公式速查 直线部分： 斜率：k=tan⁡α=y2−y1x2−x1;点到直线距离：d=∣Ax0+By0+C∣A2+B2\\text{斜率：} k = \\tan\\alpha = \\dfrac{y_2 - y_1}{x_2 - x_1}; \\qquad \\text{点到直线距离：} d = \\dfrac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}}斜率：k=tanα=x2​−x1​y2​−y1​​;点到直线距离：d=A2+B2​∣Ax0​+By0​+C∣​ 平行线距离：d=∣C1−C2"
+    }
+  ]
+}

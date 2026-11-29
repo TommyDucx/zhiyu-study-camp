@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5.2 椭圆焦半径的证明（完整）</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 5.2 椭圆焦半径的证明（完整）
+
+**证明：** 设 $P(x_0,y_0)$ 在椭圆上，$F_2(c,0)$：
+
+$$\lvert PF_2\rvert^2=(x_0-c)^2+y_0^2=x_0^2-2cx_0+c^2+b^2\left(1-\dfrac{x_0^2}{a^2}\right)$$
+
+利用 $b^2=a^2-c^2$ 整理：
+
+$$=x_0^2\left(1-\dfrac{b^2}{a^2}\right)-2cx_0+c^2+b^2=\dfrac{c^2}{a^2}x_0^2-2cx_0+a^2$$
+
+而
+
+$$(a-ex_0)^2=a^2-2aex_0+e^2x_0^2=a^2-2cx_0+\dfrac{c^2}{a^2}x_0^2$$
+
+两式完全相同！又 $a-ex_0>0$（因 $x_0\leq a$，$e<1$），所以
+
+$$\lvert PF_2\rvert=a-ex_0$$
+
+同理 $\lvert PF_1\rvert=a+ex_0$。证毕。
+
+**双曲线（右支 $x_0\geq a$）的证明：** 同法可得 $\lvert PF_2\rvert^2=(ex_0-a)^2$，$\lvert PF_1\rvert^2=(ex_0+a)^2$，故
+
+$$\lvert PF_2\rvert=ex_0-a,\qquad\lvert PF_1\rvert=ex_0+a$$
+
+（左支时取相反数后加绝对值。）
+
+**抛物线：** 由定义，$\lvert PF\rvert=$ 到准线 $x=-\dfrac p2$ 的距离 $=x_0+\dfrac p2$。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

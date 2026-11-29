@@ -1,0 +1,392 @@
+{
+  "id": "d-52df23279f",
+  "source": "化学/选择性必修一/03-第3章-水溶液中的离子反应与平衡/第3章-水溶液中的离子反应与平衡-知识点整理.html",
+  "fileName": "第3章-水溶液中的离子反应与平衡-知识点整理.html",
+  "title": "第3章 · 水溶液中的离子反应与平衡",
+  "pageTitle": "第3章 水溶液中的离子反应与平衡",
+  "subject": "化学",
+  "folderPath": "选择性必修一/03-第3章-水溶液中的离子反应与平衡",
+  "sourceModified": 1795274712702.734,
+  "css": "styles/d-52df23279f.css",
+  "points": [
+    {
+      "id": "p-32a8680be8a861",
+      "title": "3.1 电解质与非电解质",
+      "level": 3,
+      "order": 0,
+      "file": "points/p-32a8680be8a861.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.1 电解质与非电解质 图 1 电解质的分类化合物电解质非电解质强电解质六大强酸（HCl、HBr、HI、H2SO4、HNO3、HClO4）四大强碱、大多数盐弱电解质弱酸、弱碱、水少数盐（(CH3COO)2Pb、HgCl2）电离用「↔」，部分电离非电解质部分非金属氧化物CO2、SO2、SO3部分氢化物 NH3、CH4图 1 电解质的分类 概念定义电解质在水溶液里或熔融状态下能够导电的化合物非电解质在水溶液里和熔融状态下都不能导电的化合物强电解质在水溶液中能完全电离的电解质弱电解质在水溶液中只有部分电离的电解质 上课"
+    },
+    {
+      "id": "p-1f97c0305fe11a",
+      "title": "3.2 电离方程式的书写",
+      "level": 3,
+      "order": 1,
+      "file": "points/p-1f97c0305fe11a.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.2 电离方程式的书写 图 2 电离方程式的书写规则强电解质用「=」，完全电离NaHSO4 = Na+ + H+ + SO42−一元弱酸/碱用「↔」，一步部分电离CH3COOH ↔ CH3COO− + H+多元弱酸分步电离，逐步减弱H2CO3 ↔ H+ + HCO3−（主）HCO3− ↔ H+ + CO32−（次）强酸酸式盐酸式酸根也能完全电离NaHSO4 = Na+ + H+ + SO42−弱酸酸式盐酸式酸根部分电离NaHCO3 = Na+ + HCO3−HCO3− ↔ H+ + CO32−规律：电离方程式右侧"
+    },
+    {
+      "id": "p-ac53c51fc72a0d",
+      "title": "3.3 弱电解质的电离平衡与电离常数",
+      "level": 3,
+      "order": 2,
+      "file": "points/p-ac53c51fc72a0d.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.3 弱电解质的电离平衡与电离常数 电离平衡：一定条件下，弱电解质分子电离成离子的速率与离子结合成分子的速率相等，各微粒浓度不再变化的状态。 上课笔记对照 · 电离平衡的建立（原页 P26） 上课笔记对照 · 电离平衡的建立（原页 P27） 以醋酸为例： CHX3COOH⇌CHX3COOX−+HX+\\ce{CH3COOH <=> CH3COO- + H+}CHX3​COOH​CHX3​COOX−+HX+ 电离平衡常数： 上课笔记对照 · 电离（平衡）常数的定义与意义（原页 P28） 上课笔记对照 · 电离（平衡）"
+    },
+    {
+      "id": "p-f5a8b74d917a71",
+      "title": "3.4 影响电离平衡的因素",
+      "level": 3,
+      "order": 3,
+      "file": "points/p-f5a8b74d917a71.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.4 影响电离平衡的因素 图 4 影响弱电解质电离平衡的因素操作移动c(H+)n(H+)α升高温度正向移动↑↑↑越「热」越电离（电离吸热）加水稀释正向移动↓↑↓越「稀」越电离加同种离子逆向移动↓↓↑同离子效应（抑制）加消耗 H+ 的物质正向移动↑↑↑反离子效应（促进）加冰醋酸正向移动↑↑↑浓度增大，α 减小口诀：越「热」越电离、越「稀」越电离；同离子抑制、反离子促进图 4 影响弱电解质电离平衡的因素 以 CHX3COOH⇌CHX3COOX−+HX+\\ce{CH3COOH <=> CH3COO- + H+}CHX3"
+    },
+    {
+      "id": "p-f2c0279be4d906",
+      "title": "3.5 水的电离与离子积常数",
+      "level": 3,
+      "order": 4,
+      "file": "points/p-f2c0279be4d906.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.5 水的电离与离子积常数 图 5 水的电离与离子积常数 KwH2O + H2O ↔ H3O+ + OH− （简写：H2O ↔ H+ + OH−）Kw = c(H+)·c(OH−)25 ℃Kw = 1 × 10−14c(H+) = c(OH−) = 1 × 10−7 mol·L−1100 ℃Kw = 约 1 × 10−12升温促进电离，Kw 增大，但溶液仍为中性促进水的电离升温、加 Na、加 Na2CO3、加 CH3COONa抑制水的电离加酸、加碱、加 NaHSO4图 5 水的电离与离子积常数 Kw 水是一种极弱"
+    },
+    {
+      "id": "p-20aa046feee94b",
+      "title": "3.6 溶液的 pH",
+      "level": 3,
+      "order": 5,
+      "file": "points/p-20aa046feee94b.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.6 溶液的 pH 图 7 pH 的计算与稀释规律pH = −lg c(H+) pOH = −lg c(OH−) pH + pOH = pKw稀释规律（25 ℃）强酸 pH=a，稀释 10n 倍 → pH = a + n强碱 pH=b，稀释 10n 倍 → pH = b − n弱酸稀释，pH 变化「慢」（a < pH < a+n）无限稀释 → pH 趋近 7混合规律（常温）pH_酸 + pH_碱 = 14，等体积混合 → pH = 7pH_酸 + pH_碱 > 14，等体积混合 → 显碱性pH_酸 + pH_碱 "
+    },
+    {
+      "id": "p-a68e60775ae830",
+      "title": "3.7 强弱电解质的对比",
+      "level": 3,
+      "order": 6,
+      "file": "points/p-a68e60775ae830.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.7 强弱电解质的对比 （1）稀释曲线 比较对象稀释后 pH 变化等浓度、等体积的 HCl\\ce{HCl}HCl 与 CHX3COOH\\ce{CH3COOH}CHX3​COOH盐酸 pH 变化大（曲线陡）等 pH\\text{pH}pH、等体积的 HCl\\ce{HCl}HCl 与 CHX3COOH\\ce{CH3COOH}CHX3​COOH盐酸 pH 变化大；醋酸稀释后 pH 上升慢 上课笔记对照 · 溶液稀释后 pH 的计算（原页 P7） 上课笔记对照 · 溶液稀释后 pH 的计算（原页 P8） （2）与金属反应 "
+    },
+    {
+      "id": "p-b676e9beca6ea6",
+      "title": "3.8 酸碱中和滴定",
+      "level": 3,
+      "order": 7,
+      "file": "points/p-b676e9beca6ea6.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.8 酸碱中和滴定 图 8 酸碱中和滴定的装置与操作0 刻度读数酸式滴定管（下端玻璃活塞）锥形瓶（装待测液 + 2~3 滴指示剂）仪器与精度· 酸式滴定管：盛酸、强氧化性溶液（如 KMnO4）· 碱式滴定管：盛碱（含橡胶管 + 玻璃球）· 读数精确到 0.01 mL；0 刻度在上，无最大刻度· 量筒 0.1 mL；托盘天平 0.1 g操作六步① 查：查滴定管、容量瓶、分液漏斗是否漏水② 洗：滴定管水洗后须用待装液润洗 2~3 次 锥形瓶只水洗，不润洗③ 装：排尽气泡，调液面至 0 或 0 以下并记录④ 滴：左手控"
+    },
+    {
+      "id": "p-f5563539ea25d1",
+      "title": "3.9 盐类的水解",
+      "level": 3,
+      "order": 8,
+      "file": "points/p-f5563539ea25d1.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.9 盐类的水解 图 12 盐类的水解规律口诀：有弱才水解，无弱不水解；谁弱谁水解，谁强显谁性盐的类型实例是否水解水解离子溶液酸碱性强酸强碱盐NaCl、KNO3不水解—中性强酸弱碱盐NH4Cl、Al2(SO4)3水解弱碱阳离子酸性弱酸强碱盐CH3COONa、Na2CO3水解弱酸阴离子碱性弱酸弱碱盐CH3COONH4都水解两种离子看强弱对比强酸酸式盐NaHSO4不水解（完全电离）酸性弱酸酸式盐NaHCO3水解 > 电离HCO3−碱性弱酸酸式盐NaHSO3电离 > 水解HSO3−酸性图 12 盐类的水解规律 定义：在"
+    },
+    {
+      "id": "p-2a7d86c03fe726",
+      "title": "3.10 离子浓度的大小比较与三大守恒",
+      "level": 3,
+      "order": 9,
+      "file": "points/p-2a7d86c03fe726.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.10 离子浓度的大小比较与三大守恒 图 15 三大守恒（以 0.1 mol/L CH3COONa 溶液为例）电荷守恒等式两侧全是离子c(Na+) + c(H+) = c(CH3COO−) + c(O阴阳离子所带电荷总量相等可与 pH = 7 联用求浓度关系物料守恒特征原子总量不变c(Na+) = c(CH3COO−) + c(CH3COOH)等式一侧为一种酸根的所有形态有分子、有离子，无 H+ / OH−质子守恒得失 H+ 数相等c(OH−) = c(H+) + c(CH3COOH)有分子、有离子、有 H+ /"
+    },
+    {
+      "id": "p-b48e5366ef52d1",
+      "title": "3.11 难溶电解质的沉淀溶解平衡",
+      "level": 3,
+      "order": 10,
+      "file": "points/p-b48e5366ef52d1.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.11 难溶电解质的沉淀溶解平衡 图 17 溶度积 Ksp 与溶度积规则MmAn(s) ↔ mMn+(aq) + nAm−(aq)Ksp = cm(Mn+)·cn(Am−) （只与温度、难溶物本身有关）Q > Ksp过饱和有沉淀析出Q = Ksp饱和达到沉淀溶解平衡Q < Ksp未饱和沉淀溶解或不生成沉淀影响因素：温度（多数升温 Ksp 增大；Ca(OH)2 相反）；同离子效应（Ksp 不变、溶解度减小）加水：Ksp 不变，平衡向溶解方向移动——「Ksp 不变但溶解更多」图 17 溶度积 Ksp 与溶度积规则 沉"
+    },
+    {
+      "id": "p-199fd1b450c5c4",
+      "title": "3.12 沉淀反应的应用",
+      "level": 3,
+      "order": 11,
+      "file": "points/p-199fd1b450c5c4.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.12 沉淀反应的应用 图 19 沉淀的先后顺序与沉淀转化沉淀先后：Ksp 越小（越难溶）越先沉淀——同类型、同浓度时成立沉淀的先后顺序① 同类型（如 AgCl / AgBr / AgI） 同浓度离子 → Ksp 小的先沉淀② 不同类型需先算各自所需离子浓度 不能直接比 Ksp 数值大小③ c(离子) < 1×10−5 mol/L 视为沉淀完全沉淀的转化实质：沉淀溶解平衡的移动方向：一般由难溶 → 更难溶Ksp 接近时可由离子浓度调控方向AG：AgCl → AgI → Ag2S 依次更难溶定量：加入试剂量 = 生"
+    },
+    {
+      "id": "p-5ca263c47e2596",
+      "title": "知识点 1 滴定曲线的四个关键点",
+      "level": 4,
+      "order": 12,
+      "file": "points/p-5ca263c47e2596.html",
+      "headingPath": [
+        "01一、基础知识",
+        "3.13 专题：滴定曲线与酸碱分布曲线"
+      ],
+      "excerpt": "知识点 1 滴定曲线的四个关键点 以 0.1000 mol⋅L−10.1000\\ \\text{mol}\\cdot\\text{L}^{-1}0.1000 mol⋅L−1 NaOH\\ce{NaOH}NaOH 滴定 20.00 mL20.00\\ \\text{mL}20.00 mL 0.1000 mol⋅L−10.1000\\ \\text{mol}\\cdot\\text{L}^{-1}0.1000 mol⋅L−1 CHX3COOH\\ce{CH3COOH}CHX3​COOH 为例，曲线上关键点的溶质与作用： 位置V(NaOH)/"
+    },
+    {
+      "id": "p-f55c192eaf54b6",
+      "title": "知识点 2 分布系数与一元弱酸分布曲线",
+      "level": 4,
+      "order": 13,
+      "file": "points/p-f55c192eaf54b6.html",
+      "headingPath": [
+        "01一、基础知识",
+        "3.13 专题：滴定曲线与酸碱分布曲线"
+      ],
+      "excerpt": "知识点 2 分布系数与一元弱酸分布曲线 分布系数 δ\\deltaδ = 某微粒的平衡浓度 ÷ 该元素各形态浓度之和；一元弱酸 δ(HA)+δ(AX−)=1\\delta(\\ce{HA})+\\delta(\\ce{A-})=1δ(HA)+δ(AX−)=1。以 pH 为横坐标、δ\\deltaδ 为纵坐标即得分布曲线。 OpHδ246810121400.51(pKa, 0.5)交点 δ(HA)=δ(A-)=0.5δ(HA) 分子δ(A-) 离子pH<pKa：分子为主pH>pKa：离子为主关键：两线交点横坐标 = pKa一元弱"
+    },
+    {
+      "id": "p-8961ff7866c4b6",
+      "title": "知识点 3 二元弱酸的分布曲线",
+      "level": 4,
+      "order": 14,
+      "file": "points/p-8961ff7866c4b6.html",
+      "headingPath": [
+        "01一、基础知识",
+        "3.13 专题：滴定曲线与酸碱分布曲线"
+      ],
+      "excerpt": "知识点 3 二元弱酸的分布曲线 二元弱酸 HX2A\\ce{H2A}HX2​A：δ(HX2A)+δ(HAX−)+δ(AX2−)=1\\delta(\\ce{H2A})+\\delta(\\ce{HA-})+\\delta(\\ce{A^2-})=1δ(HX2​A)+δ(HAX−)+δ(AX2−)=1，画出三条曲线、出现两个交点。 OpHδ246810121400.51pKa1pKa2δ(H2A)δ(HA-)δ(A2-)两交点横坐标 = pKa1、pKa2中间平台：HA- 为主要形态二元弱酸分布曲线：两个交点分别对应 pKa1、p"
+    },
+    {
+      "id": "p-7b1eb71582176e",
+      "title": "知识点 4 分布曲线的读图与求 Ka",
+      "level": 4,
+      "order": 15,
+      "file": "points/p-7b1eb71582176e.html",
+      "headingPath": [
+        "01一、基础知识",
+        "3.13 专题：滴定曲线与酸碱分布曲线"
+      ],
+      "excerpt": "知识点 4 分布曲线的读图与求 Ka 三步读图：① 找曲线——pH 由低到高，含 H\\ce{H}H 多的形态先出现（HX2A→HAX−→AX2−\\ce{H2A}\\to\\ce{HA-}\\to\\ce{A^2-}HX2​A→HAX−→AX2−）；② 找交点——交点横坐标就是对应 pKa（进而算 Ka）；③ 用结论——判主要形态、比离子浓度、求比值 c(AX2−)c(HAX−)=Ka2c(HX+)\\dfrac{c(\\ce{A^2-})}{c(\\ce{HA-})}=\\dfrac{K_{a2}}{c(\\ce{H+})}c(HA"
+    },
+    {
+      "id": "p-91a8d8088c3095",
+      "title": "知识点 5 对数曲线（lg c – pH）",
+      "level": 4,
+      "order": 16,
+      "file": "points/p-91a8d8088c3095.html",
+      "headingPath": [
+        "01一、基础知识",
+        "3.13 专题：滴定曲线与酸碱分布曲线"
+      ],
+      "excerpt": "知识点 5 对数曲线（lg c – pH） 纵坐标取 lg⁡c(HX2A)c(HAX−)\\lg\\dfrac{c(\\ce{H2A})}{c(\\ce{HA-})}lgc(HAX−)c(HX2​A)​ 或 −lg⁡c-\\lg c−lgc；两条直线交点同样对应 pKa，斜率 ±1。核心仍是「交点 = 两形态相等 = pKa」。 秋季第9讲 · 对数曲线（lg c – pH） 易错：调节 pH 常用 NaOH\\ce{NaOH}NaOH / KOH\\ce{KOH}KOH / 强酸，写电荷守恒时别忘了 NaX+\\ce{Na+}N"
+    },
+    {
+      "id": "p-24cdb31d872491",
+      "title": "做题技巧（分步操作）",
+      "level": 3,
+      "order": 17,
+      "file": "points/p-24cdb31d872491.html",
+      "headingPath": [
+        "02二、规律与结论速记"
+      ],
+      "excerpt": "做题技巧（分步操作） 技巧 1 · 溶液 pH 计算：三步 第一步 · 判强弱：先看溶质是强酸/强碱（完全电离）还是弱酸/弱碱（部分电离），决定 c(HX+)c(\\ce{H+})c(HX+) 是「直接算」还是「用 KaK_aKa​ 近似」。第二步 · 算 c(HX+)c(\\ce{H+})c(HX+)：强酸直接取浓度；弱酸用 c(HX+)≈Ka⋅cc(\\ce{H+})\\approx\\sqrt{K_a\\cdot c}c(HX+)≈Ka​⋅c​；碱先算 c(OHX−)c(\\ce{OH-})c(OHX−)，再取 Kw/c("
+    },
+    {
+      "id": "p-78f56775513d36",
+      "title": "易错自测",
+      "level": 3,
+      "order": 18,
+      "file": "points/p-78f56775513d36.html",
+      "headingPath": [
+        "03三、易错易混清单"
+      ],
+      "excerpt": "易错自测 判断正误，并说明理由。 强电解质溶液的导电能力一定比弱电解质溶液强。COX2\\ce{CO2}COX2​、SOX2\\ce{SO2}SOX2​ 的水溶液能导电，所以它们都是电解质。盐酸是电解质，铜是非电解质。NaHSOX4\\ce{NaHSO4}NaHSOX4​ 在水溶液中完全电离，产生 NaX+\\ce{Na+}NaX+、HX+\\ce{H+}HX+、SOX4X2−\\ce{SO4^2-}SOX4​X2−。多元弱酸在水溶液中分步电离，第一步电离程度最大。电离平衡常数 KaK_aKa​ 随弱电解质浓度的增大而增大。加"
+    },
+    {
+      "id": "p-4c1d6a837ca753",
+      "title": "题型 1 电离方程式的书写与判断",
+      "level": 3,
+      "order": 19,
+      "file": "points/p-4c1d6a837ca753.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 1 电离方程式的书写与判断 通法：先判强弱 → 定符号（=== 还是 ⇌\\rightleftharpoons⇌）→ 多元的看是否分步 → 检查电荷是否守恒。"
+    },
+    {
+      "id": "p-59144426997127",
+      "title": "题型 2 KaK_aKa​、α\\alphaα、pH\\text{pH}pH 的换算",
+      "level": 3,
+      "order": 20,
+      "file": "points/p-59144426997127.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 2 KaK_aKa​、α\\alphaα、pH\\text{pH}pH 的换算 通法：三式轮换——c(HX+)=αc0c(\\ce{H+}) = \\alpha c_0c(HX+)=αc0​，c(HX+)=Kac0c(\\ce{H+}) = \\sqrt{K_a c_0}c(HX+)=Ka​c0​​，Ka≈α2c0K_a \\approx \\alpha^2 c_0Ka​≈α2c0​。"
+    },
+    {
+      "id": "p-e47af22434257a",
+      "title": "题型 3 水电离出的 c(HX+)c(\\ce{H+})c(HX+) 的计算",
+      "level": 3,
+      "order": 21,
+      "file": "points/p-e47af22434257a.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 3 水电离出的 c(HX+)c(\\ce{H+})c(HX+) 的计算 通法：① 判断溶液是酸、碱还是水解的盐；② 酸中找 c(OHX−)c(\\ce{OH-})c(OHX−)、碱中找 c(HX+)c(\\ce{H+})c(HX+)、盐中直接取显性的那个离子浓度。"
+    },
+    {
+      "id": "p-0370f26e5a5487",
+      "title": "题型 4 离子浓度大小比较",
+      "level": 3,
+      "order": 22,
+      "file": "points/p-0370f26e5a5487.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 4 离子浓度大小比较 通法：先确定溶液中的全部粒子 → 比较电离与水解的相对强弱 → 用「分级」原则排列 → 需要等式时用三大守恒。"
+    },
+    {
+      "id": "p-46536dd79a49ac",
+      "title": "题型 5 KspK_{\\text{sp}}Ksp​ 的计算与沉淀先后判断",
+      "level": 3,
+      "order": 23,
+      "file": "points/p-46536dd79a49ac.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 5 KspK_{\\text{sp}}Ksp​ 的计算与沉淀先后判断 通法：① 由溶解平衡写 KspK_{\\text{sp}}Ksp​ 表达式；② 溶解度与 KspK_{\\text{sp}}Ksp​ 互算注意计量数；③ 判先后看「同类型比 KspK_{\\text{sp}}Ksp​，不同类型算浓度」。"
+    },
+    {
+      "id": "p-b9ff11c1844a03",
+      "title": "题型 6 调节 pH 除杂的定性分析",
+      "level": 3,
+      "order": 24,
+      "file": "points/p-b9ff11c1844a03.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 6 调节 pH 除杂的定性分析 通法：① 明确「要除谁、要留谁」；② 查两者的沉淀 pH 区间；③ 选 pH 使杂质完全沉淀而主要离子不沉淀。"
+    },
+    {
+      "id": "p-75785d1573e58f",
+      "title": "表 1 四类平衡对照表",
+      "level": 3,
+      "order": 25,
+      "file": "points/p-75785d1573e58f.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 1 四类平衡对照表 平衡平衡式常数表达式影响因素电离平衡HA⇌HX++AX−\\ce{HA <=> H+ + A-}HA​HX++AX−Ka=c(HX+)c(AX−)c(HA)K_a = \\dfrac{c(\\ce{H+})c(\\ce{A-})}{c(\\ce{HA})}Ka​=c(HA)c(HX+)c(AX−)​温度水的电离HX2O⇌HX++OHX−\\ce{H2O <=> H+ + OH-}HX2​O​HX++OHX−Kw=c(HX+)c(OHX−)K_{\\text{w}} = c(\\ce{H+})c(\\ce{OH"
+    },
+    {
+      "id": "p-6bdf5346ee8d9b",
+      "title": "表 2 pH 与酸碱性速查（25 ℃）",
+      "level": 3,
+      "order": 26,
+      "file": "points/p-6bdf5346ee8d9b.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 2 pH 与酸碱性速查（25 ℃） c(HX+)c(\\ce{H+})c(HX+)pH酸碱性10−110^{-1}10−11强酸性10−310^{-3}10−33酸性10−710^{-7}10−77中性10−1110^{-11}10−1111碱性10−1310^{-13}10−1313强碱性"
+    },
+    {
+      "id": "p-64e0305d6c6b97",
+      "title": "表 3 稀释与混合速查",
+      "level": 3,
+      "order": 27,
+      "file": "points/p-64e0305d6c6b97.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 3 稀释与混合速查 操作结果强酸 pH = aaa，稀释 10n10^n10n 倍pH = a+na+na+n强碱 pH = bbb，稀释 10n10^n10n 倍pH = b−nb-nb−n弱酸（碱）稀释变化慢，a<pH<a+na < \\text{pH} < a+na<pH<a+n无限稀释pH 趋近 7pH酸+pH碱=14\\text{pH}_{\\text{酸}} + \\text{pH}_{\\text{碱}} = 14pH酸​+pH碱​=14，等体积pH = 7pH酸+pH碱>14\\text{pH}_{\\tex"
+    },
+    {
+      "id": "p-2c3c342b60119e",
+      "title": "表 4 指示剂速查",
+      "level": 3,
+      "order": 28,
+      "file": "points/p-2c3c342b60119e.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 4 指示剂速查 指示剂变色范围颜色变化适用场合甲基橙3.1 ~ 4.4红 → 橙 → 黄强酸滴弱碱；强酸强碱酚酞8.2 ~ 10.0无色 → 粉红 → 红强碱滴弱酸；强酸强碱石蕊5.0 ~ 8.0红 → 紫 → 蓝不常用"
+    },
+    {
+      "id": "p-5e558f323d956d",
+      "title": "表 5 水解规律速查",
+      "level": 3,
+      "order": 29,
+      "file": "points/p-5e558f323d956d.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 5 水解规律速查 盐的类型水解离子溶液强酸强碱盐不水解中性强酸弱碱盐弱碱阳离子酸性弱酸强碱盐弱酸阴离子碱性弱酸弱碱盐两种离子看强弱弱酸酸式盐水解 > 电离 → 碱性NaHCOX3\\ce{NaHCO3}NaHCOX3​电离 > 水解 → 酸性NaHSOX3\\ce{NaHSO3}NaHSOX3​"
+    },
+    {
+      "id": "p-add36a5313ebe5",
+      "title": "表 6 三大守恒速查",
+      "level": 3,
+      "order": 30,
+      "file": "points/p-add36a5313ebe5.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 6 三大守恒速查 守恒等式特征NaX2COX3\\ce{Na2CO3}NaX2​COX3​ 溶液中的形式电荷守恒全是离子c(NaX+)+c(HX+)=2c(COX3X2−)+c(HCOX3X−)+c(OHX−)c(\\ce{Na+}) + c(\\ce{H+}) = 2c(\\ce{CO3^2-}) + c(\\ce{HCO3-}) + c(\\ce{OH-})c(NaX+)+c(HX+)=2c(COX3​X2−)+c(HCOX3​X−)+c(OHX−)物料守恒酸根各形态之和c(NaX+)=2[c(COX3X2−)+c(H"
+    },
+    {
+      "id": "p-354774e7251ae8",
+      "title": "表 7 常用弱酸电离常数（25 ℃）",
+      "level": 3,
+      "order": 31,
+      "file": "points/p-354774e7251ae8.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 7 常用弱酸电离常数（25 ℃） 弱酸KaK_aKa​酸性强弱HX2CX2OX4\\ce{H2C2O4}HX2​CX2​OX4​Ka1=5.9×10−2K_{a1} = 5.9\\times10^{-2}Ka1​=5.9×10−2最强HX2SOX3\\ce{H2SO3}HX2​SOX3​Ka1=1.3×10−2K_{a1} = 1.3\\times10^{-2}Ka1​=1.3×10−2较强HF\\ce{HF}HF3.6×10−43.6\\times10^{-4}3.6×10−4中强HCOOH\\ce{HCOOH}HCOOH"
+    },
+    {
+      "id": "p-001ebfcd6fac00",
+      "title": "表 8 常用 KspK_{\\text{sp}}Ksp​（25 ℃）",
+      "level": 3,
+      "order": 32,
+      "file": "points/p-001ebfcd6fac00.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 8 常用 KspK_{\\text{sp}}Ksp​（25 ℃） 难溶物KspK_{\\text{sp}}Ksp​类型AgCl\\ce{AgCl}AgCl1.8×10−101.8\\times10^{-10}1.8×10−10AB\\ce{AB}ABAgBr\\ce{AgBr}AgBr5.4×10−135.4\\times10^{-13}5.4×10−13AB\\ce{AB}ABAgI\\ce{AgI}AgI8.5×10−178.5\\times10^{-17}8.5×10−17AB\\ce{AB}ABAgX2S\\ce{Ag2S}A"
+    },
+    {
+      "id": "p-1cd25ce934daf7",
+      "title": "表 9 考前 30 秒自查",
+      "level": 3,
+      "order": 33,
+      "file": "points/p-1cd25ce934daf7.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 9 考前 30 秒自查 [ ] 电离方程式用的是 === 还是 ⇌\\rightleftharpoons⇌？多元的写全了吗？[ ] 所有常数都只与温度有关，我改浓度时改对常数了吗？（没有！）[ ] 水电离的 c(HX+)c(\\ce{H+})c(HX+)：是酸、碱还是盐？[ ] pH=7\\text{pH} = 7pH=7 在题目给的温度下还表示中性吗？[ ] 滴定误差分析，我只盯 V(标)V(\\text{标})V(标) 了吗？[ ] 误差分析中「锥形瓶加蒸馏水」不产生误差，记住了吗？[ ] 水解方程式：用 ⇌\\ri"
+    }
+  ]
+}

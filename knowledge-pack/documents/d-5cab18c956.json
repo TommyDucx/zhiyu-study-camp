@@ -1,0 +1,330 @@
+{
+  "id": "d-5cab18c956",
+  "source": "物理/实验专题/电学实验综合.html",
+  "fileName": "电学实验综合.html",
+  "title": "电学实验综合",
+  "pageTitle": "实验专题 · 电学实验综合",
+  "subject": "物理",
+  "folderPath": "实验专题",
+  "sourceModified": 1795232023713.7053,
+  "css": "styles/d-5cab18c956.css",
+  "points": [
+    {
+      "id": "p-8a0702b199143d",
+      "title": "1 两种接法与误差方向",
+      "level": 3,
+      "order": 0,
+      "file": "points/p-8a0702b199143d.html",
+      "headingPath": [
+        "01一、实验电路的选择：电流表内接还是外接"
+      ],
+      "excerpt": "1 两种接法与误差方向 电流表外接 与 内接：两种接法的误差方向相反ARV① 外接：V 只并 RARV② 内接：V 并 A + RR测 < R真 （电压表分流）电流表读数偏大 → 电阻偏小R测 > R真 （电流表分压）电压表读数偏大 → 电阻偏大大电阻用内接、小电阻用外接；用 Rx 与 √(RA·RV) 比大小定归属。试触法：电流表示数变化明显 → 电压表分流大 → 用内接；电压表示数变化明显 → 用外接。电流表外接与内接 接法谁有误差测量值外接电压表只并待测电阻 RxR_xRx​电压表分流，电流偏大R测<R真R_"
+    },
+    {
+      "id": "p-198e9131fcb547",
+      "title": "2 三条判断法",
+      "level": 3,
+      "order": 1,
+      "file": "points/p-198e9131fcb547.html",
+      "headingPath": [
+        "01一、实验电路的选择：电流表内接还是外接"
+      ],
+      "excerpt": "2 三条判断法 （1）直接比较法 Rx≫RAR_x \\gg R_ARx​≫RA​（电流表分压可忽略）→ 用内接；Rx≪RVR_x \\ll R_VRx​≪RV​（电压表分流可忽略）→ 用外接。 （2）临界电阻法 两种接法的相对误差相等时，待测电阻等于临界电阻 RARV\\sqrt{R_A R_V}RA​RV​​： Rx>RARV ⇒ 用内接;Rx<RARV ⇒ 用外接R_x>\\sqrt{R_A R_V}\\ \\Rightarrow\\ \\text{用内接};\\qquad R_x<\\sqrt{R_A R_V}\\ \\Right"
+    },
+    {
+      "id": "p-de0fd2d8af1ca8",
+      "title": "3 两种「能消掉误差」的情形",
+      "level": 3,
+      "order": 2,
+      "file": "points/p-de0fd2d8af1ca8.html",
+      "headingPath": [
+        "01一、实验电路的选择：电流表内接还是外接"
+      ],
+      "excerpt": "3 两种「能消掉误差」的情形 条件选哪种为什么能准电流表内阻 RAR_ARA​ 已知内接Rx=UI−RAR_x=\\dfrac{U}{I}-R_ARx​=IU​−RA​，把电流表的分压减掉电压表内阻 RVR_VRV​ 已知外接IRx=I−URVI_{R_x}=I-\\dfrac{U}{R_V}IRx​​=I−RV​U​，把电压表的分流减掉 推论「给了一个电表的内阻」，就是让你用它换成准确测量。 题目一旦告诉你 RAR_ARA​ 或 RVR_VRV​， 答案基本就是「内接（或外接）+ 修正公式」。"
+    },
+    {
+      "id": "p-de4c2d59edcb8d",
+      "title": "1 两种接法的比较",
+      "level": 3,
+      "order": 3,
+      "file": "points/p-de4c2d59edcb8d.html",
+      "headingPath": [
+        "02二、控制电路的选择：限流还是分压"
+      ],
+      "excerpt": "1 两种接法的比较 限流接法分压接法待测电阻上的电压范围约 RxRx+RE\\dfrac{R_x}{R_x+R}ERx​+RRx​​E ~ EEE（不能到零）000 ~ EEE（可从零连续调）电路简单多一根线耗电省电费电（滑动变阻器整只都在发热）对变阻器的要求RRR 与 RxR_xRx​ 差不多（约 3∼53\\sim53∼5 倍）RRR 要小（最好小于 RxR_xRx​）"
+    },
+    {
+      "id": "p-2d465a3ecb74f3",
+      "title": "2 必须用分压的五种情形",
+      "level": 3,
+      "order": 4,
+      "file": "points/p-2d465a3ecb74f3.html",
+      "headingPath": [
+        "02二、控制电路的选择：限流还是分压"
+      ],
+      "excerpt": "2 必须用分压的五种情形 要求电压或电流从零开始连续调节（如描绘小灯泡伏安特性曲线）；滑动变阻器的全阻值远小于待测电阻（限流时几乎调不动）；限流接法下电表会超量程（爆表）；需要在大范围内测量多组数据；题目要求「测量范围尽量大 / 便于操作」。 反过来：如果只是测一个定值电阻、要求不特殊，优先限流（简单、省电）。 分压式的「费电」常被忽略分压接法里滑动变阻器是整只接入电源两端的，不管滑片在哪，它都在持续发热。 所以题目一旦强调「电源不宜长时间大功率使用」，就不能用分压 —— 这是很常见的陷阱。"
+    },
+    {
+      "id": "p-f2642b5daa7e9b",
+      "title": "1 按顺序做四件事",
+      "level": 3,
+      "order": 5,
+      "file": "points/p-f2642b5daa7e9b.html",
+      "headingPath": [
+        "03三、伏安法测电阻的完整流程"
+      ],
+      "excerpt": "1 按顺序做四件事 算：估算电路中的最大电流、最大电压 → 选电表量程（指针偏到 13\\frac{1}{3}31​ 以上为宜）；定控制电路：看是否要求「从零调」→ 决定分压还是限流 → 顺带定变阻器；定测量电路：用直接比较／临界电阻／试触 决定内接还是外接；画图 + 写误差。"
+    },
+    {
+      "id": "p-14d8fccb4992b0",
+      "title": "2 误差分析模板",
+      "level": 3,
+      "order": 6,
+      "file": "points/p-14d8fccb4992b0.html",
+      "headingPath": [
+        "03三、伏安法测电阻的完整流程"
+      ],
+      "excerpt": "2 误差分析模板 R外接=RxRVRx+RV<RxR内接=Rx+RA>RxR_{\\text{外接}}=\\dfrac{R_xR_V}{R_x+R_V}<R_x\\qquad\\qquad R_{\\text{内接}}=R_x+R_A>R_xR外接​=Rx​+RV​Rx​RV​​<Rx​R内接​=Rx​+RA​>Rx​ 例题 1 器材与电路的选择已知一个电阻阻值约为 25 Ω25\\ \\Omega25 Ω，要进一步精确测量其阻值，实验室提供： 电池组（3 V3\\ \\text{V}3 V，内阻约 1 Ω1\\ \\Omega1 Ω）"
+    },
+    {
+      "id": "p-ced2f2396b6bd6",
+      "title": "1 原理",
+      "level": 3,
+      "order": 7,
+      "file": "points/p-ced2f2396b6bd6.html",
+      "headingPath": [
+        "04四、测金属丝的电阻率"
+      ],
+      "excerpt": "1 原理 R=ρLS,S=πd24⟹ρ=πd2R4LR=\\rho\\dfrac{L}{S},\\qquad S=\\dfrac{\\pi d^{2}}{4} \\qquad\\Longrightarrow\\qquad \\boxed{\\rho=\\dfrac{\\pi d^{2}R}{4L}}R=ρSL​,S=4πd2​⟹ρ=4Lπd2R​​ 所以需要测三个量：长度 LLL、直径 ddd、电阻 RRR。"
+    },
+    {
+      "id": "p-ec6e414ea19267",
+      "title": "2 长度与直径的测量",
+      "level": 3,
+      "order": 8,
+      "file": "points/p-ec6e414ea19267.html",
+      "headingPath": [
+        "04四、测金属丝的电阻率"
+      ],
+      "excerpt": "2 长度与直径的测量 仪器精度要不要估读毫米刻度尺1 mm1\\ \\text{mm}1 mm要估读到 0.1 mm0.1\\ \\text{mm}0.1 mm游标卡尺（10/20/50 分度）0.1/0.05/0.02 mm0.1/0.05/0.02\\ \\text{mm}0.1/0.05/0.02 mm不估读螺旋测微器0.01 mm0.01\\ \\text{mm}0.01 mm要估读到 0.001 mm0.001\\ \\text{mm}0.001 mm 两个读数口诀游标卡尺：主尺整毫米数 ＋ 对齐格数 × 精度，不估读；螺旋"
+    },
+    {
+      "id": "p-e833698fd8d809",
+      "title": "3 多用电表粗测",
+      "level": 3,
+      "order": 9,
+      "file": "points/p-e833698fd8d809.html",
+      "headingPath": [
+        "04四、测金属丝的电阻率"
+      ],
+      "excerpt": "3 多用电表粗测 选欧姆挡（先估阻值，选让指针落在中值附近的倍率）；红黑表笔短接，调欧姆调零旋钮，使指针指向「000」刻线；测量，读数 × 倍率；换挡后必须重新调零；测完把选择开关旋到 OFF 或交流电压最高挡。 ※ 欧姆表刻度是不均匀的，越靠左越密，读数时尽量让指针落在中间区域。"
+    },
+    {
+      "id": "p-96f55c5d619d5c",
+      "title": "4 电路与误差",
+      "level": 3,
+      "order": 10,
+      "file": "points/p-96f55c5d619d5c.html",
+      "headingPath": [
+        "04四、测金属丝的电阻率"
+      ],
+      "excerpt": "4 电路与误差 金属丝电阻一般很小（几欧到几十欧）→ 多用外接；若要求电压从零调 → 分压；直径 ddd 在公式里是平方，所以 ddd 的测量误差对结果影响最大 —— 这是误差分析的高频答案。 例题 2 电阻率实验的器材选择小印同学欲用伏安法测定一段阻值约为 5 Ω5\\ \\Omega5 Ω 的金属导线的电阻率。 器材：电池组（3 V3\\ \\text{V}3 V，内阻 1 Ω1\\ \\Omega1 Ω）、电流表 A1（0∼0.6 A0\\sim0.6\\ \\text{A}0∼0.6 A，内阻约 0.5 Ω0.5\\ \\Ome"
+    },
+    {
+      "id": "p-e8a7fc823d1444",
+      "title": "1 为什么必须「分压 ＋ 外接」",
+      "level": 3,
+      "order": 11,
+      "file": "points/p-e8a7fc823d1444.html",
+      "headingPath": [
+        "05五、描绘小灯泡的伏安特性曲线"
+      ],
+      "excerpt": "1 为什么必须「分压 ＋ 外接」 要求选择理由电压从 000 连续调到额定值分压限流最低只能到 RxRx+RE\\dfrac{R_x}{R_x+R}ERx​+RRx​​E，到不了零灯丝电阻很小（几欧）外接Rx≪RVR_x\\ll R_VRx​≪RV​，电压表分流可忽略"
+    },
+    {
+      "id": "p-347d297f8ceec7",
+      "title": "2 曲线的意义",
+      "level": 3,
+      "order": 12,
+      "file": "points/p-347d297f8ceec7.html",
+      "headingPath": [
+        "05五、描绘小灯泡的伏安特性曲线"
+      ],
+      "excerpt": "2 曲线的意义 小灯泡的伏安特性曲线与「等效电源」工作点UIO工作点 (U0, I0)小灯泡的 I–U 曲线等效电源 U = E′ − I r′曲线斜率随 U 增大而减小 → 灯丝电阻（及电阻率）随温度升高而增大；两条线的交点即灯泡的实际工作点。小灯泡伏安特性与等效电源工作点 在 III–UUU 图里，某点与原点连线的斜率 k=IU=1Rk=\\dfrac{I}{U}=\\dfrac{1}{R}k=UI​=R1​： 电压升高 → 灯丝温度升高 → 电阻率变大 → RRR 变大 → 斜率变小；所以曲线向下弯（斜率递减），"
+    },
+    {
+      "id": "p-8a3562a3a52d33",
+      "title": "3 等效电源法求工作点（高频大题）",
+      "level": 3,
+      "order": 13,
+      "file": "points/p-8a3562a3a52d33.html",
+      "headingPath": [
+        "05五、描绘小灯泡的伏安特性曲线"
+      ],
+      "excerpt": "3 等效电源法求工作点（高频大题） 把小灯泡接到「电动势 EEE、内阻 rrr 的电源 + 定值电阻 R0R_0R0​」上时： 把 R0R_0R0​ 并入内阻：r′=r+R0r'=r+R_0r′=r+R0​，E′=EE'=EE′=E；写出负载线 U=E′−Ir′U=E'-Ir'U=E′−Ir′，在小灯泡的 III–UUU 图上画出这条直线；两线交点就是灯泡的实际工作点 (U0,I0)(U_0,I_0)(U0​,I0​)；灯泡功率 P=U0I0P=U_0I_0P=U0​I0​，电阻 R=U0I0R=\\dfrac{U_"
+    },
+    {
+      "id": "p-7b8cc1a10d4b7f",
+      "title": "1 测电流表内阻（测量值偏小）",
+      "level": 3,
+      "order": 14,
+      "file": "points/p-7b8cc1a10d4b7f.html",
+      "headingPath": [
+        "06六、半偏法测电表内阻"
+      ],
+      "excerpt": "1 测电流表内阻（测量值偏小） 半偏法测电流表内阻ES1滑动变阻器 RAS2电阻箱 R′① 闭合 S1、断开 S2，调 R 使 A 满偏；② 保持 R 不变，闭合 S2 调 R′ 使 A 半偏 → RA ≈ R′（偏小）半偏法测电流表内阻 步骤 闭合 S1S_1S1​、断开 S2S_2S2​，调滑动变阻器 RRR 使电流表满偏 IgI_gIg​；保持 RRR 不变，闭合 S2S_2S2​，调电阻箱 R′R'R′ 使电流表半偏 Ig2\\dfrac{I_g}{2}2Ig​​；此时 RA≈R′R_A\\approx R'R"
+    },
+    {
+      "id": "p-c1d56fa2337082",
+      "title": "2 测电压表内阻（测量值偏大）",
+      "level": 3,
+      "order": 15,
+      "file": "points/p-c1d56fa2337082.html",
+      "headingPath": [
+        "06六、半偏法测电表内阻"
+      ],
+      "excerpt": "2 测电压表内阻（测量值偏大） 半偏法测电压表内阻ES滑动变阻器 R滑片 PV电阻箱 R′① R′ 调零、P 调到最左，调 R 使 V 满偏；② 保持 P 不动，调 R′ 使 V 半偏 → RV ≈ R′（偏大）半偏法测电压表内阻 步骤 电阻箱 R′R'R′ 调零、滑片 PPP 调到最左端；调 RRR 使电压表满偏 UgU_gUg​；保持 PPP 不动，调 R′R'R′ 使电压表半偏；此时 RV≈R′R_V\\approx R'RV​≈R′。 为什么偏大 串入 R′R'R′ 后并联段总电阻变大，分压输出端的电压会略微"
+    },
+    {
+      "id": "p-15e7d74e2cf229",
+      "title": "1 欧姆表的内部结构",
+      "level": 3,
+      "order": 16,
+      "file": "points/p-15e7d74e2cf229.html",
+      "headingPath": [
+        "07七、多用电表与欧姆表"
+      ],
+      "excerpt": "1 欧姆表的内部结构 欧姆表 = 表头 ＋ 电源 ＋ 调零电阻 R0R_0R0​ ＋ 内阻，整体可看成一个「内阻为 R内R_{\\text{内}}R内​ 的电源」： R内=r+Rg+R0R_{\\text{内}}=r+R_g+R_0R内​=r+Rg​+R0​ 测量时把待测电阻 RxR_xRx​ 串进这个回路： I=ER内+RxI=\\dfrac{E}{R_{\\text{内}}+R_x}I=R内​+Rx​E​ 三个必背结论欧姆调零：红黑表笔短接（Rx=0R_x=0Rx​=0），调 R0R_0R0​ 使指针满偏，此时 Ig="
+    },
+    {
+      "id": "p-766878521b452c",
+      "title": "2 欧姆表的使用步骤",
+      "level": 3,
+      "order": 17,
+      "file": "points/p-766878521b452c.html",
+      "headingPath": [
+        "07七、多用电表与欧姆表"
+      ],
+      "excerpt": "2 欧姆表的使用步骤 机械调零：调指针定位螺丝，使指针指在电流、电压的 000 刻线；选倍率：先估阻值，选让指针落在中间区域的挡位；欧姆调零：短接表笔，调欧姆调零旋钮使指针指向「000」（右端满偏）；测量读数：读数 × 倍率；换挡必重调零（换倍率后内阻变了，必须重新短接调零）；用完把选择开关旋到 OFF 或交流电压最高挡。 欧姆表三个高频易错换挡后必须重新欧姆调零 —— 这是最常考的一步；欧姆表内部电源的正极接黑表笔（黑笔接内部电池正极），所以用欧姆表判二极管极性时要反过来想；欧姆表刻度不均匀，读数只能估到一位有效"
+    },
+    {
+      "id": "p-ca7b8d38d1932b",
+      "title": "3 电池老化后的读数偏大",
+      "level": 3,
+      "order": 18,
+      "file": "points/p-ca7b8d38d1932b.html",
+      "headingPath": [
+        "07七、多用电表与欧姆表"
+      ],
+      "excerpt": "3 电池老化后的读数偏大 电池用久后：电动势 EEE 变小、内阻 rrr 变大，但仍能欧姆调零。 调零要求 R内′=EIgR_{\\text{内}}'=\\dfrac{E}{I_g}R内′​=Ig​E​，EEE 变小 → R内′R_{\\text{内}}'R内′​ 变小。而刻度盘是按 出厂标准电动势刻的，于是同样一个真实电阻 RxR_xRx​，指针偏角对应到刻度上就偏大： 读数>真实值\\text{读数}>\\text{真实值}读数>真实值 记住结论即可：电池老化 → 欧姆表读数偏大（指针偏左，读数偏大）。"
+    },
+    {
+      "id": "p-ed86b387118f00",
+      "title": "1 原理",
+      "level": 3,
+      "order": 19,
+      "file": "points/p-ed86b387118f00.html",
+      "headingPath": [
+        "08八、测电源电动势与内阻"
+      ],
+      "excerpt": "1 原理 闭合电路欧姆定律： E=U+IrE=U+IrE=U+Ir 测出多组 (U,I)(U,I)(U,I)，就能解出 EEE 和 rrr。 测电源电动势与内阻：两种电路的误差方向相反EARV甲：V 直接跨电源EARV乙：V 跨「电源 + A」E测 < E真，r测 < r真（电压表分流，电流偏小）E测 = E真，r测 = r真 + RA（电流表分压，内阻偏大）测电源电动势与内阻的两种电路"
+    },
+    {
+      "id": "p-44ecbfc847cc38",
+      "title": "2 两种电路与误差方向（重点）",
+      "level": 3,
+      "order": 20,
+      "file": "points/p-44ecbfc847cc38.html",
+      "headingPath": [
+        "08八、测电源电动势与内阻"
+      ],
+      "excerpt": "2 两种电路与误差方向（重点） 电路电压表接在哪谁在「偷」测量值甲（外接）直接并在电源两端电压表分流，III 偏小E测<E真E_{\\text{测}}<E_{\\text{真}}E测​<E真​，r测<r真r_{\\text{测}}<r_{\\text{真}}r测​<r真​乙（内接）并在「电源 + 电流表」两端电流表分压，UUU 偏大E测=E真E_{\\text{测}}=E_{\\text{真}}E测​=E真​，r测=r真+RA>r真r_{\\text{测}}=r_{\\text{真}}+R_A>r_{\\text{真}}r测​=r真"
+    },
+    {
+      "id": "p-387aee8db323b6",
+      "title": "3 数据处理：图像法（推荐）",
+      "level": 3,
+      "order": 21,
+      "file": "points/p-387aee8db323b6.html",
+      "headingPath": [
+        "08八、测电源电动势与内阻"
+      ],
+      "excerpt": "3 数据处理：图像法（推荐） 以 III 为横轴、UUU 为纵轴作图： U=E−IrU=E-IrU=E−Ir 纵轴截距 = EEE；斜率的绝对值 = rrr。 作图要求：至少 6 组数据，变化范围尽量大，剔除明显偏离的点， 用一条直线「穿过尽可能多的点、让两侧点均匀分布」——不要连成折线。 纵轴不从零开始时若纵轴从某个不为零的值开始（常见于「让图线更陡、读数更准」）， 截距仍读 EEE，但斜率的计算要用真实的坐标差，不能直接用图上的长度比。"
+    },
+    {
+      "id": "p-bfdb5a9effb085",
+      "title": "4 等效电源法看误差",
+      "level": 3,
+      "order": 22,
+      "file": "points/p-bfdb5a9effb085.html",
+      "headingPath": [
+        "08八、测电源电动势与内阻"
+      ],
+      "excerpt": "4 等效电源法看误差 把「电压表」或「电流表」并入电源，看成一个新电源： 电路等效电动势等效内阻甲（电压表并在电源上）E′=E⋅RVRV+r<EE'=E\\cdot\\dfrac{R_V}{R_V+r}<EE′=E⋅RV​+rRV​​<Er′=rRVr+RV<rr'=\\dfrac{rR_V}{r+R_V}<rr′=r+RV​rRV​​<r乙（电流表串在干路）E′=EE'=EE′=Er′=r+RA>rr'=r+R_A>rr′=r+RA​>r 测出来的「EEE、rrr」其实是等效电源的参数 —— 这就解释了上面那张误差表。"
+    },
+    {
+      "id": "p-c97dc0e5fcd429",
+      "title": "5 安阻法与伏阻法（化曲为直）",
+      "level": 3,
+      "order": 23,
+      "file": "points/p-c97dc0e5fcd429.html",
+      "headingPath": [
+        "08八、测电源电动势与内阻"
+      ],
+      "excerpt": "5 安阻法与伏阻法（化曲为直） 没有合适的电压表或电流表时，用电阻箱代替： 方法电路关系式作图斜率截距安阻法电流表 + 电阻箱E=I(R+r)E=I(R+r)E=I(R+r)1I\\dfrac{1}{I}I1​–RRR1E\\dfrac{1}{E}E1​rE\\dfrac{r}{E}Er​伏阻法电压表 + 电阻箱E=U(1+rR)E=U\\left(1+\\dfrac{r}{R}\\right)E=U(1+Rr​)1U\\dfrac{1}{U}U1​–1R\\dfrac{1}{R}R1​rE\\dfrac{r}{E}Er​1E\\df"
+    },
+    {
+      "id": "p-3c5e254274769e",
+      "title": "09九、例题精讲",
+      "level": 2,
+      "order": 24,
+      "file": "points/p-3c5e254274769e.html",
+      "headingPath": [],
+      "excerpt": "09九、例题精讲 例题 4 试触法判断接法（多选）用伏安法测电阻，当对被测电阻阻值一无所知、无法选择接法时，可用试触法。 某同学让电压表一端接在 aaa 点，另一端先后接 bbb 点和 ccc 点， 发现电流表示数有明显变化，而电压表示数无明显变化。则（ ） A. RxR_xRx​ 与电压表阻值接近，应选电流表内接 B. 若选电流表内接，测量值大于真实值 C. RxR_xRx​ 与电流表阻值接近，应选电流表外接 D. RxR_xRx​ 与电流表阻值接近，应选电流表内接 解析电流表示数变化明显 → 电压表的分流作用不"
+    },
+    {
+      "id": "p-8bd26f6b4a3462",
+      "title": "电路选择",
+      "level": 3,
+      "order": 25,
+      "file": "points/p-8bd26f6b4a3462.html",
+      "headingPath": [
+        "10附录 速查卡"
+      ],
+      "excerpt": "电路选择 问题判据结论内接还是外接RxR_xRx​ 与 RARV\\sqrt{R_A R_V}RA​RV​​ 比大 → 内接；小 → 外接试触：电流表变RxR_xRx​ 与 RVR_VRV​ 接近内接试触：电压表变RxR_xRx​ 与 RAR_ARA​ 接近外接限流还是分压要不要「从零连续调」要 → 分压；不要 → 优先限流电源不能大功率—必须限流变阻器怎么选分压选小、限流选 3∼53\\sim53∼5 倍 RxR_xRx​—"
+    },
+    {
+      "id": "p-0d6da849e9b9b5",
+      "title": "误差方向",
+      "level": 3,
+      "order": 26,
+      "file": "points/p-0d6da849e9b9b5.html",
+      "headingPath": [
+        "10附录 速查卡"
+      ],
+      "excerpt": "误差方向 情形测量值外接偏小内接偏大半偏法测电流表偏小半偏法测电压表偏大测 EEE、rrr：甲（V 跨电源）EEE、rrr 都偏小测 EEE、rrr：乙（V 跨电源+A）EEE 准确，rrr 偏大 RAR_ARA​欧姆表（电池老化后）读数偏大"
+    },
+    {
+      "id": "p-a99ed8c9e81313",
+      "title": "关键公式",
+      "level": 3,
+      "order": 27,
+      "file": "points/p-a99ed8c9e81313.html",
+      "headingPath": [
+        "10附录 速查卡"
+      ],
+      "excerpt": "关键公式 ρ=πd2R4LRV=bk （半偏法图像）U=E′−Ir′ （等效电源负载线）\\rho=\\dfrac{\\pi d^{2}R}{4L}\\qquad R_V=\\dfrac{b}{k}\\ \\text{（半偏法图像）}\\qquad U=E'-Ir'\\ \\text{（等效电源负载线）}ρ=4Lπd2R​RV​=kb​ （半偏法图像）U=E′−Ir′ （等效电源负载线）"
+    },
+    {
+      "id": "p-a20897d49f5f1a",
+      "title": "三个最容易丢分的点",
+      "level": 3,
+      "order": 28,
+      "file": "points/p-a20897d49f5f1a.html",
+      "headingPath": [
+        "10附录 速查卡"
+      ],
+      "excerpt": "三个最容易丢分的点 游标卡尺不估读、螺旋测微器要估读到 0.001 mm；多用电表换挡后必须重新欧姆调零；描绘小灯泡曲线必须「分压 ＋ 外接」，且求电阻用连线斜率不是切线斜率。"
+    }
+  ]
+}

@@ -2,136 +2,153 @@
 
 [![verify](https://github.com/TommyDucx/zhiyu-study-camp/actions/workflows/ci.yml/badge.svg)](https://github.com/TommyDucx/zhiyu-study-camp/actions/workflows/ci.yml)
 
-> 把完整复习资料做成一座可探索的知识营地：逐层展开目录、通读全文、点亮营火、升级角色。
+> 把完整复习资料拆成一个个最小知识点：从侧栏进入单节内容，读完后点击「掌握」，获得经验与叶币。
 
-[在线体验](https://tommyducx.github.io/zhiyu-study-camp/) · [在线架构报告](https://tommyducx.github.io/zhiyu-study-camp/docs/architecture-review.html) · [架构说明](docs/ARCHITECTURE.md) · [代码导图](docs/CODE-MAP.md)
+[在线界面](https://tommyducx.github.io/zhiyu-study-camp/) · [在线架构报告](https://tommyducx.github.io/zhiyu-study-camp/docs/architecture-review.html) · [架构说明](docs/ARCHITECTURE.md) · [代码导图](docs/CODE-MAP.md)
 
-![知屿复习图鉴预览](docs/assets/preview.png)
+![知屿知识点大纲预览](docs/assets/preview.png)
 
-![知屿星图目录预览](docs/assets/preview-graph.png)
+![知屿知识点星图预览](docs/assets/preview-graph.png)
 
 ## 它是什么
 
-知屿是一个 **local-first** 的复习资料阅读器与习惯养成应用。它不把复习内容拆成零散知识卡，而是直接连接你本机的完整 HTML 复习库，按「学科 → 教材 / 专题 → 章节 → 全文」逐层展开。
+知屿是一个把**完整复习资料拆成最小知识点**的阅读与成长系统。所有资料、知识点页面和学习游戏都直接发布在 GitHub Pages 上，打开网址即可使用，不再需要手动选择或上传文件夹。
 
-- **两种找路方式**：默认是可折叠的 outline 目录，可按学科筛选；也可以切到「星图」，从五科总览进入，一层一层点击分支，直到打开全文。
-- **完整目录阅读**：浏览器递归读取复习文件夹，建立分层目录；点击条目后在右侧打开完整 HTML 原文。
-- **通读才算数**：页面从顶部滚到最后才记为一次通读。只打开不滚动、停在半途，都不会发奖励。
-- **可核验的成长**：每次通读、每日委托、连续打卡、成就与兑换都有独立幂等账本，刷新不丢、重复不刷。
-- **暗夜营地角色**：原创像素旅人「拾光旅人」、苔猫伙伴、木箱 / 铁箱 / 金箱三阶段宝箱与火把营地。
-- **本机账号**：注册、登录、访客进度迁移，数据按账号隔离保存在浏览器。
-- **隐私优先**：复习 HTML 只通过浏览器目录权限读取，**不会复制进仓库或上传服务器**。
+- **最小知识点拆分**：解析每篇原文的标题层级，每个叶级标题重新排版成一个独立小 HTML。
+- **目录进入侧栏**：原文档内部的目录标题进入应用侧栏，成为「学科 → 教材 / 专题 → 原资料 → 章节 → 知识点」的层级 outline；知识点页面本身不再出现侧栏目录。
+- **只读这一节**：点击一个知识点，右侧只加载这个知识点的内容，同时保留原资料的字体、公式、图片、提示框和表格样式。
+- **知识点搜索**：在侧栏搜索标题或正文摘要，直接定位到对应知识点。
+- **逐点掌握**：每个知识点都有独立的掌握开关。首次掌握 `+10 XP / +3 叶币`，重复点击不会重复发奖。
+- **全屏阅读**：原文区域可以进入真正的浏览器全屏，工具栏仍保留掌握、返回与退出全屏。
+- **网状星图**：除了 outline，还可以从五科总目录逐层点进教材、资料、章节和知识点；节点过多时自动切换为可读的知识点网格。
+- **星火速答小游戏**：首页内置一个热身小游戏，随机抽取知识点摘录，让你判断它属于哪一科；不计经验，只帮你回忆知识的归属。
+- **开场与氛围动画**：营火摇曳、星点闪烁、宝箱待领取时的微光，以及页面切换过渡与启动帷幕，让首页更有“夜晚营地”的质感。
 
-## 连接你的复习库
+## 当前内容包
 
-### 直接打开
+本机已从个人复习库生成：
 
-双击项目根目录的本地构建入口 `知屿学习营地.html`，或打开仓库内的 [`dist/index.html`](dist/index.html)。这两个文件每次构建都会同步更新，内容完全相同，可以直接离线运行。
+| 指标 | 数量 |
+| --- | ---: |
+| 原始完整复习 HTML | 99 篇 |
+| 最小知识点小页面 | 2,868 个 |
+| 学科 | 5 |
+| 语文 / 数学 / 物理 / 化学 / 生物 | 62 / 357 / 312 / 1,062 / 1,075 |
 
-也可以启动本地服务器开发调试：
+生成位置：
+
+```text
+zhiyu-study-camp/
+├── 知屿学习营地.html          # 完整入口（自动载入知识点清单）
+└── knowledge-pack/
+    ├── manifest.json          # 2,868 个知识点的索引
+    ├── points/                # 每个知识点一个小 HTML
+    ├── styles/                # 每篇原资料共享的样式与图片
+    └── dynamic/               # 个别 Markdown-shell 数学页的共享渲染脚本
+```
+
+`knowledge-pack/` 约 250 MB，包含全部知识点小页面；它已经随仓库一起发布到 GitHub Pages，访问在线地址即可读取，无需任何手动操作。
+
+## 直接使用
+
+打开在线地址，或双击项目根目录的 `知屿学习营地.html`。二者都会自动载入 `knowledge-pack/` 中的全部 2,868 个知识点，不需要选择文件夹。
+
+在线地址：https://tommyducx.github.io/zhiyu-study-camp/
+
+也可以启动本地服务器：
 
 ```bash
 python3 -m http.server 8080
 # 打开 http://localhost:8080
 ```
 
-### 连接目录
-
-1. 进入「复习图鉴」，点击「连接资料库」。
-2. 选择包含 `语文 / 数学 / 物理 / 化学 / 生物` 的上级文件夹（例如整个 `高中校内`），或选择单个学科文件夹。
-
-支持 Chrome / Edge 的目录权限持久化；再次打开只需恢复授权。Safari / Firefox 可点击目录栏的「导入」临时选择文件夹，刷新后需要重选，但通读记录会保留。
-
-扫描会识别完整复习资料，并自动排除：
-
-- 打印版、原页扫描、讲义原页等重复或非全文衍生页面；
-- `绘图工具 / 原稿备份 / _work / node_modules` 等中间目录；
-- HTML 之外的 PDF、图片与脚本。
-
-当前个人资料库的实测结果：**110 个 HTML 中识别出 99 篇完整复习资料、50 个层级目录**，按五科分布为语文 2、数学 7、物理 14、化学 28、生物 48。
-
 ## 奖励规则
 
-| 行为 | 经验 | 叶币 | 发放条件 |
+| 行为 | 经验 | 叶币 | 条件 |
 | --- | ---: | ---: | --- |
-| 首次通读一篇资料 | +15 | +4 | 从顶部滚动到底部，每篇只发一次 |
-| 精读一篇 | +30 | +10 | 每个自然日读完第一篇 |
-| 再读一篇 | +25 | +8 | 同一自然日读完第二篇 |
+| 首次掌握一个知识点 | +10 | +3 | 每个知识点独立、永久幂等 |
+| 今日掌握 3 个知识点 | +30 | +10 | 每个自然日一次 |
+| 今日掌握 6 个知识点 | +25 | +8 | 每个自然日一次 |
 | 今日打卡 | +20 | +10 | 每天一次 |
-| 完成全部每日委托 | +40 | +15 | 打卡 + 读一篇 + 再读一篇 |
-| 开启今日宝箱 | +20 | +10 | 三项委托完成后点击宝箱，每天一次 |
+| 完成全部每日委托 | +40 | +15 | 打卡 + 掌握 3 个 + 掌握 6 个 |
+| 开启今日宝箱 | +20 | +10 | 三项委托完成后，每天一次 |
 
-首次通读奖励永久幂等；同一天重读同一篇会累计通读次数，但不会重复发放首次奖励。成就根据通读篇数、覆盖学科、连续打卡和等级自动解锁。
+**滚动只更新阅读位置，不发放任何奖励。** 奖励唯一来源是主动点击知识点旁边的「掌握」或阅读器右上角的掌握按钮。
 
-## 开发与验证
-
-无运行时依赖，需要 Node.js 20+：
+## 开发
 
 ```bash
-npm test       # 23 条领域、仓储、目录索引测试
-npm run build  # 生成 dist/index.html 和根目录单文件入口
-npm run check  # 校验离线产物、完整阅读器与内容规则
+npm test       # 27 条领域、目录、仓储测试
+npm run build  # 生成 dist/index.html 与本地完整入口，均内嵌知识点索引
+npm run check  # 校验离线产物与知识点入口
 npm run verify # 测试 + 构建 + 校验
 ```
 
-`npm run build` 会把样式、游戏目录、学习引擎、目录索引、内容适配器与 UI 内联成一个约 211 KB 的单文件，并同时写入根目录 `知屿学习营地.html` 与 `dist/index.html`。它是可离线启动的应用外壳；完整复习内容始终来自你本机选择的文件夹。
+构建产物：
+
+- `dist/index.html`：约 2.9 MB 的公开入口，内嵌 2,868 个知识点的索引；正文从同目录 `knowledge-pack/` 读取；
+- `知屿学习营地.html`：与在线版完全相同的本地入口，双击即可使用。
+
+### 重新生成知识点包
+
+需要 `playwright-core` 与 Chromium：
+
+```bash
+PLAYWRIGHT_CORE_PATH=/path/to/playwright-core \
+CHROMIUM_PATH="/path/to/Google Chrome for Testing" \
+node scripts/build-knowledge-pack.mjs --source .. --out knowledge-pack
+```
+
+脚本会按文档写入 sidecar，可断点续跑；`--force` 强制重建，`--only "关键词"` 只处理匹配文件。
+
+极个别把全文放在 `script#md-src[type=text/markdown]` 的超大数学页无法在受限内存下由浏览器渲染，可用 Markdown 源拆分器补生成：
+
+```bash
+python3 scripts/build-markdown-shell-pack.py \
+  --source "../数学/圆锥曲线/圆锥曲线知识点整理.html" \
+  --pack knowledge-pack
+node scripts/build-knowledge-pack.mjs --only "__none__"
+```
+
+该脚本需要 Python 3 + `lxml`。
 
 ## 项目结构
 
 ```text
 zhiyu-study-camp/
-├── 知屿学习营地.html          # 最新可双击单文件（每次构建自动更新）
-├── index.html                  # 开发入口
+├── 知屿学习营地.html          # 本地完整入口（构建生成，gitignored）
+├── index.html                 # 开发入口
 ├── assets/
-│   ├── styles.css              # 暗夜营地、目录树、阅读器与响应式
-│   └── characters/             # 原创像素角色、苔猫、宝箱素材
+│   ├── styles.css             # 暗夜营地、outline、星图、知识点阅读器
+│   └── characters/            # 原创角色、苔猫、宝箱 SVG
 ├── src/
-│   ├── data.js                 # 学科、成就、奖励、等级名称
-│   ├── engine.js               # 深层学习引擎：通读、日常、宝箱、成就
-│   ├── storage.js              # 本机账号与进度仓储适配器
-│   ├── library.js              # 文件路径 → 分层复习目录
-│   ├── content-source.js       # 本机文件夹 / 目录句柄读取
-│   └── app.js                  # DOM 渲染、账号与阅读器编排
+│   ├── data.js                # 学科、成就、奖励、等级
+│   ├── engine.js              # 知识点掌握、每日委托、宝箱、成就
+│   ├── storage.js             # 本机账号与进度仓储
+│   ├── library.js             # 知识点树构建、搜索、扁平资料库回退
+│   ├── content-source.js      # 文件夹导入与原文 Blob 适配器
+│   └── app.js                 # outline、星图、阅读器、全屏、账号
 ├── scripts/
-│   ├── build.mjs               # 自包含单文件构建与二次校验
-│   └── check.mjs               # 产物、目录规则与离线约束校验
-├── tests/
-│   ├── engine.test.js          # 阅读奖励与幂等规则
-│   ├── library.test.js         # 目录过滤、标题和层级
-│   ├── storage.test.js         # 账号与进度隔离
-│   └── fixtures/               # 浏览器烟测用最小资料库
-├── dist/index.html             # GitHub Pages / 单文件构建
-├── legacy/                     # 本地旧原型备份（不进入公开仓库）
-└── docs/                       # 架构报告、模块地图、ADR、美术说明
+│   ├── build.mjs              # 公开构建 + 本地完整入口
+│   ├── check.mjs              # 产物与关键界面校验
+│   ├── build-knowledge-pack.mjs
+│   └── build-markdown-shell-pack.py
+├── tests/                     # 27 条测试 + 浏览器夹具
+├── knowledge-pack/            # 全部知识点小页面与索引（随仓库发布）
+├── dist/index.html            # GitHub Pages / 公开构建
+├── legacy/                    # 旧原型备份（gitignored）
+└── docs/                      # 架构、代码地图、ADR、美术说明、审查报告
 ```
 
-## 架构
+## 隐私与边界
 
-```mermaid
-flowchart LR
-  FILES[Local review folder] --> SOURCE[content-source.js]
-  SOURCE --> INDEX[library.js]
-  INDEX --> APP[app.js / reader]
-  APP --> ENGINE[engine.js]
-  APP <--> STORE[storage.js]
-  APP --> BUILD[build.mjs]
-  BUILD --> DIST[dist/index.html]
-  ENGINE --> TEST[23 Node tests]
-```
-
-界面与测试共用同一个学习引擎 **接口**。阅读器只上报“到达底部”，不自行决定 XP、每日委托或宝箱能否领取；这些规则都在 `engine.js` 的奖励账本后面。
-
-详细设计见 [ARCHITECTURE.md](docs/ARCHITECTURE.md)，模块职责、数据模型与扩展位置见 [CODE-MAP.md](docs/CODE-MAP.md)，视觉与素材来源见 [ART-DIRECTION.md](docs/ART-DIRECTION.md)。
-
-## 数据与隐私
-
-- 学习进度保存在浏览器 `localStorage`；完整复习 HTML 只在本机内存中读取。
-- 目录句柄保存在 IndexedDB，仅用于下次请求恢复读取权限，不包含文件内容。
-- 本机账号使用随机盐 + Web Crypto SHA-256 摘要，仅用于区分同一浏览器中的学习者，**不是生产级身份认证**。
+- 原始复习 HTML 与拆分后的知识点已公开到 GitHub Pages，方便随时在线复习；不再需要本机手动上传。
+- 学习记录仍保存在浏览器 `localStorage`，不随网页公开；本机账号不是生产级身份认证。
+- 数学 Markdown-shell 知识点页需要运行原页的 KaTeX 脚本，因此该 iframe 允许脚本和同源资源；内容为你自己的学习资料。
 - 清理浏览器数据前，请在「我的档案 → 数据备份」中导出 JSON。
 
 ## 素材与授权
 
-角色、苔猫、宝箱、界面图形均为本项目的**原创像素风 SVG**。视觉氛围参考了《星露谷物语》的农场手账与《元气骑士》的地牢 HUD，但仓库不包含两款游戏的原版立绘、贴图、商标或音频。
+角色、苔猫、宝箱和界面图形均为原创像素风 SVG。视觉氛围参考了《星露谷物语》的农场手账与《元气骑士》的地牢 HUD，但不包含两款游戏的原版立绘、贴图、商标或音频。详见 [ART-DIRECTION.md](docs/ART-DIRECTION.md)。
 
 代码以 [MIT License](LICENSE) 发布。

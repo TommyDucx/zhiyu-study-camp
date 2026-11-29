@@ -1,0 +1,198 @@
+{
+  "id": "d-ff71d6db8d",
+  "source": "化学/必修二/01-第5章-化工生产中的重要非金属元素/第5章-化工生产中的重要非金属元素-知识点整理.html",
+  "fileName": "第5章-化工生产中的重要非金属元素-知识点整理.html",
+  "title": "第5章 · 化工生产中的重要非金属元素",
+  "pageTitle": "第5章 化工生产中的重要非金属元素",
+  "subject": "化学",
+  "folderPath": "必修二/01-第5章-化工生产中的重要非金属元素",
+  "sourceModified": 1795274720610.958,
+  "css": "styles/d-ff71d6db8d.css",
+  "points": [
+    {
+      "id": "p-39281155956ae5",
+      "title": "5.1 硫及其化合物",
+      "level": 3,
+      "order": 0,
+      "file": "points/p-39281155956ae5.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "5.1 硫及其化合物 图 1 硫单质与硫的转化硫单质· 俗称硫黄，淡黄色固体，难溶于水· 易溶于 CS2（可用于洗去残留硫）· 存在：游离态（火山喷口）与化合态化学性质：既有氧化性又有还原性作氧化剂：Fe + S → FeS（生成 2Cu + S → Cu2S作还原剂：S + O2 → SO2（点燃「价—类」二维图：硫的常见价态与转化-2H2S、Na2S0S+4SO2、H2SO3+6SO3、H2SO4+6Na2SO4S 处于中间价态（0、+4）时既有氧化性又有还原性；−2 价只有还原性，+6 价只有氧化性图 1 硫"
+    },
+    {
+      "id": "p-0d9bda807d31c2",
+      "title": "5.2 氮及其化合物",
+      "level": 3,
+      "order": 1,
+      "file": "points/p-0d9bda807d31c2.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "5.2 氮及其化合物 图 5 氮的固定与氮循环氮的固定：将大气中游离态的氮（N2）转化为氮的化合物的过程自然固氮① 高能固氮（闪电） N2 + O2 —放电→ 2NO② 生物固氮（根瘤菌）人工固氮工业合成氨：N2 + 3H2 ↔ 2NH3（催化剂、高温高压）含氮物质的转化链N2NH3NONO2HNO3硝酸型酸雨：NO2 与水反应生成 HNO3 与 NO图 5 氮的固定与氮循环 氮的固定：将大气中游离态的氮（NX2\\ce{N2}NX2​）转化为氮的化合物的过程。 上课笔记对照 · 氮及其化合物的知识点手册原页（原页 "
+    },
+    {
+      "id": "p-05949ce77d6c94",
+      "title": "5.3 无机非金属材料",
+      "level": 3,
+      "order": 2,
+      "file": "points/p-05949ce77d6c94.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "5.3 无机非金属材料 图 9 硅及其化合物SiSiO2H2SiO3Na2SiO3O2、CH2O / 酸NaOHSiO2 + 4HF = SiF4↑ + 2H2O （氢氟酸是唯一能与 SiO2 反应的酸）SiO2 + 2NaOH = Na2SiO3 + H2O （故盛碱的试剂瓶用橡胶塞）硅的用途：高纯硅是半导体材料（芯片、太阳能电池）二氧化硅：制光导纤维、石英玻璃、水晶（水晶、玛瑙的主要成分）图 9 硅及其化合物 硅：灰黑色固体，是良好的半导体材料（芯片、太阳能电池）。 二氧化硅（SiOX2\\ce{SiO2}SiO"
+    },
+    {
+      "id": "p-1f38b119b34586",
+      "title": "02二、规律与结论速记",
+      "level": 2,
+      "order": 3,
+      "file": "points/p-1f38b119b34586.html",
+      "headingPath": [],
+      "excerpt": "02二、规律与结论速记 ① 硫的「价—类」二维图 HX2S(−2)→S(0)→SOX2(+4)→HX2SOX4(+6)\\ce{H2S}(-2) \\to \\ce{S}(0) \\to \\ce{SO2}(+4) \\to \\ce{H2SO4}(+6)HX2​S(−2)→S(0)→SOX2​(+4)→HX2​SOX4​(+6) 中间价态（000、+4+4+4）既有氧化性又有还原性；最低价（−2-2−2）只有还原性；最高价（+6+6+6）只有氧化性。 ② SOX2\\ce{SO2}SOX2​ 的「三不」 不能使石蕊褪色（只变红）"
+    },
+    {
+      "id": "p-8c3d79d176b407",
+      "title": "易错自测",
+      "level": 3,
+      "order": 4,
+      "file": "points/p-8c3d79d176b407.html",
+      "headingPath": [
+        "03三、易错易混清单"
+      ],
+      "excerpt": "易错自测 判断正误，并说明理由。 硫在氧气中燃烧生成 SOX3\\ce{SO3}SOX3​。硫与铁反应生成 FeX2SX3\\ce{Fe2S3}FeX2​SX3​。SOX2\\ce{SO2}SOX2​ 能使紫色石蕊试液褪色。SOX2\\ce{SO2}SOX2​ 使溴水褪色，体现了 SOX2\\ce{SO2}SOX2​ 的漂白性。SOX2\\ce{SO2}SOX2​ 使品红溶液褪色后，加热能恢复红色。浓硫酸可以干燥 NHX3\\ce{NH3}NHX3​、HX2S\\ce{H2S}HX2​S 等气体。浓硫酸的脱水性是指吸收物质中已有的"
+    },
+    {
+      "id": "p-092516490566aa",
+      "title": "题型 1 硫及其化合物的转化",
+      "level": 3,
+      "order": 5,
+      "file": "points/p-092516490566aa.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 1 硫及其化合物的转化 通法：用「价—类」二维图定位，注意硫的价态与产物形态。"
+    },
+    {
+      "id": "p-b361e409e771a1",
+      "title": "题型 2 氨及铵盐的性质与检验",
+      "level": 3,
+      "order": 6,
+      "file": "points/p-b361e409e771a1.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 2 氨及铵盐的性质与检验 通法：抓住「NHX3\\ce{NH3}NHX3​ 极易溶于水 + 水溶液显碱性」两个特征，配合实验现象判断。"
+    },
+    {
+      "id": "p-22c34a062b1e44",
+      "title": "题型 3 硝酸与金属的计算",
+      "level": 3,
+      "order": 7,
+      "file": "points/p-22c34a062b1e44.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 3 硝酸与金属的计算 通法：电子守恒 + 原子守恒；注意起氧化剂作用的硝酸只是一部分。"
+    },
+    {
+      "id": "p-93543c2cc4cc7b",
+      "title": "题型 4 实验探究与工艺分析",
+      "level": 3,
+      "order": 8,
+      "file": "points/p-93543c2cc4cc7b.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 4 实验探究与工艺分析 通法：① 明确实验目的；② 找出干扰因素；③ 注意尾气处理与环保。"
+    },
+    {
+      "id": "p-a764a4f4340bd3",
+      "title": "表 1 硫及其化合物速查",
+      "level": 3,
+      "order": 9,
+      "file": "points/p-a764a4f4340bd3.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 1 硫及其化合物速查 物质颜色状态关键性质S\\ce{S}S淡黄色固体既有氧化性又有还原性SOX2\\ce{SO2}SOX2​无色刺激性气体酸性氧化物、还原性、氧化性、漂白性SOX3\\ce{SO3}SOX3​无色固体（标况）酸性氧化物，与水剧烈反应HX2SOX4\\ce{H2SO4}HX2​SOX4​（浓）无色油状液体吸水性、脱水性、强氧化性HX2S\\ce{H2S}HX2​S无色臭鸡蛋气味气体强还原性"
+    },
+    {
+      "id": "p-457d3f2b59e360",
+      "title": "表 2 SO2 与 Cl2 漂白对比",
+      "level": 3,
+      "order": 10,
+      "file": "points/p-457d3f2b59e360.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 2 SO2 与 Cl2 漂白对比 项目SOX2\\ce{SO2}SOX2​ClX2\\ce{Cl2}ClX2​（HClO\\ce{HClO}HClO）原理化合漂白氧化漂白可逆性可逆不可逆品红加热后恢复红色不恢复使石蕊只变红先变红后褪色使溴水褪色因还原性因氧化性"
+    },
+    {
+      "id": "p-8d325f677820ba",
+      "title": "表 3 氮及其化合物速查",
+      "level": 3,
+      "order": 11,
+      "file": "points/p-8d325f677820ba.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 3 氮及其化合物速查 物质颜色关键性质NX2\\ce{N2}NX2​无色化学性质稳定NHX3\\ce{NH3}NHX3​无色刺激性气体极易溶于水、显碱性、有还原性NO\\ce{NO}NO无色易被氧化为 NOX2\\ce{NO2}NOX2​；排水法收集NOX2\\ce{NO2}NOX2​红棕色与水反应生成 HNOX3\\ce{HNO3}HNOX3​ 与 NO\\ce{NO}NOHNOX3\\ce{HNO3}HNOX3​（浓）无色（久置变黄）不稳定、强氧化性"
+    },
+    {
+      "id": "p-b3fc7333bcd396",
+      "title": "表 4 氮氧化物溶于水速查",
+      "level": 3,
+      "order": 12,
+      "file": "points/p-b3fc7333bcd396.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 4 氮氧化物溶于水速查 体系反应恰好反应的体积比NOX2\\ce{NO2}NOX2​ 单独3 NOX2+HX2O=2 HNOX3+NO\\ce{3NO2 + H2O = 2HNO3 + NO}3NOX2​+HX2​O=2HNOX3​+NO剩余 13\\dfrac{1}{3}31​ 体积 NO\\ce{NO}NONOX2+OX2\\ce{NO2 + O2}NOX2​+OX2​4 NOX2+OX2+2 HX2O=4 HNOX3\\ce{4NO2 + O2 + 2H2O = 4HNO3}4NOX2​+OX2​+2HX2​O=4H"
+    },
+    {
+      "id": "p-e3054e1f67facb",
+      "title": "表 5 硅及其化合物速查",
+      "level": 3,
+      "order": 13,
+      "file": "points/p-e3054e1f67facb.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 5 硅及其化合物速查 物质关键性质Si\\ce{Si}Si半导体材料（芯片、太阳能电池）SiOX2\\ce{SiO2}SiOX2​只与 HF\\ce{HF}HF 反应；与碱、碱性氧化物在高温下反应HX2SiOX3\\ce{H2SiO3}HX2​SiOX3​白色胶状沉淀，酸性弱于 HX2COX3\\ce{H2CO3}HX2​COX3​NaX2SiOX3\\ce{Na2SiO3}NaX2​SiOX3​水溶液俗称「水玻璃」，可作黏合剂、防火剂"
+    },
+    {
+      "id": "p-29e907c8af6765",
+      "title": "表 6 重要反应方程式速查",
+      "level": 3,
+      "order": 14,
+      "file": "points/p-29e907c8af6765.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 6 重要反应方程式速查 反应方程式硫与铁Fe+S→ΔFeS\\ce{Fe + S ->[\\Delta] FeS}Fe+SΔ​FeS硫燃烧S+OX2→点燃SOX2\\ce{S + O2 ->[\\text{点燃}] SO2}S+OX2​点燃​SOX2​SOX2\\ce{SO2}SOX2​ 催化氧化2 SOX2+OX2⇌ΔVX2OX52 SOX3\\ce{2SO2 + O2 <=>[V2O5][\\Delta] 2SO3}2SOX2​+OX2​VX2​OX5​Δ​2SOX3​SOX2\\ce{SO2}SOX2​ 与 HX2S\\c"
+    },
+    {
+      "id": "p-bddb24578bf86c",
+      "title": "表 7 考前 30 秒自查",
+      "level": 3,
+      "order": 15,
+      "file": "points/p-bddb24578bf86c.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 7 考前 30 秒自查 [ ] 硫与铁生成的是 FeS\\ce{FeS}FeS 还是 FeX2SX3\\ce{Fe2S3}FeX2​SX3​？（FeS\\ce{FeS}FeS）[ ] SOX2\\ce{SO2}SOX2​ 使石蕊褪色吗？（不，只变红）[ ] SOX2\\ce{SO2}SOX2​ 使溴水褪色是漂白性还是还原性？（还原性）[ ] 检验 SOX4X2−\\ce{SO4^2-}SOX4​X2− 前加稀盐酸酸化了吗？[ ] NO\\ce{NO}NO 和 NOX2\\ce{NO2}NOX2​ 的颜色记反了吗？（NO\\ce{"
+    },
+    {
+      "id": "p-e195c3a6967c80",
+      "title": "原页对照（深圳真题补充）",
+      "level": 3,
+      "order": 16,
+      "file": "points/p-e195c3a6967c80.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "原页对照（深圳真题补充） 以下为对应真题的学而思原页（深圳各校高一/高二期末），题目已重写在上方，原页供对照排版。 原页 101 原页 102"
+    }
+  ]
+}

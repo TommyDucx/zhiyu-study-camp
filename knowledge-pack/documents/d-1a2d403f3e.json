@@ -1,0 +1,1718 @@
+{
+  "id": "d-1a2d403f3e",
+  "source": "数学/圆锥曲线/圆锥曲线知识点整理.html",
+  "fileName": "圆锥曲线知识点整理.html",
+  "title": "圆锥曲线知识点整理",
+  "pageTitle": "圆锥曲线 · 知识点整理",
+  "subject": "数学",
+  "folderPath": "圆锥曲线",
+  "sourceModified": 1795268864018.2969,
+  "css": "styles/d-1a2d403f3e.css",
+  "points": [
+    {
+      "id": "p-5562fcb8aeef05",
+      "title": "1. 椭圆的四种定义（第 0 / 1 / 2 / 3 定义）",
+      "level": 4,
+      "order": 0,
+      "file": "points/p-5562fcb8aeef05.html",
+      "headingPath": [
+        "一、椭圆",
+        "（一）基础知识"
+      ],
+      "excerpt": "1. 椭圆的四种定义（第 0 / 1 / 2 / 3 定义） 同一条曲线有四种等价刻画。 编号各家不一 ，这里按\"由具体到抽象\"排： 距离和 → 焦点准线比 → 斜率积 → 仿射压缩。 教材上的「第一 / 第二 / 第三定义」分别对应下面的第 0 / 1 / 2 条。 第 0 定义（距离和 · 教材\"第一定义\"） 平面内与两个定点 F 1, F 2 的距离之和等于常数 2a （ 2a |F 1F 2| ）的点的轨迹。这两个定点叫椭圆的 焦点 ，两焦点距离叫 焦距 ，记作 2c 。 \\{P \\mid |PF 1| +"
+    },
+    {
+      "id": "p-1e910f76ca3e4d",
+      "title": "2. 椭圆的方程、图形与性质",
+      "level": 4,
+      "order": 1,
+      "file": "points/p-1e910f76ca3e4d.html",
+      "headingPath": [
+        "一、椭圆",
+        "（一）基础知识"
+      ],
+      "excerpt": "2. 椭圆的方程、图形与性质 | 项目 | 焦点在 x 轴上 | 焦点在 y 轴上 | | | | | | 标准方程 | \\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1\\ a b 0 | \\dfrac{y^2}{a^2} + \\dfrac{x^2}{b^2} = 1\\ a b 0 | | 统一方程 | mx^2 + ny^2 = 1\\ m 0,\\ n 0,\\ m \\neq n | 同左（ m n 时焦点在 y 轴上） | | 参数方程 | \\begin{cases} x = a\\co"
+    },
+    {
+      "id": "p-b8c42e036d9e96",
+      "title": "3. 焦半径",
+      "level": 4,
+      "order": 2,
+      "file": "points/p-b8c42e036d9e96.html",
+      "headingPath": [
+        "一、椭圆",
+        "（一）基础知识"
+      ],
+      "excerpt": "3. 焦半径 | 焦点在 x 轴上 | 焦点在 y 轴上 | | | | | 左焦半径： \\lvert MF 1\\rvert = a + ex 0 | 上焦半径： \\lvert MF 1\\rvert = a ey 0 | | 右焦半径： \\lvert MF 2\\rvert = a ex 0 | 下焦半径： \\lvert MF 2\\rvert = a + ey 0 | 焦半径最大值 a + c ，最小值 a c 。"
+    },
+    {
+      "id": "p-4bd971fe0eede2",
+      "title": "4. 通径",
+      "level": 4,
+      "order": 3,
+      "file": "points/p-4bd971fe0eede2.html",
+      "headingPath": [
+        "一、椭圆",
+        "（一）基础知识"
+      ],
+      "excerpt": "4. 通径 过焦点且垂直于长轴的弦叫通径，通径长 = \\dfrac{2b^2}{a} （所有过焦点的弦中最短的一条）。"
+    },
+    {
+      "id": "p-1d3fdc6083093e",
+      "title": "5. 弦长公式",
+      "level": 4,
+      "order": 4,
+      "file": "points/p-1d3fdc6083093e.html",
+      "headingPath": [
+        "一、椭圆",
+        "（一）基础知识"
+      ],
+      "excerpt": "5. 弦长公式 设直线与椭圆的两个交点为 A x 1, y 1 ， B x 2, y 2 ， k {AB} = k ，则： |AB| = \\sqrt{1 + k^2}\\,\\lvert x 1 x 2\\rvert = \\sqrt{1 + k^2}\\,\\sqrt{ x 1 + x 2 ^2 4x 1 x 2} = \\sqrt{1 + \\dfrac{1}{k^2}}\\,\\lvert y 1 y 2\\rvert \\quad k \\neq 0 = \\sqrt{1 + k^2}\\cdot\\dfrac{\\sqrt{\\Delta}"
+    },
+    {
+      "id": "p-86b3ac073769bf",
+      "title": "6. 解题方法总结（基础）",
+      "level": 4,
+      "order": 5,
+      "file": "points/p-86b3ac073769bf.html",
+      "headingPath": [
+        "一、椭圆",
+        "（一）基础知识"
+      ],
+      "excerpt": "6. 解题方法总结（基础） 椭圆上到中心距离最小的点是短轴的两个端点，到中心距离最大的点是长轴的两个端点。 椭圆上到焦点距离最大和最小的点是长轴的两个端点，距离的最大值为 a + c ，最小值为 a c 。"
+    },
+    {
+      "id": "p-dc715ea7dd636f",
+      "title": "结论1：长轴顶点斜率乘积",
+      "level": 4,
+      "order": 6,
+      "file": "points/p-dc715ea7dd636f.html",
+      "headingPath": [
+        "一、椭圆",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论1：长轴顶点斜率乘积 A 1, A 2 为椭圆的长轴顶点， P 是椭圆上异于 A 1, A 2 的任一点，则： k {PA 1} \\cdot k {PA 2} = \\dfrac{b^2}{a^2} 证明： 设椭圆方程为 \\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1 ，则 A 1 a, 0 ， A 2 a, 0 ，设 P x 0, y 0 。 k {PA 1} = \\dfrac{y 0}{x 0 + a}, \\quad k {PA 2} = \\dfrac{y 0}{x 0 a} "
+    },
+    {
+      "id": "p-7c3e0a9d331b21",
+      "title": "结论2：中点弦斜率乘积（点差法）",
+      "level": 4,
+      "order": 7,
+      "file": "points/p-7c3e0a9d331b21.html",
+      "headingPath": [
+        "一、椭圆",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论2：中点弦斜率乘积（点差法） AB 是椭圆的不平行于对称轴的弦， O 为原点， M 为 AB 的中点，则： k {OM} \\cdot k {AB} = \\dfrac{b^2}{a^2} 证明： 设 A x 1, y 1 ， B x 2, y 2 ， M x 0, y 0 ，则 x 0 = \\dfrac{x 1 + x 2}{2} ， y 0 = \\dfrac{y 1 + y 2}{2} 。 A, B 在椭圆上： \\dfrac{x 1^2}{a^2} + \\dfrac{y 1^2}{b^2} = 1 \\quad "
+    },
+    {
+      "id": "p-0443923f6fb1e2",
+      "title": "结论3：过原点弦的斜率乘积",
+      "level": 4,
+      "order": 8,
+      "file": "points/p-0443923f6fb1e2.html",
+      "headingPath": [
+        "一、椭圆",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论3：过原点弦的斜率乘积 过原点的直线交椭圆于 A, B 两点， P 是椭圆上异于 A, B 的任一点，则： k {PA} \\cdot k {PB} = \\dfrac{b^2}{a^2} 证明： 设 A x 1, y 1 ，由对称性 B x 1, y 1 ， P x 0, y 0 。 k {PA} = \\dfrac{y 0 y 1}{x 0 x 1}, \\quad k {PB} = \\dfrac{y 0 + y 1}{x 0 + x 1} k {PA} \\cdot k {PB} = \\dfrac{y 0^2 y "
+    },
+    {
+      "id": "p-8377dba07f81ce",
+      "title": "结论4：焦点三角形面积",
+      "level": 4,
+      "order": 9,
+      "file": "points/p-8377dba07f81ce.html",
+      "headingPath": [
+        "一、椭圆",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论4：焦点三角形面积 椭圆上的点 P x 0, y 0 与两焦点构成的 \\triangle PF 1F 2 叫做焦点三角形，设 \\angle F 1PF 2 = \\theta ， r 1 = |PF 1| ， r 2 = |PF 2| ，则： S {\\triangle PF 1F 2} = b^2 \\tan\\dfrac{\\theta}{2} = \\begin{cases} c|y 0|, & \\text{焦点在 } x \\text{ 轴上} \\\\ c|x 0|, & \\text{焦点在 } y \\text{ 轴上"
+    },
+    {
+      "id": "p-c69a0d608a94a0",
+      "title": "结论5：焦点三角形中 $r_1 r_2$ 的最值",
+      "level": 4,
+      "order": 10,
+      "file": "points/p-c69a0d608a94a0.html",
+      "headingPath": [
+        "一、椭圆",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论5：焦点三角形中 r 1 r 2 的最值 当 P 点在长轴端点时， r 1 r 2 {\\min} = b^2 当 P 点在短轴端点时， r 1 r 2 {\\max} = a^2 证明： r 1 + r 2 = 2a ，由均值不等式 r 1 r 2 \\leq \\left \\dfrac{r 1 + r 2}{2}\\right ^2 = a^2 ，当且仅当 r 1 = r 2 = a 时取等号，此时 P 在短轴端点。 又 r 1 r 2 = r 1 2a r 1 = r 1^2 + 2ar 1 ，这是关于 r 1 的"
+    },
+    {
+      "id": "p-4e37c6ea57bca0",
+      "title": "结论6：焦半径公式",
+      "level": 4,
+      "order": 11,
+      "file": "points/p-4e37c6ea57bca0.html",
+      "headingPath": [
+        "一、椭圆",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论6：焦半径公式 椭圆 \\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1 的左、右焦点分别为 F 1, F 2 ，点 P x 0, y 0 为椭圆上任意点，则： |PF 1| = a + ex 0, \\quad |PF 2| = a ex 0 （记忆：左加右减） 证明（直接代入，不用第二定义）： 设 P x 0,y 0 在椭圆上，则 y 0^2=b^2\\left 1 \\frac{x 0^2}{a^2}\\right 先算 |PF 2| 。 由 F 2 c,0 ： |PF 2|^2= x"
+    },
+    {
+      "id": "p-2ef794e04c9bb0",
+      "title": "结论7：过焦点的弦的焦半径角度式与焦点弦长",
+      "level": 4,
+      "order": 12,
+      "file": "points/p-2ef794e04c9bb0.html",
+      "headingPath": [
+        "一、椭圆",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论7：过焦点的弦的焦半径角度式与焦点弦长 设椭圆 \\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1\\ a b 0 的右焦点为 F c, 0 ，过 F 的直线与椭圆交于 P 、 Q 两点。若直线与长轴所成的角为 \\alpha （ 0 \\leq \\alpha \\leq \\dfrac{\\pi}{2} ，即取锐角或直角），则靠近右顶点 A 2 一侧的端点 P （近焦点侧）满足： |PF| = \\dfrac{b^2}{a + c\\cos\\alpha}, \\quad |QF| = \\dfrac{"
+    },
+    {
+      "id": "p-e4cf55fde6743c",
+      "title": "结论8：椭圆的切线",
+      "level": 4,
+      "order": 13,
+      "file": "points/p-e4cf55fde6743c.html",
+      "headingPath": [
+        "一、椭圆",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论8：椭圆的切线 （图 a：切点处的切线） （图 b：外点引两条切线的切点弦） 椭圆 \\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1 \\ a b 0 ： 1. 椭圆上一点 P x 0, y 0 处的切线方程是 \\dfrac{x 0 x}{a^2} + \\dfrac{y 0 y}{b^2} = 1 ； 2. 过椭圆外一点 P x 0, y 0 所引两条切线的切点弦方程是 \\dfrac{x 0 x}{a^2} + \\dfrac{y 0 y}{b^2} = 1 ； 3. 椭圆与直线 Ax"
+    },
+    {
+      "id": "p-c2c1dbb115969c",
+      "title": "结论9：斜率和为零的定值结论",
+      "level": 4,
+      "order": 14,
+      "file": "points/p-c2c1dbb115969c.html",
+      "headingPath": [
+        "一、椭圆",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论9：斜率和为零的定值结论 已知 P x 0, y 0 是椭圆 \\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1 上的定点，直线 l （不过 P 点）与椭圆交于 A, B 两点，且 k {PA} + k {PB} = 0 ，则直线 l 斜率为定值： k l = \\dfrac{b^2 x 0}{a^2 y 0} 证明： 设直线 l 的方程为 y = kx + m （斜率不存在时 A, B 关于 x 轴对称，由 k {PA} + k {PB} = 0 将推出 y 0 = 0 ，即 P 在"
+    },
+    {
+      "id": "p-9eabcaeacbca72",
+      "title": "1. 双曲线的定义",
+      "level": 4,
+      "order": 15,
+      "file": "points/p-9eabcaeacbca72.html",
+      "headingPath": [
+        "二、双曲线",
+        "（一）基础知识"
+      ],
+      "excerpt": "1. 双曲线的定义 平面内与两个定点 F 1, F 2 的距离的 差的绝对值 等于常数（大于零且小于 |F 1F 2| ）的点的轨迹叫做双曲线，这两个定点叫双曲线的焦点。 用集合表示为： \\{M \\mid \\big||MF 1| |MF 2|\\big| = 2a \\quad 0 |F 1F 2| 时，点的轨迹不存在。 在应用定义和标准方程解题时注意：①条件 |F 1F 2| 2a 是否成立；②要先定型（焦点在哪个轴上），再定量（确定 a^2, b^2 的值），注意 c^2 = a^2 + b^2 的应用。"
+    },
+    {
+      "id": "p-0c6199677a9d5d",
+      "title": "2. 双曲线的方程、图形及性质",
+      "level": 4,
+      "order": 16,
+      "file": "points/p-0c6199677a9d5d.html",
+      "headingPath": [
+        "二、双曲线",
+        "（一）基础知识"
+      ],
+      "excerpt": "2. 双曲线的方程、图形及性质 | 项目 | 焦点在 x 轴上 | 焦点在 y 轴上 | | | | | | 标准方程 | \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2} = 1\\ a 0, b 0 | \\dfrac{y^2}{a^2} \\dfrac{x^2}{b^2} = 1\\ a 0, b 0 | | 焦点坐标 | F 1 c, 0 ,\\ F 2 c, 0 | F 1 0, c ,\\ F 2 0, c | | 对称性 | 关于 x, y 轴成轴对称，关于原点成中心对称 | 同左 | | 顶点"
+    },
+    {
+      "id": "p-a6a5dd474e5206",
+      "title": "3. 弦长公式",
+      "level": 4,
+      "order": 17,
+      "file": "points/p-a6a5dd474e5206.html",
+      "headingPath": [
+        "二、双曲线",
+        "（一）基础知识"
+      ],
+      "excerpt": "3. 弦长公式 设直线与双曲线两交点为 A x 1, y 1 ， B x 2, y 2 ， k {AB} = k ，则： |AB| = \\sqrt{1 + k^2}\\cdot\\lvert x 1 x 2\\rvert = \\sqrt{1 + \\dfrac{1}{k^2}}\\cdot\\lvert y 1 y 2\\rvert \\quad k \\neq 0 \\lvert x 1 x 2\\rvert = \\sqrt{ x 1 + x 2 ^2 4x 1 x 2} = \\dfrac{\\sqrt{\\Delta}}{|a|} 其中"
+    },
+    {
+      "id": "p-861e651c05a035",
+      "title": "4. 通径",
+      "level": 4,
+      "order": 18,
+      "file": "points/p-861e651c05a035.html",
+      "headingPath": [
+        "二、双曲线",
+        "（一）基础知识"
+      ],
+      "excerpt": "4. 通径 通径（过焦点且垂直于 F 1F 2 的弦）是同支中的最短弦，其长为 \\dfrac{2b^2}{a} 。"
+    },
+    {
+      "id": "p-ee11676838cea6",
+      "title": "5. 等轴双曲线",
+      "level": 4,
+      "order": 19,
+      "file": "points/p-ee11676838cea6.html",
+      "headingPath": [
+        "二、双曲线",
+        "（一）基础知识"
+      ],
+      "excerpt": "5. 等轴双曲线 双曲线为等轴双曲线 \\Leftrightarrow a = b \\Leftrightarrow 离心率 e = \\sqrt{2} \\Leftrightarrow 两渐近线互相垂直 \\Leftrightarrow 渐近线方程为 y = \\pm x \\Leftrightarrow 方程可设为 x^2 y^2 = \\lambda\\ \\lambda \\neq 0 。"
+    },
+    {
+      "id": "p-5a2d92d062585e",
+      "title": "6. 解题方法总结（基础）",
+      "level": 4,
+      "order": 20,
+      "file": "points/p-5a2d92d062585e.html",
+      "headingPath": [
+        "二、双曲线",
+        "（一）基础知识"
+      ],
+      "excerpt": "6. 解题方法总结（基础） 点与双曲线的位置关系： 对于双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2} = 1 ，点 P x 0, y 0 在双曲线内部等价于 \\dfrac{x 0^2}{a^2} \\dfrac{y 0^2}{b^2} 1 ；在外部等价于 \\dfrac{x 0^2}{a^2} \\dfrac{y 0^2}{b^2} < 1 ，可结合线性规划分析。"
+    },
+    {
+      "id": "p-0b44572cdd1649",
+      "title": "结论1：焦点三角形面积",
+      "level": 4,
+      "order": 21,
+      "file": "points/p-0b44572cdd1649.html",
+      "headingPath": [
+        "二、双曲线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论1：焦点三角形面积 双曲线上一点 P x 0, y 0 与两焦点 F 1, F 2 构成焦点三角形，设 \\angle F 1PF 2 = \\theta ， |PF 1| = r 1 ， |PF 2| = r 2 ，则： \\cos\\theta = 1 \\dfrac{2b^2}{r 1 r 2} S {\\triangle PF 1F 2} = \\dfrac{1}{2}r 1 r 2 \\sin\\theta = \\dfrac{b^2}{\\tan\\dfrac{\\theta}{2}} = \\begin{cases} c|y"
+    },
+    {
+      "id": "p-3bd45f47cf2020",
+      "title": "结论2：焦半径公式",
+      "level": 4,
+      "order": 22,
+      "file": "points/p-3bd45f47cf2020.html",
+      "headingPath": [
+        "二、双曲线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论2：焦半径公式 双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2} = 1 的左、右焦点分别为 F 1, F 2 ，点 P x 0, y 0 为双曲线上任意一点，则： |PF 1| = |ex 0 + a|, \\quad |PF 2| = |ex 0 a| （记忆：左加右减，带绝对值） 证明（直接代入，不用第二定义）： 设 P x 0,y 0 在双曲线上，则 y 0^2=b^2\\left \\frac{x 0^2}{a^2} 1\\right 先算 |PF 2| 。 由 F 2 c,0 ： "
+    },
+    {
+      "id": "p-4f392bf63f3a5d",
+      "title": "结论3：焦点弦的焦半径角度式",
+      "level": 4,
+      "order": 23,
+      "file": "points/p-4f392bf63f3a5d.html",
+      "headingPath": [
+        "二、双曲线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论3：焦点弦的焦半径角度式 设双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2} = 1 的右焦点为 F c, 0 ，过 F 的直线倾斜角为 \\alpha ，与双曲线交于 P 、 Q 两点，则两段焦半径分别为： \\dfrac{b^2}{\\lvert a c\\cos\\alpha\\rvert}, \\quad \\dfrac{b^2}{\\lvert a + c\\cos\\alpha\\rvert} （两个值分别对应 P 、 Q 两点，具体哪个对应哪个可结合图形位置判断）；焦点弦长： |PQ| = \\l"
+    },
+    {
+      "id": "p-a74c35ef607213",
+      "title": "结论4：焦点到渐近线的距离",
+      "level": 4,
+      "order": 24,
+      "file": "points/p-a74c35ef607213.html",
+      "headingPath": [
+        "二、双曲线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论4：焦点到渐近线的距离 双曲线的焦点到两条渐近线的距离为常数 b ；顶点到两条渐近线的距离为常数 \\dfrac{ab}{c} 。 证明： 设双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2} = 1 ，渐近线方程为 bx \\pm ay = 0 ，右焦点 F 2 c, 0 。 焦点到渐近线 bx ay = 0 的距离： d = \\dfrac{|bc 0|}{\\sqrt{b^2 + a^2}} = \\dfrac{bc}{c} = b 右顶点 A 2 a, 0 到渐近线 bx ay = 0 的"
+    },
+    {
+      "id": "p-f6660a87eee5c9",
+      "title": "结论5：双曲线上点到两渐近线距离的乘积",
+      "level": 4,
+      "order": 25,
+      "file": "points/p-f6660a87eee5c9.html",
+      "headingPath": [
+        "二、双曲线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论5：双曲线上点到两渐近线距离的乘积 双曲线上的任意点 P 到双曲线的两条渐近线的距离的乘积是一个常数： d 1 \\cdot d 2 = \\dfrac{a^2 b^2}{c^2} 证明： 设 P x 0, y 0 在双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2} = 1 上，两条渐近线为 bx ay = 0 和 bx + ay = 0 。 d 1 = \\dfrac{|bx 0 ay 0|}{\\sqrt{a^2 + b^2}} = \\dfrac{|bx 0 ay 0|}{c}, \\qua"
+    },
+    {
+      "id": "p-a1e080154bf82f",
+      "title": "结论6：双曲线的切线",
+      "level": 4,
+      "order": 26,
+      "file": "points/p-a1e080154bf82f.html",
+      "headingPath": [
+        "二、双曲线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论6：双曲线的切线 点 M x 0, y 0 在双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2} = 1 上，过点 M 作双曲线的切线方程为： \\dfrac{x 0 x}{a^2} \\dfrac{y 0 y}{b^2} = 1 若点 M x 0, y 0 在双曲线外，则点 M 对应切点弦方程为： \\dfrac{x 0 x}{a^2} \\dfrac{y 0 y}{b^2} = 1 证明： 与椭圆切线证明类似，设切线 y y 0 = k x x 0 ，代入双曲线方程，令判别式 \\Delta "
+    },
+    {
+      "id": "p-6d3bd104e3ed28",
+      "title": "结论7：斜率和为零的定值结论",
+      "level": 4,
+      "order": 27,
+      "file": "points/p-6d3bd104e3ed28.html",
+      "headingPath": [
+        "二、双曲线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论7：斜率和为零的定值结论 已知 P x 0, y 0 是双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2} = 1 上的定点，直线 l （不过 P 点）与双曲线交于 A, B 两点，且 k {PA} + k {PB} = 0 ，则直线 l 斜率为定值： k l = \\dfrac{b^2 x 0}{a^2 y 0} 证明： 设直线 l 的方程为 y = kx + m ， A x 1, y 1 ， B x 2, y 2 。 将 y = kx + m 代入双曲线方程： b^2 a^2 k^2 "
+    },
+    {
+      "id": "p-ae299e227411d0",
+      "title": "结论8：焦点三角形内切圆的圆心横坐标（新）",
+      "level": 4,
+      "order": 28,
+      "file": "points/p-ae299e227411d0.html",
+      "headingPath": [
+        "二、双曲线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论8：焦点三角形内切圆的圆心横坐标（新） 设 P 是双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2} = 1 上一点（ P 不在 x 轴上）， F 1, F 2 为两焦点，则 \\triangle PF 1F 2 的内切圆圆心的横坐标的绝对值为 a ；换言之，焦点三角形的内切圆必与直线 F 1F 2 （即 x 轴）相切于顶点 \\pm a, 0 。 证明： 不妨设 P 在右支上，记 |PF 1| = r 1 ， |PF 2| = r 2 ，则 r 1 r 2 = 2a 。 设 \\triang"
+    },
+    {
+      "id": "p-159c3568638f29",
+      "title": "1. 抛物线的定义",
+      "level": 4,
+      "order": 29,
+      "file": "points/p-159c3568638f29.html",
+      "headingPath": [
+        "三、抛物线",
+        "（一）基础知识"
+      ],
+      "excerpt": "1. 抛物线的定义 平面内与一个定点 F 和一条定直线 l （ F \\notin l ）的距离相等的点的轨迹叫做抛物线，定点 F 叫抛物线的焦点，定直线 l 叫做抛物线的准线。 注： 若在定义中有 F \\in l ，则动点的轨迹为 l 的垂线（过点 F ）。"
+    },
+    {
+      "id": "p-c87e4861838d14",
+      "title": "2. 抛物线的方程、图形及性质",
+      "level": 4,
+      "order": 30,
+      "file": "points/p-c87e4861838d14.html",
+      "headingPath": [
+        "三、抛物线",
+        "（一）基础知识"
+      ],
+      "excerpt": "2. 抛物线的方程、图形及性质 抛物线的标准方程有 4 种形式： y^2 = 2px ， y^2 = 2px ， x^2 = 2py ， x^2 = 2py （ p 0 ），其中一次项与对称轴一致，一次项系数的符号决定开口方向。 | 项目 | y^2 = 2px | y^2 = 2px | x^2 = 2py | x^2 = 2py | | | | | | | | 开口方向 | 向右 | 向左 | 向上 | 向下 | | 顶点 | O 0, 0 | O 0, 0 | O 0, 0 | O 0, 0 | | 范围 |"
+    },
+    {
+      "id": "p-3ba730d41e6900",
+      "title": "3. 点与抛物线的位置关系（以 $y^2 = 2px$ 为例）",
+      "level": 4,
+      "order": 31,
+      "file": "points/p-3ba730d41e6900.html",
+      "headingPath": [
+        "三、抛物线",
+        "（一）基础知识"
+      ],
+      "excerpt": "3. 点与抛物线的位置关系（以 y^2 = 2px 为例） P 在抛物线内（含焦点） \\Leftrightarrow y 0^2 2px 0"
+    },
+    {
+      "id": "p-4274caf9f66afe",
+      "title": "4. $p$ 的几何意义",
+      "level": 4,
+      "order": 32,
+      "file": "points/p-4274caf9f66afe.html",
+      "headingPath": [
+        "三、抛物线",
+        "（一）基础知识"
+      ],
+      "excerpt": "4. p 的几何意义 p 为焦点 F 到准线 l 的距离，即焦准距， p 越大，抛物线开口越大。"
+    },
+    {
+      "id": "p-4c2c97fa85299c",
+      "title": "5. 求焦点和准线的快速方法（$\\dfrac{A}{4}$ 法）",
+      "level": 4,
+      "order": 33,
+      "file": "points/p-4c2c97fa85299c.html",
+      "headingPath": [
+        "三、抛物线",
+        "（一）基础知识"
+      ],
+      "excerpt": "5. 求焦点和准线的快速方法（ \\dfrac{A}{4} 法） y^2 = Ax\\ A \\neq 0 ：焦点为 \\left \\dfrac{A}{4}, 0\\right ，准线为 x = \\dfrac{A}{4} x^2 = Ay\\ A \\neq 0 ：焦点为 \\left 0, \\dfrac{A}{4}\\right ，准线为 y = \\dfrac{A}{4} 例如 y = 4x^2 ，即 x^2 = \\dfrac{y}{4} ，焦点为 \\left 0, \\dfrac{1}{16}\\right ，准线方程为 y = \\"
+    },
+    {
+      "id": "p-9b275d45002fde",
+      "title": "6. 参数方程",
+      "level": 4,
+      "order": 34,
+      "file": "points/p-9b275d45002fde.html",
+      "headingPath": [
+        "三、抛物线",
+        "（一）基础知识"
+      ],
+      "excerpt": "6. 参数方程 y^2 = 2px \\ p 0 的参数方程为 \\begin{cases} x = 2pt^2 \\\\ y = 2pt \\end{cases} （参数 t \\in \\mathbb{R} ）。"
+    },
+    {
+      "id": "p-6ac268773ccfbf",
+      "title": "7. 通径",
+      "level": 4,
+      "order": 35,
+      "file": "points/p-6ac268773ccfbf.html",
+      "headingPath": [
+        "三、抛物线",
+        "（一）基础知识"
+      ],
+      "excerpt": "7. 通径 过焦点且垂直于抛物线对称轴的弦叫做抛物线的通径。对于 y^2 = 2px ，两个端点为 A\\left \\dfrac{p}{2}, p\\right ， B\\left \\dfrac{p}{2}, p\\right ，可得 |AB| = 2p ，故通径长为 2p 。"
+    },
+    {
+      "id": "p-38cf4af85b060a",
+      "title": "结论1：焦半径公式",
+      "level": 4,
+      "order": 36,
+      "file": "points/p-38cf4af85b060a.html",
+      "headingPath": [
+        "三、抛物线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论1：焦半径公式 抛物线上的点 P x 0, y 0 与焦点 F 的距离称为焦半径。若 y^2 = 2px \\ p 0 ，则： |PF| = x 0 + \\dfrac{p}{2}, \\quad |PF| {\\min} = \\dfrac{p}{2} 证明： 由抛物线定义， |PF| 等于 P 到准线 x = \\dfrac{p}{2} 的距离，即 x 0 \\left \\dfrac{p}{2}\\right = x 0 + \\dfrac{p}{2} 。 当 x 0 = 0 （即 P 为顶点）时， |PF| 取最小值 \\d"
+    },
+    {
+      "id": "p-076092b842f633",
+      "title": "结论2：焦点弦的坐标关系",
+      "level": 4,
+      "order": 37,
+      "file": "points/p-076092b842f633.html",
+      "headingPath": [
+        "三、抛物线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论2：焦点弦的坐标关系 若 AB 为抛物线 y^2 = 2px \\ p 0 的焦点弦， A x 1, y 1 ， B x 2, y 2 ，则： x 1 x 2 = \\dfrac{p^2}{4}, \\quad y 1 y 2 = p^2 证明： 焦点 F\\left \\dfrac{p}{2}, 0\\right ，设直线 AB 的方程为 x = my + \\dfrac{p}{2} （这样设可避免讨论斜率不存在的情形， m = 0 即弦垂直于对称轴）。 代入 y^2 = 2px ： y^2 = 2p\\left my + "
+    },
+    {
+      "id": "p-58f40664547ae3",
+      "title": "结论3：焦点弦的焦半径角度式",
+      "level": 4,
+      "order": 38,
+      "file": "points/p-58f40664547ae3.html",
+      "headingPath": [
+        "三、抛物线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论3：焦点弦的焦半径角度式 设焦点弦 AB 的倾斜角为 \\alpha （ 0 0 ，焦点 F\\left \\dfrac p2,0\\right 。设过 F 的直线倾斜角为 \\alpha ，令 m=\\cot\\alpha ，则直线为 x=my+\\frac p2 代入 y^2=2px ： y^2=2p\\left my+\\frac p2\\right =2pmy+p^2 y^2 2pmy p^2=0 由韦达定理： y 1+y 2=2pm,\\qquad y 1y 2= p^2 弦长。 由抛物线定义（或焦半径公式结论 1） |AF"
+    },
+    {
+      "id": "p-fbbc53a0fa6ad7",
+      "title": "结论4：焦点弦长公式",
+      "level": 4,
+      "order": 39,
+      "file": "points/p-fbbc53a0fa6ad7.html",
+      "headingPath": [
+        "三、抛物线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论4：焦点弦长公式 公式1（坐标式）： |AB| = x 1 + x 2 + p ，且 x 1 + x 2 \\geq 2\\sqrt{x 1 x 2} = p ，故所有焦点弦中通径最短，最短长度为 2p 。 公式2（角度式）： |AB| = \\dfrac{2p}{\\sin^2\\alpha} （ \\alpha 为直线 AB 与对称轴的夹角，即倾斜角）。 证明（公式1）： 由焦半径公式， |AF| = x 1 + \\dfrac{p}{2} ， |BF| = x 2 + \\dfrac{p}{2} ，故： |AB| = |"
+    },
+    {
+      "id": "p-59e463c86d80f6",
+      "title": "结论5：焦点弦倒数和",
+      "level": 4,
+      "order": 40,
+      "file": "points/p-59e463c86d80f6.html",
+      "headingPath": [
+        "三、抛物线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论5：焦点弦倒数和 \\dfrac{1}{|FA|} + \\dfrac{1}{|FB|} = \\dfrac{2}{p} 证明： 由结论3： \\dfrac{1}{|FA|} + \\dfrac{1}{|FB|} = \\dfrac{1 \\cos\\alpha}{p} + \\dfrac{1 + \\cos\\alpha}{p} = \\dfrac{2}{p} 证毕。"
+    },
+    {
+      "id": "p-173d1ac7eb19e8",
+      "title": "结论6：焦点弦的几何性质",
+      "level": 4,
+      "order": 41,
+      "file": "points/p-173d1ac7eb19e8.html",
+      "headingPath": [
+        "三、抛物线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论6：焦点弦的几何性质 已知 A x 1, y 1 、 B x 2, y 2 是过抛物线 y^2 = 2px \\ p 0 焦点 F 的弦， M 是 AB 的中点， l 是准线（ x = \\dfrac{p}{2} ）， MN \\perp l 于 N ；设 C 、 D 分别为 A 、 B 在准线上的射影（垂足）。则： 1. 以弦 AB 为直径的圆与准线 l 相切；以 AF （或 BF ）为直径的圆与 y 轴相切； 2. （新） FN \\perp AB ； FC \\perp FD ； 3. （新） A 、 O 、 D "
+    },
+    {
+      "id": "p-a7bb7204638060",
+      "title": "结论7：$\\triangle AOB$ 的面积公式",
+      "level": 4,
+      "order": 42,
+      "file": "points/p-a7bb7204638060.html",
+      "headingPath": [
+        "三、抛物线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论7： \\triangle AOB 的面积公式 S {\\triangle AOB} = \\dfrac{p^2}{2\\sin\\alpha} 其中 \\alpha 为直线 AB 与对称轴的夹角（倾斜角）。 证明： O 为原点， F 为焦点， \\triangle AOB 被 x 轴分成 \\triangle AOF 与 \\triangle BOF 两部分（或表示为面积之和）： S {\\triangle AOB} = S {\\triangle AOF} + S {\\triangle BOF} = \\dfrac{1}{2}\\c"
+    },
+    {
+      "id": "p-acd37ff4ac0147",
+      "title": "结论8：弦中点与斜率的关系",
+      "level": 4,
+      "order": 43,
+      "file": "points/p-acd37ff4ac0147.html",
+      "headingPath": [
+        "三、抛物线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论8：弦中点与斜率的关系 若 AB 为抛物线 y^2 = 2px \\ p 0 的任意一条弦， A x 1, y 1 ， B x 2, y 2 ，弦的中点为 M x 0, y 0 （ y 0 \\neq 0 ），则： k {AB} = \\dfrac{p}{y 0} 即弦的斜率与弦的中点坐标满足 y 0 = \\dfrac{p}{k {AB}} 。 证明（点差法）： A, B 在抛物线上： y 1^2 = 2px 1, \\quad y 2^2 = 2px 2 两式相减： y 1^2 y 2^2 = 2p x 1 x 2 "
+    },
+    {
+      "id": "p-75db8444620d43",
+      "title": "结论9：抛物线的切线与切点弦",
+      "level": 4,
+      "order": 44,
+      "file": "points/p-75db8444620d43.html",
+      "headingPath": [
+        "三、抛物线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论9：抛物线的切线与切点弦 （图 a：切点处的切线） （图 b：外点引两条切线的切点弦） 抛物线 y^2 = 2px \\ p 0 ： 过抛物线上一点 x 0, y 0 的切线方程： y 0 y = p x + x 0 ； 过抛物线外一点 x 0, y 0 的切点弦方程： y 0 y = p x + x 0 。 特别说明：若 x 0, y 0 是某条弦的中点，则直线 y 0 y = p x + x 0 与弦 AB 平行，且与抛物线相离。 证明： 设切线方程为 y y 0 = k x x 0 ，代入 y^2 = 2p"
+    },
+    {
+      "id": "p-b97af53b567a77",
+      "title": "结论10：斜率和为零的定值结论",
+      "level": 4,
+      "order": 45,
+      "file": "points/p-b97af53b567a77.html",
+      "headingPath": [
+        "三、抛物线",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论10：斜率和为零的定值结论 已知 P x 0, y 0 （ y 0 \\neq 0 ）是抛物线 y^2 = 2px 上的定点，直线 l （不过 P 点）与抛物线交于 M x 1, y 1 ， N x 2, y 2 两点，若 k {PM} + k {PN} = 0 ，则直线 l 斜率为定值： k l = \\dfrac{p}{y 0} 证明： 设直线 l 的方程为 y = kx + m （由抛物线性质， k = 0 时直线与抛物线只有一个交点，故 k \\neq 0 ）。 代入抛物线方程： k^2x^2 + 2 km "
+    },
+    {
+      "id": "p-f1c30491526a42",
+      "title": "通法：设而不求的标准流程 ★",
+      "level": 3,
+      "order": 46,
+      "file": "points/p-f1c30491526a42.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "通法：设而不求的标准流程 ★ 圆锥曲线的解答题（尤其是压轴题）有一套几乎通用的流程： ① 设直线 —— 关键一步，直接影响后续计算量： 直线过 x 轴上的定点 t, 0 ：设为 \\ x = my + t —— 好处是不会漏掉斜率不存在的情形 ； 一般情形：设为 y = kx + m ； 若直线的斜率一定存在且不为零，两种设法都可。 ② 联立消元 —— 把直线代入曲线方程，得到关于 x （或 y ）的一元二次方程。 ③ 韦达定理 —— 写出 x 1 + x 2 、 x 1x 2 （这是\"设而不求\"的核心： 不求出 A"
+    },
+    {
+      "id": "p-6d2c5581093f6f",
+      "title": "（拓展）统一极坐标：三种曲线一个方程 ★",
+      "level": 4,
+      "order": 47,
+      "file": "points/p-6d2c5581093f6f.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型一：定义的应用（求最值）★"
+      ],
+      "excerpt": "（拓展）统一极坐标：三种曲线一个方程 ★ 什么时候用： 过焦点的弦、焦半径的比值、焦点弦的最值（ \\theta=90° 时最短 =2l ）。 ⚠️ 定位说明： 本节用到 选修中的极坐标 ，属 扩展视角 ，不是必考内容。它推出的两条结论——焦半径角度式、焦点弦长—— 已在第一部分用课内方法（联立 + 韦达 + 焦半径公式）完整证明 （见椭圆结论 7、双曲线结论 3、抛物线结论 3）。这里只是把同一批结论换一种更紧凑的写法， 解题时用课内版本即可 。 设置： 以 焦点 F 为极点 、以对称轴为极轴（由焦点指向曲线内部）"
+    },
+    {
+      "id": "p-ae428be96a50c4",
+      "title": "题型二：求标准方程",
+      "level": 3,
+      "order": 48,
+      "file": "points/p-ae428be96a50c4.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型二：求标准方程 三种常用方法： ① 待定系数法（已知焦点的位置）： 设出标准形式（ x 型或 y 型），代入条件（过某点、离心率、焦距等）解方程组。 ② 共渐近线/共焦点的设法： 已知渐近线 y = \\pm\\dfrac{b}{a}x ：设双曲线为 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2} = \\lambda\\ \\lambda \\neq 0 ， 只需一个条件 即可定 \\lambda ，不必单独解 a 、 b ； 与已知曲线共焦点 ：设 \\dfrac{x^2}{a^2 + k} \\mp \\"
+    },
+    {
+      "id": "p-8c4bd9e6335491",
+      "title": "题型三：求离心率（多法）★",
+      "level": 3,
+      "order": 49,
+      "file": "points/p-8c4bd9e6335491.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型三：求离心率（多法）★ 离心率是圆锥曲线的\"形状参数\"，求 e 的题目变化最多。 方法 1：定义式法 e = \\dfrac{c}{a} ，只需找到 a 、 c 的关系（或 a 与 b 的关系）。 方法 2：焦点三角形 + 正弦／余弦定理（最常用） 设 \\angle PF 1F 2 = \\alpha ， \\angle PF 2F 1 = \\beta ，则 \\angle F 1PF 2 = 180° \\alpha \\beta 。 在 \\triangle PF 1F 2 中用正弦定理： \\dfrac{\\lvert P"
+    },
+    {
+      "id": "p-d6ed42ba996ef5",
+      "title": "题型四：直线与圆锥曲线的位置关系",
+      "level": 3,
+      "order": 50,
+      "file": "points/p-d6ed42ba996ef5.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型四：直线与圆锥曲线的位置关系 判定： 联立后得到一元二次方程，看判别式： \\Delta 0 \\Leftrightarrow \\text{两个交点}; \\quad \\Delta = 0 \\Leftrightarrow \\text{相切}; \\quad \\Delta 0 （ 外加二次项系数 \\neq 0 ）列不等式。"
+    },
+    {
+      "id": "p-152f2d9a7f9fd9",
+      "title": "（拓展）非对称韦达定理：韦达不够用时怎么办 ★★",
+      "level": 4,
+      "order": 51,
+      "file": "points/p-152f2d9a7f9fd9.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型五：弦长问题 ★"
+      ],
+      "excerpt": "（拓展）非对称韦达定理：韦达不够用时怎么办 ★★ 问题： 韦达定理只给 对称式 x 1+x 2 、 x 1x 2 。若目标出现在 \\dfrac{x 1}{x 2} 、 3x 1+x 2 、 x 1 2x 2 这类 非对称 位置，不能直接代入。 三种策略（按优先级）： 策略 1（最常用）：设比值，造对称式 设 \\dfrac{x 1}{x 2}=t （ x 1=tx 2 ），则 \\frac{ x 1+x 2 ^2}{x 1x 2}=\\frac{ t+1 ^2}{t}=t+\\frac1t+2 左边完全由韦达算出，右边只含"
+    },
+    {
+      "id": "p-a0e48989e60196",
+      "title": "（拓展）有心圆锥曲线：椭圆与双曲线的统一",
+      "level": 4,
+      "order": 52,
+      "file": "points/p-a0e48989e60196.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型六：中点弦问题（点差法与通法）★"
+      ],
+      "excerpt": "（拓展）有心圆锥曲线：椭圆与双曲线的统一 什么时候用： 题目同时涉及椭圆与双曲线的同一类结论（中点弦、共轭直径、第三定义）时，对照记忆、互相印证。 椭圆与双曲线统称 有心圆锥曲线 （都有对称中心），共享一大批结论。 （1）第三定义（斜率之积型定义） 动点 P 与两定点 A 1 a, 0 、 A 2 a, 0 连线的斜率之积为定值 m \\neq 0 ： m 0 ：轨迹是双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2} = 1 ，其中 \\dfrac{b^2}{a^2} = m 。 （2）中点弦"
+    },
+    {
+      "id": "p-f88f075c2f8b65",
+      "title": "（拓展）仿射变换：把椭圆变成圆 ★★★",
+      "level": 4,
+      "order": 53,
+      "file": "points/p-f88f075c2f8b65.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型六：中点弦问题（点差法与通法）★"
+      ],
+      "excerpt": "（拓展）仿射变换：把椭圆变成圆 ★★★ 一句话： 椭圆里所有\" 平行、中点、比例、面积比 \"类的问题，都可以通过一个伸缩变换搬到 圆 上去做；圆里算完再搬回来，就是椭圆的答案。 适用判断： 题目中 只有 \"平行 / 中点 / 比例 / 面积\"——用仿射；一旦出现\" 垂直 / 角 / 长度 \"——不能用（或必须换算式）。 1. 定义 \\sigma:\\quad x'=\\dfrac{x}{a},\\qquad y'=\\dfrac{y}{b}\\qquad\\Longleftrightarrow\\qquad x=ax',\\qua"
+    },
+    {
+      "id": "p-223489d1556923",
+      "title": "（拓展）定比分点与定比点差法 ★★",
+      "level": 4,
+      "order": 54,
+      "file": "points/p-223489d1556923.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型六：中点弦问题（点差法与通法）★"
+      ],
+      "excerpt": "（拓展）定比分点与定比点差法 ★★ 定比分点（复习）： 若 \\overrightarrow{AP}=\\lambda\\overrightarrow{PB} （ \\lambda\\neq 1 ），则 x P=\\frac{x 1+\\lambda x 2}{1+\\lambda},\\qquad y P=\\frac{y 1+\\lambda y 2}{1+\\lambda} \\lambda 0 是 内分 ， 1 0 ， A 、 B 在 F 两侧），设弦的倾斜角为 \\theta ，则 e\\lvert\\cos\\theta\\rvert ="
+    },
+    {
+      "id": "p-81bfb800908b0c",
+      "title": "（拓展）一题多解：面积最值的通法 vs 仿射",
+      "level": 4,
+      "order": 55,
+      "file": "points/p-81bfb800908b0c.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型七：面积问题（最值）★"
+      ],
+      "excerpt": "（拓展）一题多解：面积最值的通法 vs 仿射 先做完上面题型七的通法，再看这里的第二种解法 ，体会计算量的差别。 例： 已知椭圆 \\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 1 ，直线 l 过点 M 1, 0 与椭圆交于 A 、 B 两点，求 \\triangle OAB （ O 为原点）面积的最大值。 解法 1（通法：韦达定理 + 单调性） 设 l: x = my + 1 （过 x 轴定点， 避免讨论斜率不存在 ），代入椭圆： \\dfrac{ my+1 ^2}{9} + \\dfrac{y^2"
+    },
+    {
+      "id": "p-848e4717b7e341",
+      "title": "（拓展）倒角公式：先求夹角的正余弦，再求面积 ★★",
+      "level": 4,
+      "order": 56,
+      "file": "points/p-848e4717b7e341.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型七：面积问题（最值）★"
+      ],
+      "excerpt": "（拓展）倒角公式：先求夹角的正余弦，再求面积 ★★ 问题： 题目要求 \\angle APB 的正弦/余弦/正切，或\"已知 P 到 A 、 B 的距离求 \\triangle PAB 面积\"，而 PA 、 PB 的斜率容易写出——这时用 斜率直接算三角函数 ，比算向量点积更快。 核心公式（设两条直线斜率为 k 1 、 k 2 ，夹角 \\theta ）： \\cos\\theta=\\frac{1+k 1k 2}{\\sqrt{ 1+k 1^2 1+k 2^2 }} \\sin\\theta=\\frac{\\lvert k 1 k 2"
+    },
+    {
+      "id": "p-453c02fa2db9ac",
+      "title": "（拓展）平移坐标系：三个常用落点 ★",
+      "level": 4,
+      "order": 57,
+      "file": "points/p-453c02fa2db9ac.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型八：定点问题 ★"
+      ],
+      "excerpt": "（拓展）平移坐标系：三个常用落点 ★ 核心： 平移不改变 斜率、距离、面积、平行与垂直关系 （它是刚体运动），但能把方程里烦人的\"定点坐标\"清成 0 。 落点 1：平移到定点（最常用） x=x 0+u,\\qquad y=y 0+v 好处： 过 P 的直线在新系下写成 mu+nv=1 （ 齐次化的前置步骤 ）； 从 P 出发的直线斜率直接是 \\dfrac{v}{u} ，不用再减 y 0 、 x 0 ； 韦达定理的形式更干净。 落点 2：平移到曲线中心 有心圆锥曲线若写成 x x 0 ^2/a^2\\pm y y 0 ^"
+    },
+    {
+      "id": "p-92d1d201714783",
+      "title": "（拓展）齐次化：三步秒杀“斜率和／积为定值” ★",
+      "level": 4,
+      "order": 58,
+      "file": "points/p-92d1d201714783.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型八：定点问题 ★"
+      ],
+      "excerpt": "（拓展）齐次化：三步秒杀“斜率和／积为定值” ★ 什么时候用： 题目出现“从定点 P 引两条弦 PA 、 PB ，且 k {PA}+k {PB} （或 k {PA}k {PB} ）为定值”。 解决的问题： \"从定点 P 引出的两条弦 PA 、 PB 的斜率之和（积）为定值\"这一类问题。教材通法要经过\"联立 → 韦达 → 把条件展成关于 k 、 m 的方程 → 因式分解\"，齐次化可以 一步得到 k {PA} 、 k {PB} 满足的二次方程 。 操作三步： 第一步：平移原点。 把坐标原点平移到定点 P x 0, y "
+    },
+    {
+      "id": "p-b635fade6cb713",
+      "title": "（拓展）极线化归：把“过定点”变成“点在定线上” ★",
+      "level": 4,
+      "order": 59,
+      "file": "points/p-b635fade6cb713.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型八：定点问题 ★"
+      ],
+      "excerpt": "（拓展）极线化归：把“过定点”变成“点在定线上” ★ 什么时候用： 标准通法算到一半发现“四点两线”极繁时——尤其是题目结构像“完全四边形”的时候。 题目： 过点 P 4, 0 作椭圆 \\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 1 的两条割线，分别交椭圆于 A 、 B 与 C 、 D 。设 AC 与 BD 交于点 Q ，证明： Q 在定直线上运动。 通法思路： 设两条割线的斜率 k 1 、 k 2 ，联立求出四个点坐标，写出 AC 、 BD 的方程，解出 Q ，再消去 k 1 、 k 2 "
+    },
+    {
+      "id": "p-10aeaa72b77084",
+      "title": "题型九：定值问题 ★",
+      "level": 3,
+      "order": 60,
+      "file": "points/p-10aeaa72b77084.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型九：定值问题 ★ 经典设问： 证明某些量（斜率之积、面积、距离的乘积、倒数和等） 恒为定值 ，与直线／点的位置无关。 三类常见定值： ① 斜率之积为定值： 如 A 1 、 A 2 为长轴端点， P 为椭圆上任一点，则 k {PA 1}\\cdot k {PA 2} = \\dfrac{b^2}{a^2} （椭圆）。 ② 面积为定值： 如弦 AB 满足某条件时， S {\\triangle OAB} 恒为定值。 ③ 距离／倒数为定值： 如抛物线焦点弦满足 \\dfrac{1}{\\lvert FA\\rvert} + \\df"
+    },
+    {
+      "id": "p-1b88792a0c3275",
+      "title": "（拓展）最值问题的四件工具",
+      "level": 4,
+      "order": 61,
+      "file": "points/p-1b88792a0c3275.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型十：最值与范围问题"
+      ],
+      "excerpt": "（拓展）最值问题的四件工具 什么时候用： 上面的判别式法／均值不等式都卡住时，按“参数方程 → 柯西 → 判别式 → 几何转化”的顺序试。 （1）参数方程 + 辅助角公式 椭圆上点设为 a\\cos\\theta, b\\sin\\theta ，则形如 \\alpha x + \\beta y 、 \\dfrac{x^2}{\\alpha} + \\dfrac{y^2}{\\beta} 的式子都化为 A\\sin \\theta+\\varphi 型，最值立得。 （2）柯西不等式 \\left \\dfrac{x^2}{a^2} + \\dfra"
+    },
+    {
+      "id": "p-bb6ec37df70096",
+      "title": "题型十一：轨迹问题（四种方法）★",
+      "level": 3,
+      "order": 62,
+      "file": "points/p-bb6ec37df70096.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型十一：轨迹问题（四种方法）★ | 方法 | 适用情形 | 步骤 | | | | | | ① 定义法 | 动点满足某曲线的定义 | 判断曲线类型 \\to 定 a 、 b 、 p \\to 写方程 | | ② 直接法 | 条件能直接用坐标表示 | 设 x, y \\to 列式 \\to 化简 | | ③ 代入法（相关点法） | M 随已知曲线上的点 P 运动 | 用 M 的坐标表示 P 的坐标 \\to 代入 P 的方程 | | ④ 参数法 | 动点坐标便于用参数表示 | 写出 \\begin{cases}x = f t \\"
+    },
+    {
+      "id": "p-6a726861f34555",
+      "title": "半代入：切线、切点弦、中点弦的\"同一个动作\" ★★★",
+      "level": 4,
+      "order": 63,
+      "file": "points/p-6a726861f34555.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型十二：切线问题与光学性质"
+      ],
+      "excerpt": "半代入：切线、切点弦、中点弦的\"同一个动作\" ★★★ 一句话： 把曲线方程里的二次项\"劈一半\"，得到的 一次 方程就是点 x 0,y 0 的极线——它随点的位置不同，分别变成切线、切点弦、中点弦的平行线。 替换规则（记这五行就够）： x^2 \\to x 0x, \\qquad y^2 \\to y 0y, \\qquad x \\to \\frac{x + x 0}{2}, \\qquad y \\to \\frac{y + y 0}{2}, \\qquad xy \\to \\frac{x 0y + xy 0}{2} 本质是： 两个 "
+    },
+    {
+      "id": "p-270aa0073e0f6f",
+      "title": "（拓展）极点与极线：切点弦的“升级版” ★★★",
+      "level": 4,
+      "order": 64,
+      "file": "points/p-270aa0073e0f6f.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型十二：切线问题与光学性质"
+      ],
+      "excerpt": "（拓展）极点与极线：切点弦的“升级版” ★★★ 什么时候用： 题目出现“从外一点引两条切线”“切点连线”“证明直线过定点”“三点共线”。 定义： 对椭圆 \\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1 ，点 P x 0, y 0 的 极线 是 \\dfrac{x 0x}{a^2} + \\dfrac{y 0y}{b^2} = 1 （形式与切线／切点弦方程完全一致——这不是巧合，见下表。） | 点 P 的位置 | 极线的意义 | | | | | 在椭圆上 | 过 P 的 切线 | | 在椭"
+    },
+    {
+      "id": "p-203c4639ce96ac",
+      "title": "（拓展）蒙日圆：两条互相垂直切线的交点轨迹",
+      "level": 4,
+      "order": 65,
+      "file": "points/p-203c4639ce96ac.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型十二：切线问题与光学性质"
+      ],
+      "excerpt": "（拓展）蒙日圆：两条互相垂直切线的交点轨迹 什么时候用： 题目出现“两条切线互相垂直”，或求“外切矩形”的顶点轨迹。 定理： 椭圆 \\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1 的 两条互相垂直的切线 的交点 P 的轨迹是圆 x^2 + y^2 = a^2 + b^2 叫做椭圆的 蒙日圆 （也称准圆）。 证明： 设交点 P x 0, y 0 ，过 P 的直线 y y 0 = k x x 0 与椭圆相切。代入椭圆： \\dfrac{x^2}{a^2} + \\dfrac{ k x x 0"
+    },
+    {
+      "id": "p-d9d7586c5f97ad",
+      "title": "（拓展）同构方程：两点定一线 ★★",
+      "level": 4,
+      "order": 66,
+      "file": "points/p-d9d7586c5f97ad.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型十二：切线问题与光学性质"
+      ],
+      "excerpt": "（拓展）同构方程：两点定一线 ★★ 核心思想： 若两个点 A x 1,y 1 、 B x 2,y 2 都满足 同一个方程 F x,y =0 ，而 F=0 表示一条直线，那么这条直线 就是 AB 。 为什么： 两点确定唯一直线； F=0 过 A 、 B ，故只能是 AB 。 这是\"同构\"的第一层意思——点的同构。 还有第二层： 参数的同构 （两个变量满足同一方程 ⟹ 它们是该方程的两根）。分开说。 一、点的同构：用来\"不求而写出直线\" 应用 1：切点弦（最经典） 设 P x 0,y 0 在椭圆外，切点为 T x,y "
+    },
+    {
+      "id": "p-f13c56f43de027",
+      "title": "（拓展）点乘双根：一步算出\"两根到定点的距离之积\" ★★",
+      "level": 4,
+      "order": 67,
+      "file": "points/p-f13c56f43de027.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型十三：与向量结合的问题"
+      ],
+      "excerpt": "（拓展）点乘双根：一步算出\"两根到定点的距离之积\" ★★ 核心恒等式（双根式）： 若 f x =ax^2+bx+c=0 的两根为 x 1 、 x 2 ，则 f x =a x x 1 x x 2 把 x=x 0 代入： \\boxed{f x 0 =a x 0 x 1 x 0 x 2 = x 1 x 0 x 2 x 0 \\cdot a} 即 \\boxed{ x 1 x 0 x 2 x 0 =\\frac{f x 0 }{a}} 一句话： 想知道\"两根到 x 0 的距离之积\"， 不必求根、不必展开韦达 ，直接把 x 0 代"
+    },
+    {
+      "id": "p-25ea32d49c6c5c",
+      "title": "（拓展）阿基米德三角形",
+      "level": 4,
+      "order": 68,
+      "file": "points/p-25ea32d49c6c5c.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型十四：抛物线的经典题型"
+      ],
+      "excerpt": "（拓展）阿基米德三角形 什么时候用： 抛物线的弦＋两端切线、弓形面积、切线交点轨迹。 定义： 抛物线 y^2 = 2px 的一条弦 AB ，过 A 、 B 分别作抛物线的切线，两切线交于点 P ，则 \\triangle PAB 叫做这条弦对应的 阿基米德三角形 。 性质 1（中位线平行于对称轴）： 设 M 为 AB 的中点，则 PM \\parallel 抛物线的对称轴。 证明： 设 A x 1, y 1 、 B x 2, y 2 ，切线分别为 y 1y = p x + x 1 、 y 2y = p x + x 2 "
+    },
+    {
+      "id": "p-fb814c785d6ade",
+      "title": "一、蝴蝶定理（长度型）★★★",
+      "level": 4,
+      "order": 69,
+      "file": "points/p-fb814c785d6ade.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "补充模型：蝴蝶模型 ★★★"
+      ],
+      "excerpt": "一、蝴蝶定理（长度型）★★★ 定理： 设 M 是圆锥曲线一条弦 PQ 的 中点 ，过 M 任作两条弦 AB 、 CD ，直线 AD 、 BC 分别交 PQ 于 X 、 Y ，则 |MX| = |MY| 即 M 也是 XY 的中点。图形上 AB 、 CD 像两片翅膀、 PQ 像身体，故名\"蝴蝶\"。 证明（坐标法，三种曲线一字不改）： 平移并把 PQ 摆到 x 轴上，使 M 为原点。因为 M 是 PQ 的中点，曲线与 x 轴交于 P p,0 、 Q p,0 ，所以任一条过 P,Q 的二次曲线都可写成 x^2 + \\be"
+    },
+    {
+      "id": "p-19140cbad19d29",
+      "title": "二、坎迪定理：去掉\"中点\"条件 ★★",
+      "level": 4,
+      "order": 70,
+      "file": "points/p-19140cbad19d29.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "补充模型：蝴蝶模型 ★★★"
+      ],
+      "excerpt": "二、坎迪定理：去掉\"中点\"条件 ★★ 定理（坎迪定理 / Candy）： M 是弦 PQ 上 任意一点 （不必是中点），过 M 的两弦 AB 、 CD 中， AD 、 BC 分别交 PQ 于 X 、 Y ，则 \\boxed{\\frac{1}{|MY|} \\frac{1}{|MX|} = \\frac{1}{|MQ|} \\frac{1}{|MP|}} （各量取 长度 ， M 在弦内部， P 、 Q 分居 M 两侧。） 它是蝴蝶定理的严格推广： 当 M 是中点时 |MP|=|MQ| ，右边为 0 ，立刻得到 \\dfrac"
+    },
+    {
+      "id": "p-d419fb8efad864",
+      "title": "三、椭圆：斜率之比 与 过定点 ★★★",
+      "level": 4,
+      "order": 71,
+      "file": "points/p-d419fb8efad864.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "补充模型：蝴蝶模型 ★★★"
+      ],
+      "excerpt": "三、椭圆：斜率之比 与 过定点 ★★★ 结论 1（斜率之比）： 椭圆 \\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1 的左、右顶点为 A a,0 、 B a,0 ， M 、 N 是椭圆上两点，直线 MN 交 x 轴于 Q m,0 （ m\\neq\\pm a ），则 \\boxed{\\frac{k {AM}}{k {BN}} = \\frac{a m}{a+m}} 证明（参数法，六行）： 设 M a\\cos\\alpha,\\,b\\sin\\alpha 、 N a\\cos\\beta,\\,b\\sin\\bet"
+    },
+    {
+      "id": "p-b5928007fbdfa2",
+      "title": "四、双曲线：形式完全相同 ★★",
+      "level": 4,
+      "order": 72,
+      "file": "points/p-b5928007fbdfa2.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "补充模型：蝴蝶模型 ★★★"
+      ],
+      "excerpt": "四、双曲线：形式完全相同 ★★ 结论： 双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2}=1 的左、右顶点 A a,0 、 B a,0 ，弦 MN 交 x 轴于 Q m,0 ，则 \\boxed{\\frac{k {AM}}{k {BN}} = \\frac{a m}{a+m}} 与椭圆的公式一模一样 ，连符号都相同。 证明（同参数法）： 设 M a\\sec\\alpha,\\,b\\tan\\alpha 、 N a\\sec\\beta,\\,b\\tan\\beta ，仍记 u=\\tan\\dfrac\\alph"
+    },
+    {
+      "id": "p-b54aa3044d3f5f",
+      "title": "五、抛物线：结论改为\"斜率之积\" ★★",
+      "level": 4,
+      "order": 73,
+      "file": "points/p-b54aa3044d3f5f.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "补充模型：蝴蝶模型 ★★★"
+      ],
+      "excerpt": "五、抛物线：结论改为\"斜率之积\" ★★ 抛物线 只有一个顶点 O 0,0 ，凑不出\" A 、 B 两个顶点\"，所以结论的形态从\"斜率之比\"变成\" 斜率之积 \"。 结论 1（斜率之积）： 抛物线 y^2=2px 的顶点为 O ，过 T t,0 （ t\\neq0 ）的直线交抛物线于 P 、 Q ，则 \\boxed{k {OP}\\cdot k {OQ} = \\frac{2p}{t}} 证明（三行）： 设 PQ:x=my+t ，代入 y^2=2px ： y^2 2pmy 2pt=0 \\;\\Longrightarrow\\; "
+    },
+    {
+      "id": "p-b147ce5ab4a8d3",
+      "title": "六、三种曲线对照与口诀",
+      "level": 4,
+      "order": 74,
+      "file": "points/p-b147ce5ab4a8d3.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "补充模型：蝴蝶模型 ★★★"
+      ],
+      "excerpt": "六、三种曲线对照与口诀 | 项目 | 椭圆 | 双曲线 | 抛物线 | | | | | | | 顶点个数 | 2 个（ A,B ） | 2 个（ A,B ） | 1 个 （ O ） | | 结论形态 | 斜率 之比 | 斜率 之比 （同形） | 斜率 之积 | | 核心公式 | \\dfrac{k {AM}}{k {BN}}=\\dfrac{a m}{a+m} | \\dfrac{k {AM}}{k {BN}}=\\dfrac{a m}{a+m} | k {OP}k {OQ}= \\dfrac{2p}{t} | | 配套公式"
+    },
+    {
+      "id": "p-b26bc755cf8131",
+      "title": "一、定义与三种身份",
+      "level": 4,
+      "order": 75,
+      "file": "points/p-b26bc755cf8131.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "专题：极点与极线（完整理论）★★★"
+      ],
+      "excerpt": "一、定义与三种身份 定义： 对椭圆 \\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1 ，点 P x 0,y 0 的 极线 是 \\ell P:\\quad \\frac{x 0x}{a^2}+\\frac{y 0y}{b^2}=1 反之，直线 \\ell:\\dfrac{ux}{a^2}+\\dfrac{vy}{b^2}=1 的 极点 是 P u,v 。点与直线由此建立一一对应。 三种身份（同一个方程，三种几何意义）： | 点 P 的位置 | \\ell P 是什么 | 为什么 | | | | | | 在曲线"
+    },
+    {
+      "id": "p-29ccaf1263169e",
+      "title": "二、配极原理（La Hire 定理）",
+      "level": 4,
+      "order": 76,
+      "file": "points/p-29ccaf1263169e.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "专题：极点与极线（完整理论）★★★"
+      ],
+      "excerpt": "二、配极原理（La Hire 定理） 定理： P 在 Q 的极线上 \\Longleftrightarrow Q 在 P 的极线上。 证明（一行）： \" P x 0,y 0 在 Q x 1,y 1 的极线上\"就是 \\frac{x 1x 0}{a^2}+\\frac{y 1y 0}{b^2}=1 这个等式关于 x 0,y 0 与 x 1,y 1 完全对称 （交换两组坐标，式子不变），所以它同时等价于\" Q 在 P 的极线上\"。 \\blacksquare 它的威力： 把\"点在动、线在动\"的问题互换角色。例如要证\"直线 AB"
+    },
+    {
+      "id": "p-d1ed206c739685",
+      "title": "三、极线过定点定理",
+      "level": 4,
+      "order": 77,
+      "file": "points/p-d1ed206c739685.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "专题：极点与极线（完整理论）★★★"
+      ],
+      "excerpt": "三、极线过定点定理 定理： 若点 P 在 定直线 l:ux+vy+w=0 上运动，则 P 的极线 恒过定点 Q\\left \\dfrac{a^2u}{w}, \\dfrac{b^2v}{w}\\right （ w\\neq0 ）；反之，若极线恒过定点，则 P 在定直线上运动。 证明： 设 P x 0,y 0 在 l 上，即 ux 0+vy 0+w=0 ，也就是 ux 0+vy 0= w 。 P 的极线是 \\dfrac{x 0x}{a^2}+\\dfrac{y 0y}{b^2}=1 。要找与 P 无关的定点 X,Y ，即要求对"
+    },
+    {
+      "id": "p-398d0e48e927dc",
+      "title": "四、调和性质（极线理论的核心）",
+      "level": 4,
+      "order": 78,
+      "file": "points/p-398d0e48e927dc.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "专题：极点与极线（完整理论）★★★"
+      ],
+      "excerpt": "四、调和性质（极线理论的核心） 定理： 过点 P 任作一条直线，与曲线交于 A 、 B 两点，与 P 的极线交于 Q ，则 A 、 B 、 P 、 Q 构成 调和点列 ： \\frac{2}{PQ}=\\frac{1}{PA}+\\frac{1}{PB} \\qquad\\text{（有向线段）} 证明（参数法，七行）： 设过 P 的直线为 \\begin{cases}x=x 0+t\\cos\\theta\\\\ y=y 0+t\\sin\\theta\\end{cases} ，其中 t 表示有向线段 \\overline{PX} 的数量。"
+    },
+    {
+      "id": "p-6fe7d317dc0301",
+      "title": "五、完全四边形与极线",
+      "level": 4,
+      "order": 79,
+      "file": "points/p-6fe7d317dc0301.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "专题：极点与极线（完整理论）★★★"
+      ],
+      "excerpt": "五、完全四边形与极线 定理： 设 A 、 B 、 C 、 D 是曲线上的四点（内接完全四边形），三组对边的交点（ 对角点 ）为 P=AB\\cap CD,\\qquad Q=AD\\cap BC,\\qquad R=AC\\cap BD 则 任一对角点的极线，是另外两个对角点所确定的直线 。即 \\ell P=QR,\\qquad \\ell Q=PR,\\qquad \\ell R=PQ 证明（三步：前两步本节已证，第三步是射影几何的标准结论）： 第一步（配极原理，已证）： Q\\in\\ell P \\Longleftrightarro"
+    },
+    {
+      "id": "p-e657c26f71d852",
+      "title": "六、双曲线与抛物线的极线",
+      "level": 4,
+      "order": 80,
+      "file": "points/p-e657c26f71d852.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "专题：极点与极线（完整理论）★★★"
+      ],
+      "excerpt": "六、双曲线与抛物线的极线 | 曲线 | 点 P x 0,y 0 的极线 | | | | | 椭圆 \\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1 | \\dfrac{x 0x}{a^2}+\\dfrac{y 0y}{b^2}=1 | | 双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2}=1 | \\dfrac{x 0x}{a^2} \\dfrac{y 0y}{b^2}=1 | | 抛物线 y^2=2px | y 0y=p x+x 0 | | 圆 x^2+y^2=r^2 | "
+    },
+    {
+      "id": "p-1af2ddeab9ef08",
+      "title": "七、极线的几何作法（不用坐标）",
+      "level": 4,
+      "order": 81,
+      "file": "points/p-1af2ddeab9ef08.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "专题：极点与极线（完整理论）★★★"
+      ],
+      "excerpt": "七、极线的几何作法（不用坐标） 给定曲线与点 P ，不用解方程也能作出极线： 1. 过 P 任作两条割线，分别交曲线于 A,B 与 C,D ； 2. 设 M=AC\\cap BD 、 N=AD\\cap BC ； 3. 则直线 MN 就是 P 的极线。 （这是完全四边形定理的逆用： P 、 M 、 N 是三个对角点， \\ell P=MN 。） 验证： 当 P 在曲线外且两割线退化为两条切线时， A=B 、 C=D ， M 、 N 都变成切点， MN 就是切点弦——与定义吻合 ✓"
+    },
+    {
+      "id": "p-47e12fabb302bf",
+      "title": "八、小结：什么时候用极线",
+      "level": 4,
+      "order": 82,
+      "file": "points/p-47e12fabb302bf.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "专题：极点与极线（完整理论）★★★"
+      ],
+      "excerpt": "八、小结：什么时候用极线 | 题面特征 | 极线怎么用 | | | | | 从外一点引两条切线、求切点弦 | 直接半代入， 一行 | | 证明\"动直线过定点\" | 转成\"动点在定直线上\"，求两个特殊位置的极线交点 | | 证明\"交点在定直线上\" | 该直线就是某定点的极线 | | 弦中点、平行弦 | 中点的极线与该弦 平行 | | 三点共线 / 三线共点 | 完全四边形：对角点的极线 = 另两点连线 | | 求切线（不用判别式） | 点在曲线上时，极线即切线 | ⚠️ 使用边界： 高考解答题中，\"极线\"不是教材名词"
+    },
+    {
+      "id": "p-189bc39dad0d07",
+      "title": "方法选择速查",
+      "level": 3,
+      "order": 83,
+      "file": "points/p-189bc39dad0d07.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "方法选择速查 | 遇到什么 | 想到什么 | | | | | 求 PF + PA 型最值 | 用定义把 PF 换成\"另一焦点距离\"或\"到准线距离\"，凑三点共线 | | 求离心率 | 焦点三角形 + 正弦/余弦定理；或找 a 、 c 的几何关系 | | 求标准方程 | 焦点未知就用 mx^2 + ny^2 = 1 ；共渐近线就用 \\lambda 法 | | 弦长 | 一般弦用 \\sqrt{1+k^2}\\cdot\\frac{\\sqrt\\Delta}{\\lvert a\\rvert} ；焦点弦用专用公式 | | 弦中点 |"
+    },
+    {
+      "id": "p-02a636f1ea419b",
+      "title": "附：圆锥曲线解题的\"避坑清单\"",
+      "level": 3,
+      "order": 84,
+      "file": "points/p-02a636f1ea419b.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "附：圆锥曲线解题的\"避坑清单\" 1. 斜率不存在的情形 ——设直线时优先用 x = my + t ；若用 y = kx + m ，最后要单独验证竖直直线； 2. 二次项系数为 0 的情形 ——双曲线与抛物线中，与渐近线（或对称轴）平行的直线只有一个交点，不是相切； 3. \\Delta 0 的检验 ——凡是用韦达定理的地方都要（它也是求参数范围的来源）； 4. 点差法求出的弦要回代验证 ——确认中点确实在曲线\"内部\"； 5. 取值范围的两端 ——用均值不等式或用函数求最值时，注意等号能否取到； 6. 椭圆参数方程的角"
+    },
+    {
+      "id": "p-35cdae9b5cb398",
+      "title": "1.1 定义",
+      "level": 4,
+      "order": 85,
+      "file": "points/p-35cdae9b5cb398.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型一：阿波罗尼斯圆"
+      ],
+      "excerpt": "1.1 定义 平面内到两定点 A 、 B 的距离之比为常数 \\lambda （ \\lambda 0 ， \\lambda\\neq1 ）的点的轨迹是一个 圆 ，称为 阿波罗尼斯圆 （阿氏圆）。 \\dfrac{\\lvert PA\\rvert}{\\lvert PB\\rvert}=\\lambda \\lambda=1 时轨迹退化为线段 AB 的 垂直平分线 （不是圆）。"
+    },
+    {
+      "id": "p-5dda08216497e7",
+      "title": "1.2 方程推导（完整）",
+      "level": 4,
+      "order": 86,
+      "file": "points/p-5dda08216497e7.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型一：阿波罗尼斯圆"
+      ],
+      "excerpt": "1.2 方程推导（完整） 取 A a,0 、 B a,0 （即 \\lvert AB\\rvert=2a ），设 P x,y 。由 \\lvert PA\\rvert^2=\\lambda^2\\lvert PB\\rvert^2 ： x+a ^2+y^2=\\lambda^2\\left x a ^2+y^2\\right 展开并整理： 1 \\lambda^2 x^2+y^2 +2a 1+\\lambda^2 x+a^2 1 \\lambda^2 =0 两边除以 1 \\lambda^2 （ \\lambda\\neq1 ）： x^2+y^2"
+    },
+    {
+      "id": "p-f86b212f4a5e1b",
+      "title": "1.3 几何作法：内分点 + 外分点",
+      "level": 4,
+      "order": 87,
+      "file": "points/p-f86b212f4a5e1b.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型一：阿波罗尼斯圆"
+      ],
+      "excerpt": "1.3 几何作法：内分点 + 外分点 内分点 M （在线段 AB 上）：由 \\lvert MA\\rvert=\\lambda\\lvert MB\\rvert 且 \\lvert MA\\rvert+\\lvert MB\\rvert=2a ： \\lvert MB\\rvert=\\dfrac{2a}{\\lambda+1}\\quad\\Longrightarrow\\quad M\\left a \\dfrac{2a}{\\lambda+1},0\\right =\\left \\dfrac{a \\lambda 1 }{\\lambda+1},0\\r"
+    },
+    {
+      "id": "p-1efa5077ba0934",
+      "title": "1.4 拓展结论（讲义未涉及）",
+      "level": 4,
+      "order": 88,
+      "file": "points/p-1efa5077ba0934.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型一：阿波罗尼斯圆"
+      ],
+      "excerpt": "1.4 拓展结论（讲义未涉及） 拓展 1（调和点列） A 、 B 、 M 、 N 构成 调和点列 ： A,B;M,N =\\dfrac{\\lvert AM\\rvert/\\lvert MB\\rvert}{\\lvert AN\\rvert/\\lvert NB\\rvert}= 1 （分母取有向比时 N 在 AB 外，符号为负。） 拓展 2（与 AB 为直径的圆正交） 阿氏圆与以 AB 为直径的圆 正交 （交角 90° ）。 证明： 阿氏圆圆心到 AB 中点的距离 d=\\dfrac{a 1+\\lambda^2 }{\\lvert"
+    },
+    {
+      "id": "p-ba83b42b8e2051",
+      "title": "1.5 例题",
+      "level": 4,
+      "order": 89,
+      "file": "points/p-ba83b42b8e2051.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型一：阿波罗尼斯圆"
+      ],
+      "excerpt": "1.5 例题 例 1（讲义题 1） 两定点 A 、 B 间距离为 2 ，动点 P 满足 \\dfrac{\\lvert PA\\rvert}{\\lvert PB\\rvert}=\\sqrt2 ，求 \\triangle PAB 面积的最大值。 解： 取 A 1,0 、 B 1,0 ，即 a=1 、 \\lambda=\\sqrt2 。代入 1.2 的公式： r=\\dfrac{2\\cdot1\\cdot\\sqrt2}{2 1}=2\\sqrt2 \\triangle PAB 的底 \\lvert AB\\rvert=2 ，高为 P 到 x "
+    },
+    {
+      "id": "p-0ecfd2d6f3cf86",
+      "title": "2.1 定义",
+      "level": 4,
+      "order": 90,
+      "file": "points/p-0ecfd2d6f3cf86.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型二：蒙日圆"
+      ],
+      "excerpt": "2.1 定义 椭圆的两条 互相垂直 的切线的交点 P 的轨迹是一个圆，称为 蒙日圆（准圆） ： x^2+y^2=a^2+b^2 圆心与椭圆中心重合，半径 R=\\sqrt{a^2+b^2} 。"
+    },
+    {
+      "id": "p-59dafcaa575530",
+      "title": "2.2 证明（斜率法，完整）",
+      "level": 4,
+      "order": 91,
+      "file": "points/p-59dafcaa575530.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型二：蒙日圆"
+      ],
+      "excerpt": "2.2 证明（斜率法，完整） 第一步：写出切线斜率的二次方程。 设 P x 0,y 0 ，过 P 的直线 y y 0=k x x 0 与椭圆相切。代入椭圆 \\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1 ： b^2x^2+a^2\\left k x x 0 +y 0\\right ^2=a^2b^2 整理为关于 x 的二次方程： b^2+a^2k^2 x^2+2a^2k y 0 kx 0 x+a^2\\left y 0 kx 0 ^2 b^2\\right =0 令 \\Delta=0 ： 4a^4k"
+    },
+    {
+      "id": "p-bb44528833e070",
+      "title": "2.3 拓展结论（讲义未涉及）",
+      "level": 4,
+      "order": 92,
+      "file": "points/p-bb44528833e070.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型二：蒙日圆"
+      ],
+      "excerpt": "2.3 拓展结论（讲义未涉及） 拓展 1（双曲线的蒙日圆） 双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2}=1 的两条垂直切线的交点轨迹： x^2+y^2=a^2 b^2 \\quad \\text{需 } a b 证明： 同 2.2 的推导，把 b^2 换成 b^2 ，可得 a^2 x 0^2 k^2+2x 0y 0k b^2+y 0^2 =0 故 k 1k 2= \\dfrac{b^2+y 0^2}{a^2 x 0^2}= 1 ，解得 x 0^2+y 0^2=a^2 b^2 。证毕。 拓展"
+    },
+    {
+      "id": "p-b1cd786f88ec79",
+      "title": "2.4 例题",
+      "level": 4,
+      "order": 93,
+      "file": "points/p-b1cd786f88ec79.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型二：蒙日圆"
+      ],
+      "excerpt": "2.4 例题 例 3（讲义题 1） 椭圆 E 的蒙日圆与坐标轴交于 P 、 C 、 D （ P 在 y 轴上）， PC 、 PD 分别与 E 相切于 A 、 B 。若 S {\\triangle PAB}:S {\\triangle PCD}=4:9 ，求 E 的离心率。 解： 设 R=\\sqrt{a^2+b^2} ，则 P 0,R 、 C R,0 、 D R,0 。 先求切点 A ： 点 P 0,R 的极线（即切点弦）为 \\dfrac{0\\cdot x}{a^2}+\\dfrac{Ry}{b^2}=1\\quad\\Lon"
+    },
+    {
+      "id": "p-7c8e4508220232",
+      "title": "3.1 定义",
+      "level": 4,
+      "order": 94,
+      "file": "points/p-7c8e4508220232.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型三：阿基米德三角形"
+      ],
+      "excerpt": "3.1 定义 抛物线 y^2=2px 的一条弦 AB ，过 A 、 B 分别作抛物线的切线，两切线交于点 P ，则 \\triangle PAB 叫做这条弦对应的 阿基米德三角形 ，弦 AB 叫做它的 底边 。"
+    },
+    {
+      "id": "p-faa4919c496a93",
+      "title": "3.2 核心定理：顶点 $P$ 的坐标",
+      "level": 4,
+      "order": 95,
+      "file": "points/p-faa4919c496a93.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型三：阿基米德三角形"
+      ],
+      "excerpt": "3.2 核心定理：顶点 P 的坐标 定理： 设 A x 1,y 1 、 B x 2,y 2 在 y^2=2px 上，则 \\boxed{P\\left \\dfrac{y 1y 2}{2p},\\ \\dfrac{y 1+y 2}{2}\\right } 证明： 抛物线在 A 处的切线为 y 1y=p x+x 1 ，在 B 处为 y 2y=p x+x 2 。 两式相减： y 1 y 2 y=p x 1 x 2 而 x 1 x 2=\\dfrac{y 1^2 y 2^2}{2p}=\\dfrac{ y 1 y 2 y 1+y 2 }"
+    },
+    {
+      "id": "p-a564bf05686383",
+      "title": "3.3 五条性质（含证明）",
+      "level": 4,
+      "order": 96,
+      "file": "points/p-a564bf05686383.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型三：阿基米德三角形"
+      ],
+      "excerpt": "3.3 五条性质（含证明） 性质 1： PM\\parallel 对称轴 证明： M 为 AB 中点， y M=\\dfrac{y 1+y 2}{2}=y P ，故 PM 是水平线段，平行于 x 轴（对称轴）。证毕。 性质 2：弓形面积 =\\dfrac23S {\\triangle PAB} 证明（定积分，完整）： 弦 AB 的方程（由两点式整理）： x=\\dfrac{y y 1+y 2 y 1y 2}{2p} 弓形面积 S {\\text{弓形}}=\\int {y 2}^{y 1}\\left \\dfrac{y y 1+y"
+    },
+    {
+      "id": "p-e81b505b5d54ce",
+      "title": "3.4 拓展结论（讲义未涉及）",
+      "level": 4,
+      "order": 97,
+      "file": "points/p-e81b505b5d54ce.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型三：阿基米德三角形"
+      ],
+      "excerpt": "3.4 拓展结论（讲义未涉及） 拓展 1（ P 到 AB 的距离） \\lvert PM\\rvert=\\dfrac{ y 1 y 2 ^2}{4p} 证明： x M=\\dfrac{x 1+x 2}{2}=\\dfrac{y 1^2+y 2^2}{4p} ， x P=\\dfrac{y 1y 2}{2p} ： x M x P=\\dfrac{y 1^2 2y 1y 2+y 2^2}{4p}=\\dfrac{ y 1 y 2 ^2}{4p} （又 y M=y P ，故 \\lvert PM\\rvert 就等于这个横坐标差。）证毕。"
+    },
+    {
+      "id": "p-fdb8cd05235729",
+      "title": "3.5 例题",
+      "level": 4,
+      "order": 98,
+      "file": "points/p-fdb8cd05235729.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型三：阿基米德三角形"
+      ],
+      "excerpt": "3.5 例题 例 5（讲义题 1 改编） 抛物线 x^2=8y 的焦点为 F ，直线 l 与抛物线在第一象限相切于 P ，且与直线 y= 2 、 x 轴分别交于 A 、 B 。直线 PF 与抛物线另一交点为 Q ，过 B 作 BC\\parallel AF 交 PF 于 C 。若 \\lvert PC\\rvert=\\lvert QF\\rvert ，求相关角。 解（思路）： 这是 x^2=2py 型（ 2p=8 ， p=4 ），准线 y= 2 。设 P x 0,y 0 在抛物线上，切线为 x 0x=4 y+y 0 。 令"
+    },
+    {
+      "id": "p-23ef06b2e4417b",
+      "title": "4.1 定义",
+      "level": 4,
+      "order": 99,
+      "file": "points/p-23ef06b2e4417b.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型四：圆锥曲线第二定义"
+      ],
+      "excerpt": "4.1 定义 平面内到定点 F （焦点）的距离与到定直线 l （准线， F\\notin l ）的距离之比等于常数 e 的点的轨迹： \\dfrac{\\lvert PF\\rvert}{d P,l }=e 0 1 ：双曲线。 注意： 第二定义中\"定点\"与\"定直线\"必须是 对应 的焦点与准线（左焦点配左准线）。"
+    },
+    {
+      "id": "p-8d6880689d5c9c",
+      "title": "4.2 由第二定义推出标准方程（完整）",
+      "level": 4,
+      "order": 100,
+      "file": "points/p-8d6880689d5c9c.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型四：圆锥曲线第二定义"
+      ],
+      "excerpt": "4.2 由第二定义推出标准方程（完整） 以椭圆为例：取焦点 F c,0 、准线 x=\\dfrac{a^2}{c} ，且 e=\\dfrac ca 。 设 P x,y ，由 \\dfrac{\\sqrt{ x c ^2+y^2}}{\\left\\lvert x \\dfrac{a^2}{c}\\right\\rvert}=\\dfrac ca ，两边平方： x c ^2+y^2=\\dfrac{c^2}{a^2}\\left x \\dfrac{a^2}{c}\\right ^2 左端 =x^2 2cx+c^2+y^2 。 右端 =\\dfr"
+    },
+    {
+      "id": "p-390b821d3a01c9",
+      "title": "4.3 统一极坐标方程",
+      "level": 4,
+      "order": 101,
+      "file": "points/p-390b821d3a01c9.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型四：圆锥曲线第二定义"
+      ],
+      "excerpt": "4.3 统一极坐标方程 以 焦点为极点 、对称轴为极轴，则三种曲线统一为 \\boxed{\\rho=\\dfrac{l}{1 e\\cos\\theta}} 其中 l 为半通径：椭圆、双曲线 l=\\dfrac{b^2}{a} ；抛物线 l=p 。 推导： 设焦点到准线的距离为 d ，点 P \\rho,\\theta 到准线的距离为 \\rho\\cos\\theta+d （准线在焦点左侧）。由第二定义： \\dfrac{\\rho}{\\rho\\cos\\theta+d}=e\\quad\\Longrightarrow\\quad\\rho 1 "
+    },
+    {
+      "id": "p-06602014bbab13",
+      "title": "4.4 拓展结论",
+      "level": 4,
+      "order": 102,
+      "file": "points/p-06602014bbab13.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型四：圆锥曲线第二定义"
+      ],
+      "excerpt": "4.4 拓展结论 拓展 1（焦准距） 焦点到对应准线的距离为 \\dfrac{b^2}{c} （椭圆、双曲线）或 p （抛物线）。 拓展 2（离心率的几何意义） e 刻画\"扁平程度\"： e\\to0 时椭圆趋近于圆； e\\to1 时趋近于抛物线。 拓展 3（第二定义求最值的标准套路） 题目中出现 \\lvert PF\\rvert 与\"到某条直线距离\"或\"到另一个焦点距离\"的组合时，用第二定义转化： \\lvert PF\\rvert=e\\cdot d （把焦半径换成到准线的距离，或反之）； 椭圆中 \\lvert PF 1\\r"
+    },
+    {
+      "id": "p-989dc780eb94b6",
+      "title": "4.5 例题",
+      "level": 4,
+      "order": 103,
+      "file": "points/p-989dc780eb94b6.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型四：圆锥曲线第二定义"
+      ],
+      "excerpt": "4.5 例题 例 7（讲义题 12，可直接用） 点 A 2,1 ， F 是椭圆 \\dfrac{x^2}{9}+\\dfrac{y^2}{5}=1 的 左焦点 ， P 是椭圆上任意点，求 \\lvert PF\\rvert+\\lvert PA\\rvert 的最小值。 解： a=3 、 b=\\sqrt5 、 c=\\sqrt{9 5}=2 。左焦点 F 1 2,0 ，右焦点 F 2 2,0 。 由椭圆定义 \\lvert PF 1\\rvert+\\lvert PF 2\\rvert=2a=6 ，故 \\lvert PF 1\\rvert"
+    },
+    {
+      "id": "p-9e74907662bdc6",
+      "title": "5.1 三种曲线的焦半径公式",
+      "level": 4,
+      "order": 104,
+      "file": "points/p-9e74907662bdc6.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型五：焦半径问题"
+      ],
+      "excerpt": "5.1 三种曲线的焦半径公式 | 曲线 | 左焦半径 | 右焦半径 | | | | | | 椭圆 \\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1 | a+ex 0 | a ex 0 | | 双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2}=1 （右支） | ex 0+a | ex 0 a | | 抛物线 y^2=2px | — | x 0+\\dfrac p2 |"
+    },
+    {
+      "id": "p-16a73d773949fd",
+      "title": "5.2 椭圆焦半径的证明（完整）",
+      "level": 4,
+      "order": 105,
+      "file": "points/p-16a73d773949fd.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型五：焦半径问题"
+      ],
+      "excerpt": "5.2 椭圆焦半径的证明（完整） 证明： 设 P x 0,y 0 在椭圆上， F 2 c,0 ： \\lvert PF 2\\rvert^2= x 0 c ^2+y 0^2=x 0^2 2cx 0+c^2+b^2\\left 1 \\dfrac{x 0^2}{a^2}\\right 利用 b^2=a^2 c^2 整理： =x 0^2\\left 1 \\dfrac{b^2}{a^2}\\right 2cx 0+c^2+b^2=\\dfrac{c^2}{a^2}x 0^2 2cx 0+a^2 而 a ex 0 ^2=a^2 2aex "
+    },
+    {
+      "id": "p-c67700ddbfc805",
+      "title": "5.3 拓展结论",
+      "level": 4,
+      "order": 106,
+      "file": "points/p-c67700ddbfc805.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型五：焦半径问题"
+      ],
+      "excerpt": "5.3 拓展结论 拓展 1（取值范围） 椭圆： a c\\leq\\lvert PF\\rvert\\leq a+c ；抛物线： \\lvert PF\\rvert\\geq\\dfrac p2 （顶点处最小）。 拓展 2（焦点弦的焦半径关系） 椭圆： \\lvert PF 1\\rvert+\\lvert PF 2\\rvert=2a （定值）； 双曲线（同支）： \\bigl\\lvert\\lvert PF 1\\rvert \\lvert PF 2\\rvert\\bigr\\rvert=2a ； 抛物线： \\dfrac{1}{\\lvert FA"
+    },
+    {
+      "id": "p-f6127d09d2fbc5",
+      "title": "5.4 例题",
+      "level": 4,
+      "order": 107,
+      "file": "points/p-f6127d09d2fbc5.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型五：焦半径问题"
+      ],
+      "excerpt": "5.4 例题 例 9（讲义题 15，可直接用） 双曲线 C:\\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2}=1 ，焦点到一条渐近线的距离为 \\sqrt7 ，离心率 e=\\dfrac{3\\sqrt2}{2} 。过左焦点 F 的直线 l 交双曲线 同一支 于 A 、 B 两点，若 \\lvert AF\\rvert+\\lvert BF\\rvert=\\lambda\\lvert AF\\rvert\\cdot\\lvert BF\\rvert ，求 \\lambda 。 解： 第一步：定 a 、 b 、 c 。 焦点"
+    },
+    {
+      "id": "p-7e69995e954081",
+      "title": "6.1 定义与证明",
+      "level": 4,
+      "order": 108,
+      "file": "points/p-7e69995e954081.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型六：圆锥曲线第三定义"
+      ],
+      "excerpt": "6.1 定义与证明 第三定义（斜率之积型）： 过原点的弦 AB 交曲线于 A 、 B ， P 为曲线上异于 A 、 B 的点，则 k {PA}\\cdot k {PB} 为定值。 定理： \\text{椭圆：}\\ k {PA}\\cdot k {PB}= \\dfrac{b^2}{a^2};\\qquad \\text{双曲线：}\\ k {PA}\\cdot k {PB}=+\\dfrac{b^2}{a^2} 证明（椭圆）： 设 A x 1,y 1 ，则 B x 1, y 1 （关于原点对称）， P x 0,y 0 。 k {PA"
+    },
+    {
+      "id": "p-dcd4bdac566e76",
+      "title": "6.2 逆定理（轨迹判定）",
+      "level": 4,
+      "order": 109,
+      "file": "points/p-dcd4bdac566e76.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型六：圆锥曲线第三定义"
+      ],
+      "excerpt": "6.2 逆定理（轨迹判定） 定理： 动点 P 与两定点 A a,0 、 B a,0 连线的斜率之积为常数 m （ m\\neq0 ），则 m 0 ：轨迹是双曲线 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2}=1 ，其中 b^2=ma^2 。 证明： 设 P x,y ， \\dfrac{y}{x+a}\\cdot\\dfrac{y}{x a}=m ，即 y^2=m x^2 a^2 。 m 0 ：令 m=\\dfrac{b^2}{a^2} ，得 \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^"
+    },
+    {
+      "id": "p-a0a3e520175c57",
+      "title": "6.3 拓展结论",
+      "level": 4,
+      "order": 110,
+      "file": "points/p-a0a3e520175c57.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型六：圆锥曲线第三定义"
+      ],
+      "excerpt": "6.3 拓展结论 拓展 1（三种定义的分工） | 定义 | 刻画方式 | 适用 | | | | | | 第一定义 | 到两焦点距离之和／差 | 求轨迹、求最值 | | 第二定义 | 到焦点与到准线距离之比 | 求最值、极坐标 | | 第三定义 | 与两定点连线斜率之积 | 中点弦、共轭直径、斜率定值 | 拓展 2（第三定义与中点弦是\"同一个常数\"） k {PA}\\cdot k {PB}=k {OM}\\cdot k {AB}= \\dfrac{b^2}{a^2} 两者都源于\"平方差\"结构，本质相同（见模型七）。 拓展 "
+    },
+    {
+      "id": "p-b0f3b01ab73edb",
+      "title": "6.4 例题",
+      "level": 4,
+      "order": 111,
+      "file": "points/p-b0f3b01ab73edb.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型六：圆锥曲线第三定义"
+      ],
+      "excerpt": "6.4 例题 例 11（讲义题 18，可直接用） 过原点的直线 l 交椭圆 \\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1 于 A 、 B ， P 为椭圆上异于 A 、 B 的动点，则 k {PA}\\cdot k {PB}= （ ） 解： 由 6.1 直接得 \\dfrac{b^2}{a^2} 。 答案：B。 例 12（讲义题 19，可直接用） A 、 B 是椭圆 C 上关于原点对称的两点，若 C 上存在点 P 使 \\lvert k {PA}\\rvert+\\lvert k {PB}\\rvert"
+    },
+    {
+      "id": "p-af2ef589d69c9f",
+      "title": "7.1 点差法（中点弦）",
+      "level": 4,
+      "order": 112,
+      "file": "points/p-af2ef589d69c9f.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型七：点差法与定比点差法"
+      ],
+      "excerpt": "7.1 点差法（中点弦） 设定： A x 1,y 1 、 B x 2,y 2 在椭圆上， M x 0,y 0 为 AB 中点。 推导： 把两点分别代入椭圆并 相减 ： \\dfrac{x 1^2 x 2^2}{a^2}+\\dfrac{y 1^2 y 2^2}{b^2}=0 \\dfrac{ x 1 x 2 x 1+x 2 }{a^2}+\\dfrac{ y 1 y 2 y 1+y 2 }{b^2}=0 用 x 1+x 2=2x 0 、 y 1+y 2=2y 0 ： \\dfrac{2x 0 x 1 x 2 }{a^2}+\\"
+    },
+    {
+      "id": "p-98030c56fa6b62",
+      "title": "7.2 定比点差法（\"分点弦\"）",
+      "level": 4,
+      "order": 113,
+      "file": "points/p-98030c56fa6b62.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型七：点差法与定比点差法"
+      ],
+      "excerpt": "7.2 定比点差法（\"分点弦\"） 设定： A 、 B 在曲线上， P 满足 \\overrightarrow{AP}=\\lambda\\overrightarrow{PB} （ \\lambda 0 ， \\lambda\\neq1 ），即 x P=\\dfrac{x 1+\\lambda x 2}{1+\\lambda},\\qquad y P=\\dfrac{y 1+\\lambda y 2}{1+\\lambda} 推导： 把 A 、 B 的方程分别乘以 1 与 \\lambda^2 后 相减 ： \\dfrac{x 1^2 \\lamb"
+    },
+    {
+      "id": "p-fb45eb2c3aee9e",
+      "title": "7.3 拓展结论",
+      "level": 4,
+      "order": 114,
+      "file": "points/p-fb45eb2c3aee9e.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型七：点差法与定比点差法"
+      ],
+      "excerpt": "7.3 拓展结论 拓展 1（中点弦的\"存在性\"条件） 给定点 M x 0,y 0 ，以 M 为中点的弦存在的充要条件是 M 在椭圆 内部 ： \\dfrac{x 0^2}{a^2}+\\dfrac{y 0^2}{b^2}<1 （否则求出的 k 对应的弦与椭圆无交点。） 拓展 2（平行弦中点轨迹） 斜率为 k 的平行弦的中点轨迹是一条 过中心的直线 （\"直径\"）： y= \\dfrac{b^2}{a^2k}x 证明： 由 k= \\dfrac{b^2x 0}{a^2y 0} 直接整理即得。证毕。 拓展 3（点差法的统一形式）"
+    },
+    {
+      "id": "p-3c80e9616d7fbd",
+      "title": "7.4 例题",
+      "level": 4,
+      "order": 115,
+      "file": "points/p-3c80e9616d7fbd.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型七：点差法与定比点差法"
+      ],
+      "excerpt": "7.4 例题 例 13（讲义题 20，可直接用） 椭圆 \\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1 ，过点 P 1,1 的直线 l 与椭圆交于 A 、 B ， P 恰为 AB 中点，求 l 的斜率。 解： 由点差法 k= \\dfrac{b^2x 0}{a^2y 0}= \\dfrac{3\\times1}{4\\times1}= \\dfrac34 答案： \\dfrac34 （选项 C）。 例 14（讲义题 21，可直接用） 椭圆 \\dfrac{x^2}{4}+\\dfrac{y^2}{9}=1 ，一组平"
+    },
+    {
+      "id": "p-10753e123fce9f",
+      "title": "8.1 切线方程（三种曲线，统一记法）",
+      "level": 4,
+      "order": 116,
+      "file": "points/p-10753e123fce9f.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型八：切线问题"
+      ],
+      "excerpt": "8.1 切线方程（三种曲线，统一记法） | 曲线 | 切点 P x 0,y 0 处的切线 | | | | | \\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1 | \\dfrac{x 0x}{a^2}+\\dfrac{y 0y}{b^2}=1 | | \\dfrac{x^2}{a^2} \\dfrac{y^2}{b^2}=1 | \\dfrac{x 0x}{a^2} \\dfrac{y 0y}{b^2}=1 | | y^2=2px | y 0y=p x+x 0 | | x^2=2py | x 0x=p y"
+    },
+    {
+      "id": "p-cc391b73481a43",
+      "title": "8.2 切线问题的完整结论",
+      "level": 4,
+      "order": 117,
+      "file": "points/p-cc391b73481a43.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型八：切线问题"
+      ],
+      "excerpt": "8.2 切线问题的完整结论 结论 1（相切条件） 直线 Ax+By+C=0 与椭圆相切 \\Longleftrightarrow A^2a^2+B^2b^2=C^2 证明： 由点到直线距离... 更直接：把 y=\\dfrac{ Ax C}{B} 代入椭圆，令 \\Delta=0 化简即得。证毕。 对双曲线： A^2a^2 B^2b^2=C^2 ；对抛物线 y^2=2px ： B^2p^2+2ACp=0 ，即 pB^2=2AC 。 结论 2（椭圆切线与坐标轴围成的三角形） 椭圆在 P x 0,y 0 处的切线与两坐标轴围"
+    },
+    {
+      "id": "p-682d607f049520",
+      "title": "8.3 拓展结论",
+      "level": 4,
+      "order": 118,
+      "file": "points/p-682d607f049520.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型八：切线问题"
+      ],
+      "excerpt": "8.3 拓展结论 拓展 1（切线的\"极线视角\"） 切点弦是外点的极线；蒙日圆上的点的极线就是它的切点弦（见模型二拓展 4）。 拓展 2（从一点引切线的条数） 对椭圆：点在椭圆内 0 条，在椭圆上 1 条，在椭圆外 2 条。对双曲线：点在\"两支之间\"（含渐近线区域）时可能 0 条。 拓展 3（切点弦过定点） 若外点 M 在定直线 l 上运动，则其切点弦恒过 l 的 极点 （配极原理）。"
+    },
+    {
+      "id": "p-e62550afb43e08",
+      "title": "8.4 例题",
+      "level": 4,
+      "order": 119,
+      "file": "points/p-e62550afb43e08.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型八：切线问题"
+      ],
+      "excerpt": "8.4 例题 例 16（讲义题 23） 圆 E: x+p ^2+y^2=r^2 与抛物线 C:y^2=2px 交于 A 、 B ，分别以 A 、 B 为切点作 E 的切线 l 1 、 l 2 ，若 l 1 、 l 2 都过 C 的焦点 F ，求 \\cos\\angle AEB 。 解（思路）： 设 A x 1,y 1 在抛物线上， EA 是圆的半径，切线 l 1\\perp EA 。 由 l 1 过 F\\left \\dfrac p2,0\\right 且 E p,0 ，可得 EA\\perp AF ，即 \\angle EA"
+    },
+    {
+      "id": "p-8f00570aaf2163",
+      "title": "9.1 基本量",
+      "level": 4,
+      "order": 120,
+      "file": "points/p-8f00570aaf2163.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型九：焦点三角形"
+      ],
+      "excerpt": "9.1 基本量 设 P 在椭圆上， r 1=\\lvert PF 1\\rvert 、 r 2=\\lvert PF 2\\rvert ， \\theta=\\angle F 1PF 2 。 基本关系： r 1+r 2=2a,\\qquad \\lvert F 1F 2\\rvert=2c,\\qquad r 1^2+r 2^2 2r 1r 2\\cos\\theta=4c^2"
+    },
+    {
+      "id": "p-c7fb54a539edb3",
+      "title": "9.2 面积公式（两种证明）",
+      "level": 4,
+      "order": 121,
+      "file": "points/p-c7fb54a539edb3.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型九：焦点三角形"
+      ],
+      "excerpt": "9.2 面积公式（两种证明） 公式： \\boxed{S=b^2\\tan\\dfrac\\theta2=c\\lvert y 0\\rvert} 证明一（余弦定理 + 三角恒等变换）： 由余弦定理： 4c^2=r 1^2+r 2^2 2r 1r 2\\cos\\theta= r 1+r 2 ^2 2r 1r 2 1+\\cos\\theta 代入 r 1+r 2=2a ： 4c^2=4a^2 2r 1r 2 1+\\cos\\theta \\quad\\Longrightarrow\\quad r 1r 2=\\dfrac{4 a^2 c^2 "
+    },
+    {
+      "id": "p-20467ef38b906c",
+      "title": "9.3 拓展结论",
+      "level": 4,
+      "order": 122,
+      "file": "points/p-20467ef38b906c.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型九：焦点三角形"
+      ],
+      "excerpt": "9.3 拓展结论 拓展 1（ \\cos\\theta 的表达式） \\cos\\theta=\\dfrac{r 1^2+r 2^2 4c^2}{2r 1r 2}=\\dfrac{4a^2 2r 1r 2 4c^2}{2r 1r 2}=\\dfrac{2b^2}{r 1r 2} 1 拓展 2（ \\theta 的最大值） 当 r 1=r 2=a （即 P 在 短轴端点 ）时 \\theta 最大： \\cos\\theta {\\max}=\\dfrac{2b^2}{a^2} 1 即 \\theta 随 P 远离短轴端点而减小。 拓展 3（内"
+    },
+    {
+      "id": "p-3be47dc62885a0",
+      "title": "9.4 例题",
+      "level": 4,
+      "order": 123,
+      "file": "points/p-3be47dc62885a0.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型九：焦点三角形"
+      ],
+      "excerpt": "9.4 例题 例 18（讲义题 28） 抛物线 C:y^2=2px 的焦点为 F ，准线为 l ，过 F 的直线交 C 于 A 、 B ，过 A 、 B 分别作 l 的垂线，垂足为 M 、 N 。若 \\overrightarrow{AF}=2\\overrightarrow{FB} ，求 S {\\triangle MNF}:S {\\triangle NBF} 。 解： 设 \\lvert AF\\rvert=m 、 \\lvert BF\\rvert=n ，由 \\overrightarrow{AF}=2\\overrighta"
+    },
+    {
+      "id": "p-3a69a46fe8e8e9",
+      "title": "10.1 三条性质",
+      "level": 4,
+      "order": 124,
+      "file": "points/p-3a69a46fe8e8e9.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型十：圆锥曲线的光学性质"
+      ],
+      "excerpt": "10.1 三条性质 椭圆： 从一焦点出发的光线，经椭圆反射后 必过另一焦点 。 等价说法： 椭圆在 P 处的切线平分 \\angle F 1PF 2 的外角 （法线平分内角）。 双曲线： 从一焦点出发的光线，经双曲线反射后，其 反向延长线 过另一焦点。 等价说法： 切线平分 \\angle F 1PF 2 的内角 。 抛物线： 平行于对称轴的光线，经抛物线反射后 必过焦点 （反之亦然）。 等价说法： 切线平分\"焦半径\"与\"平行于轴的直线\"的夹角 。"
+    },
+    {
+      "id": "p-c523f259bde998",
+      "title": "10.2 椭圆的证明（完整）",
+      "level": 4,
+      "order": 125,
+      "file": "points/p-c523f259bde998.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型十：圆锥曲线的光学性质"
+      ],
+      "excerpt": "10.2 椭圆的证明（完整） 定理： 椭圆在 P x 0,y 0 处的切线平分 \\angle F 1PF 2 的外角。 证明： 切线方程 \\dfrac{x 0x}{a^2}+\\dfrac{y 0y}{b^2}=1 。令 y=0 得切线与 x 轴的交点 T\\left \\dfrac{a^2}{x 0},0\\right （注意 \\left\\lvert\\dfrac{a^2}{x 0}\\right\\rvert\\geq a c ，故 T 在 F 1F 2 线段之外。） 计算距离： \\lvert TF 1\\rvert=\\left"
+    },
+    {
+      "id": "p-9281472837b0eb",
+      "title": "10.3 抛物线的证明（完整）",
+      "level": 4,
+      "order": 126,
+      "file": "points/p-9281472837b0eb.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型十：圆锥曲线的光学性质"
+      ],
+      "excerpt": "10.3 抛物线的证明（完整） 定理： 抛物线在 P 处的切线平分\"焦半径 PF \"与\"过 P 平行于对称轴的射线\"的夹角。 证明： 设 P x 0,y 0 在 y^2=2px 上，切线 y 0y=p x+x 0 与 x 轴交于 T x 0,0 （见模型八结论 4。） 计算 \\lvert TF\\rvert ： \\lvert TF\\rvert=\\dfrac p2 x 0 =x 0+\\dfrac p2 而由焦半径公式 \\lvert PF\\rvert=x 0+\\dfrac p2 ，故 \\lvert TF\\rvert=\\l"
+    },
+    {
+      "id": "p-9c0989bf8f2c79",
+      "title": "10.4 拓展与应用",
+      "level": 4,
+      "order": 127,
+      "file": "points/p-9c0989bf8f2c79.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型十：圆锥曲线的光学性质"
+      ],
+      "excerpt": "10.4 拓展与应用 拓展 1（椭圆的光学性质与\"最短路径\"） 椭圆上任一点 P 满足 \\lvert PF 1\\rvert+\\lvert PF 2\\rvert=2a 为定值——这正是\"从 F 1 出发经椭圆反射到 F 2 的所有路径等长\"。 拓展 2（双曲线） 切线平分内角，可用同样的\"角平分线定理\"方法证明（把 a+ex 0 换成 \\lvert ex 0+a\\rvert 等）。 拓展 3（应用：求最值与轨迹） 光线反射类问题：利用\"反射 = 关于切线对称\"，把折线化为直线； 椭圆中\" \\lvert PF 1\\rv"
+    },
+    {
+      "id": "p-dce7785b745d88",
+      "title": "10.5 例题",
+      "level": 4,
+      "order": 128,
+      "file": "points/p-dce7785b745d88.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "模型十：圆锥曲线的光学性质"
+      ],
+      "excerpt": "10.5 例题 例 19（讲义题 29，可直接用） 抛物线 C:y^2=2px\\ p 0 的焦点为 F ， A 是 C 上一点，一条光线沿 AF 射出，经 C 上的点 B （异于 A ）反射，反射光线经过 M 5,2 。若 \\lvert AB\\rvert+\\lvert BM\\rvert=8 ，求 C 的方程。 解： 由抛物线的光学性质， 平行于对称轴的入射光线经反射后过焦点 。反过来，从焦点射出的光线经反射后 平行于对称轴 。 光线沿 AF 射出 → 在 B 处反射 → 反射光线 平行于 x 轴 （因为 A 在抛物"
+    },
+    {
+      "id": "p-4d574c5dbedf02",
+      "title": "11.1 四心的向量表示",
+      "level": 4,
+      "order": 129,
+      "file": "points/p-4d574c5dbedf02.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "专题十一：圆锥曲线与\"四心\""
+      ],
+      "excerpt": "11.1 四心的向量表示 设 \\triangle ABC 的顶点为 A 、 B 、 C ，对边为 a 、 b 、 c 。 | 心 | 向量表示 | | | | | 重心 G | \\vec{G}=\\dfrac{\\vec{A}+\\vec{B}+\\vec{C}}{3} | | 内心 I | \\vec{I}=\\dfrac{a\\vec{A}+b\\vec{B}+c\\vec{C}}{a+b+c} | | 外心 O | \\lvert\\vec{OA}\\rvert=\\lvert\\vec{OB}\\rvert=\\lvert\\vec{OC}"
+    },
+    {
+      "id": "p-d6724d322c1ceb",
+      "title": "11.2 圆锥曲线中的\"四心\"问题",
+      "level": 4,
+      "order": 130,
+      "file": "points/p-d6724d322c1ceb.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "专题十一：圆锥曲线与\"四心\""
+      ],
+      "excerpt": "11.2 圆锥曲线中的\"四心\"问题 共同套路： 把\"某心在某处\"翻译成 向量等式或坐标关系 ，再与曲线方程联立。 常用翻译： | 条件 | 等价形式 | | | | | G 在 x 轴上 | y A+y B+y C=0 | | G 为原点 | \\vec{A}+\\vec{B}+\\vec{C}=\\vec{0} | | I 在 x 轴上 | ay A+by B+cy C=0 | | 内心在坐标轴上 | 用 I 的坐标公式令虚部为 0 | | H 为某点 | \\overrightarrow{OH}=\\overrightar"
+    },
+    {
+      "id": "p-678a5176d473fd",
+      "title": "11.3 例题",
+      "level": 4,
+      "order": 131,
+      "file": "points/p-678a5176d473fd.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "专题十一：圆锥曲线与\"四心\""
+      ],
+      "excerpt": "11.3 例题 例 20（讲义题 33） A 、 B 、 C 三点均在抛物线 y^2=12x 上，若焦点 F 恰为 \\triangle ABC 的重心，求 \\triangle ABC 三条中线的长度之和。 解： 抛物线 y^2=12x ， 2p=12 ， p=6 ，焦点 F 3,0 。 设 A x 1,y 1 、 B x 2,y 2 、 C x 3,y 3 。由\" F 是重心\"： \\dfrac{x 1+x 2+x 3}{3}=3,\\qquad\\dfrac{y 1+y 2+y 3}{3}=0\\quad\\Longrig"
+    },
+    {
+      "id": "p-1eddd102fa0f52",
+      "title": "阿波罗尼斯圆",
+      "level": 4,
+      "order": 132,
+      "file": "points/p-1eddd102fa0f52.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "附录：本专题结论总表"
+      ],
+      "excerpt": "阿波罗尼斯圆 | 结论 | 公式 | | | | | 方程 | 圆心 \\left \\dfrac{a 1+\\lambda^2 }{1 \\lambda^2},0\\right ，半径 \\dfrac{2a\\lambda}{\\lvert 1 \\lambda^2\\rvert} | | 作法 | 内分点 M\\left \\dfrac{a \\lambda 1 }{\\lambda+1},0\\right ，外分点 N\\left \\dfrac{a \\lambda+1 }{\\lambda 1},0\\right ，以 MN 为直径 | | 面"
+    },
+    {
+      "id": "p-c3e55b3832aa98",
+      "title": "蒙日圆",
+      "level": 4,
+      "order": 133,
+      "file": "points/p-c3e55b3832aa98.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "附录：本专题结论总表"
+      ],
+      "excerpt": "蒙日圆 | 曲线 | 轨迹 | | | | | 椭圆 | x^2+y^2=a^2+b^2 | | 双曲线（ a b ） | x^2+y^2=a^2 b^2 | | 抛物线 | x= \\dfrac p2 （准线） | | 面积最值 | S {\\triangle MPQ}\\leq R^2=a^2+b^2 |"
+    },
+    {
+      "id": "p-637c229950fb63",
+      "title": "阿基米德三角形",
+      "level": 4,
+      "order": 134,
+      "file": "points/p-637c229950fb63.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "附录：本专题结论总表"
+      ],
+      "excerpt": "阿基米德三角形 | 结论 | 公式 | | | | | 顶点 | P\\left \\dfrac{y 1y 2}{2p},\\dfrac{y 1+y 2}{2}\\right | | 中位线 | PM\\parallel 对称轴 | | 面积比 | S {\\text{弓形}}=\\dfrac23S {\\triangle PAB} | | 面积 | S {\\triangle PAB}=\\dfrac{ y 1 y 2 ^3}{8p} | | 过定点 | AB 过 m,0 \\Rightarrow P 在 x= m | | 焦点弦 |"
+    },
+    {
+      "id": "p-e845b6356f3407",
+      "title": "第二定义与极坐标",
+      "level": 4,
+      "order": 135,
+      "file": "points/p-e845b6356f3407.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "附录：本专题结论总表"
+      ],
+      "excerpt": "第二定义与极坐标 \\rho=\\dfrac{l}{1 e\\cos\\theta},\\qquad \\lvert AB\\rvert {\\text{焦点弦}}=\\dfrac{2l}{1 e^2\\cos^2\\theta}"
+    },
+    {
+      "id": "p-314e6848a41598",
+      "title": "焦半径",
+      "level": 4,
+      "order": 136,
+      "file": "points/p-314e6848a41598.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "附录：本专题结论总表"
+      ],
+      "excerpt": "焦半径 | 曲线 | 公式 | | | | | 椭圆 | a\\pm ex 0 | | 双曲线 | \\lvert ex 0\\pm a\\rvert | | 抛物线 | x 0+\\dfrac p2 |"
+    },
+    {
+      "id": "p-a4b19692556d4a",
+      "title": "第三定义",
+      "level": 4,
+      "order": 137,
+      "file": "points/p-a4b19692556d4a.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "附录：本专题结论总表"
+      ],
+      "excerpt": "第三定义 k {PA}k {PB}=\\mp\\dfrac{b^2}{a^2}\\ \\text{椭圆取} ,\\ \\text{双曲线取}+ ,\\qquad e^2=1+k {PA}k {PB}"
+    },
+    {
+      "id": "p-03ac8d7a815224",
+      "title": "点差法",
+      "level": 4,
+      "order": 138,
+      "file": "points/p-03ac8d7a815224.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "附录：本专题结论总表"
+      ],
+      "excerpt": "点差法 k {OM}k {AB}= \\dfrac{b^2}{a^2};\\qquad k {AB}=\\dfrac{p}{y 0}\\ \\text{抛物线}"
+    },
+    {
+      "id": "p-7928fa95d28908",
+      "title": "切线",
+      "level": 4,
+      "order": 139,
+      "file": "points/p-7928fa95d28908.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "附录：本专题结论总表"
+      ],
+      "excerpt": "切线 | 曲线 | 切线与切点弦 | 备注 | | | | | | 椭圆 | \\dfrac{x 0x}{a^2}+\\dfrac{y 0y}{b^2}=1 | 与坐标轴围成三角形面积 \\geq ab | | 双曲线 | \\dfrac{x 0x}{a^2} \\dfrac{y 0y}{b^2}=1 | 与渐近线围成三角形面积 =ab | | 抛物线 | y 0y=p x+x 0 | 与 x 轴交于 x 0,0 |"
+    },
+    {
+      "id": "p-bde27089bb317b",
+      "title": "焦点三角形",
+      "level": 4,
+      "order": 140,
+      "file": "points/p-bde27089bb317b.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "附录：本专题结论总表"
+      ],
+      "excerpt": "焦点三角形 S=b^2\\tan\\dfrac\\theta2=c\\lvert y 0\\rvert,\\qquad \\cos\\theta=\\dfrac{2b^2}{r 1r 2} 1,\\qquad r {\\text{内}}= a c \\tan\\dfrac\\theta2 （双曲线： S=\\dfrac{b^2}{\\tan \\theta/2 } ， \\cos\\theta=1 \\dfrac{2b^2}{r 1r 2} 。）"
+    },
+    {
+      "id": "p-af3306fbe14126",
+      "title": "四心",
+      "level": 4,
+      "order": 141,
+      "file": "points/p-af3306fbe14126.html",
+      "headingPath": [
+        "五、经典模型专题（11 个模型）",
+        "附录：本专题结论总表"
+      ],
+      "excerpt": "四心 G=\\dfrac{A+B+C}{3},\\qquad I=\\dfrac{aA+bB+cC}{a+b+c},\\qquad \\overrightarrow{OH}=\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC} 本专题基于「高二卓越 10.17 · 圆锥曲线小题专练」整理，补充了原讲义未展开的证明与延伸结论。完整版（含 41 张图与 27 条二级结论）见《圆锥曲线知识点整理》。"
+    },
+    {
+      "id": "p-22d29bf6b1b24b",
+      "title": "附录：焦点三角形常用关系汇总",
+      "level": 2,
+      "order": 142,
+      "file": "points/p-22d29bf6b1b24b.html",
+      "headingPath": [],
+      "excerpt": "附录：焦点三角形常用关系汇总 椭圆和双曲线的焦点三角形中一般要用到的关系： 椭圆： \\begin{cases} |PF 1| + |PF 2| = 2a \\quad 2a 2c \\\\ S {\\triangle PF 1F 2} = \\dfrac{1}{2}|PF 1||PF 2|\\sin\\angle F 1PF 2 \\\\ |F 1F 2|^2 = |PF 1|^2 + |PF 2|^2 2|PF 1||PF 2|\\cos\\angle F 1PF 2 \\end{cases} 双曲线： \\begin{cases} \\b"
+    }
+  ]
+}

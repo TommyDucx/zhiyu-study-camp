@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3.3 五条性质（含证明）</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 3.3 五条性质（含证明）
+
+##### 性质 1：$PM\parallel$ 对称轴
+
+**证明：** $M$ 为 $AB$ 中点，$y_M=\dfrac{y_1+y_2}{2}=y_P$，故 $PM$ 是水平线段，平行于 $x$ 轴（对称轴）。证毕。
+
+##### 性质 2：弓形面积 $=\dfrac23S_{\triangle PAB}$
+
+**证明（定积分，完整）：**
+
+弦 $AB$ 的方程（由两点式整理）：
+
+$$x=\dfrac{y(y_1+y_2)-y_1y_2}{2p}$$
+
+弓形面积
+
+$$S_{\text{弓形}}=\int_{y_2}^{y_1}\left[\dfrac{y(y_1+y_2)-y_1y_2}{2p}-\dfrac{y^2}{2p}\right]\mathrm{d}y=\dfrac{1}{2p}\int_{y_2}^{y_1}\left[-y^2+(y_1+y_2)y-y_1y_2\right]\mathrm{d}y$$
+
+计算原函数在两端点的差：
+
+$$\int_{y_2}^{y_1}\left[-y^2+(y_1+y_2)y-y_1y_2\right]\mathrm{d}y=\dfrac{(y_1-y_2)^3}{6}$$
+
+（展开后因式分解可得：分子 $=(y_1-y_2)\left[(y_1^2+y_1y_2+y_2^2)-3y_1y_2\right]=(y_1-y_2)^3$。）
+
+所以
+
+$$S_{\text{弓形}}=\dfrac{(y_1-y_2)^3}{12p}$$
+
+再用叉积算 $\triangle PAB$（取 $P$ 为基准点）：
+
+$$S_{\triangle PAB}=\dfrac12\left\lvert(x_A-x_P)(y_B-y_P)-(x_B-x_P)(y_A-y_P)\right\rvert=\dfrac{(y_1-y_2)^3}{8p}$$
+
+两式相除：
+
+$$\dfrac{S_{\text{弓形}}}{S_{\triangle PAB}}=\dfrac{1/12}{1/8}=\dfrac{2}{3}$$
+
+证毕。
+
+> 这正是阿基米德用"穷竭法"证明的著名结论。
+
+##### 性质 3：底边过定点 $\Rightarrow$ 顶点轨迹是一条直线
+
+**定理：** 若底边 $AB$ 过 $x$ 轴上的定点 $(m,0)$，则顶点 $P$ 的轨迹是直线 $x=-m$。
+
+**证明：** 设弦 $AB$ 的方程为 $x=ty+m$，代入 $y^2=2px$：
+
+$$y^2-2pty-2pm=0\quad\Longrightarrow\quad y_1y_2=-2pm$$
+
+由 3.2，$x_P=\dfrac{y_1y_2}{2p}=-m$。所以 $P$ 恒在直线 $x=-m$ 上。证毕。
+
+> **特例（讲义推论）：** 若 $AB$ 过焦点 $\left(\dfrac p2,0\right)$，则 $P$ 在准线 $x=-\dfrac p2$ 上。
+> 若曲线写成 $x^2=2py$、定点为 $(0,m)$，则 $P$ 的轨迹为 $y=-m$（正是讲义给出的形式）。
+
+##### 性质 4：$AB$ 过焦点 $\Longleftrightarrow$ $P$ 在准线上，且 $PF\perp AB$
+
+**证明：** 由性质 3，$AB$ 过 $F\left(\dfrac p2,0\right)$ $\Longleftrightarrow$ $P$ 在 $x=-\dfrac p2$（准线）上。
+
+设此时 $P\left(-\dfrac p2,\dfrac{y_1+y_2}{2}\right)$，$F\left(\dfrac p2,0\right)$：
+
+$$k_{PF}=\dfrac{0-\dfrac{y_1+y_2}{2}}{\dfrac p2-\left(-\dfrac p2\right)}=-\dfrac{y_1+y_2}{2p}$$
+
+而弦 $AB$ 的斜率（由 $x=\dfrac{y(y_1+y_2)-y_1y_2}{2p}$ 对 $y$ 求导）：
+
+$$k_{AB}=\dfrac{2p}{y_1+y_2}$$
+
+$$k_{PF}\cdot k_{AB}=-\dfrac{y_1+y_2}{2p}\cdot\dfrac{2p}{y_1+y_2}=-1$$
+
+即 $PF\perp AB$。证毕。
+
+##### 性质 5：两切线互相垂直 $\Longleftrightarrow$ $AB$ 过焦点
+
+**证明：** 抛物线在 $A$、$B$ 处的切线斜率分别为 $\dfrac{p}{y_1}$、$\dfrac{p}{y_2}$（对 $y^2=2px$ 求导得 $y'=\dfrac{p}{y}$）。
+
+$$k_{PA}\cdot k_{PB}=\dfrac{p^2}{y_1y_2}=-1\ \Longleftrightarrow\ y_1y_2=-p^2$$
+
+而 $y_1y_2=-p^2$ 正是"弦过焦点"的条件（把 $m=\dfrac p2$ 代入性质 3 的 $y_1y_2=-2pm$）。证毕。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

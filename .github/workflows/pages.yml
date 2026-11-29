@@ -27,6 +27,8 @@ jobs:
           node-version: 22
       - name: Verify source and build
         run: npm run verify
+      - name: Bundle knowledge pack into Pages artifact
+        run: cp -R knowledge-pack dist/knowledge-pack
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

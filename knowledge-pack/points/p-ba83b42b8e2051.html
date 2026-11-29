@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.5 例题</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 1.5 例题
+
+**例 1（讲义题 1）**　两定点 $A$、$B$ 间距离为 $2$，动点 $P$ 满足 $\dfrac{\lvert PA\rvert}{\lvert PB\rvert}=\sqrt2$，求 $\triangle PAB$ 面积的最大值。
+
+**解：** 取 $A(-1,0)$、$B(1,0)$，即 $a=1$、$\lambda=\sqrt2$。代入 1.2 的公式：
+
+$$r=\dfrac{2\cdot1\cdot\sqrt2}{2-1}=2\sqrt2$$
+
+$\triangle PAB$ 的底 $\lvert AB\rvert=2$，高为 $P$ 到 $x$ 轴的距离，最大值即 $r$：
+
+$$S_{\max}=\dfrac12\times2\times2\sqrt2=2\sqrt2$$
+
+**答案：$2\sqrt2$。**
+
+> **秒杀公式：** $S_{\max}=\dfrac12\lvert AB\rvert\cdot r$。记住"面积最大值 = 半底 × 半径"。
+
+**例 2（讲义题 2）**　动点 $M$ 的轨迹是阿氏圆 $x^2+y^2=1$，定点 $Q$ 在 $x$ 轴上，$P\left(-\dfrac12,0\right)$，且 $\dfrac{\lvert MQ\rvert}{\lvert MP\rvert}=2$。若 $B(1,1)$，求 $2\lvert MP\rvert+\lvert MB\rvert$ 的最小值。
+
+**解（关键：把 $2\lvert MP\rvert$ 换成 $\lvert MQ\rvert$）**
+
+设 $Q(q,0)$。由 $\lvert MQ\rvert=2\lvert MP\rvert$：
+
+$$(x-q)^2+y^2=4\left[\left(x+\dfrac12\right)^2+y^2\right]$$
+
+展开整理得：
+
+$$x^2+\dfrac{2q+4}{3}x+y^2=\dfrac{q^2-1}{3}$$
+
+因为该圆就是 $x^2+y^2=1$（圆心在原点），所以一次项系数为 $0$：
+
+$$\dfrac{2q+4}{3}=0\quad\Longrightarrow\quad q=-2$$
+
+代回验证常数项：$\dfrac{4-1}{3}=1$ ✓，故 $Q(-2,0)$。
+
+于是
+
+$$2\lvert MP\rvert+\lvert MB\rvert=\lvert MQ\rvert+\lvert MB\rvert\geq\lvert QB\rvert=\sqrt{(1+2)^2+1^2}=\sqrt{10}$$
+
+（当 $M$ 在线段 $QB$ 上时取等号。）
+
+**答案：$\sqrt{10}$。**
+
+> **方法提炼：** 阿氏圆的核心用途是**"把一个距离按比例换成另一个距离"**——把 $2\lvert MP\rvert$ 变成 $\lvert MQ\rvert$ 后，问题立刻化为"两点之间线段最短"。
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

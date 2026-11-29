@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.4 拓展结论（讲义未涉及）</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 1.4 拓展结论（讲义未涉及）
+
+**拓展 1（调和点列）**　$A$、$B$、$M$、$N$ 构成**调和点列**：
+
+$$(A,B;M,N)=\dfrac{\lvert AM\rvert/\lvert MB\rvert}{\lvert AN\rvert/\lvert NB\rvert}=-1$$
+
+（分母取有向比时 $N$ 在 $AB$ 外，符号为负。）
+
+**拓展 2（与 $AB$ 为直径的圆正交）**　阿氏圆与以 $AB$ 为直径的圆**正交**（交角 $90°$）。
+
+**证明：** 阿氏圆圆心到 $AB$ 中点的距离 $d=\dfrac{a(1+\lambda^2)}{\lvert 1-\lambda^2\rvert}$，半径 $r=\dfrac{2a\lambda}{\lvert 1-\lambda^2\rvert}$，以 $AB$ 为直径的圆半径为 $a$。计算：
+
+$$d^2-r^2=\dfrac{a^2\left[(1+\lambda^2)^2-4\lambda^2\right]}{(1-\lambda^2)^2}=\dfrac{a^2(1-\lambda^2)^2}{(1-\lambda^2)^2}=a^2$$
+
+即 $d^2=r^2+a^2$，这正是两圆正交的条件。证毕。
+
+**拓展 3（面积最值公式）**　$\triangle PAB$ 面积的最大值：
+
+$$S_{\max}=\dfrac12\lvert AB\rvert\cdot r=a\cdot\dfrac{2a\lambda}{\lvert 1-\lambda^2\rvert}=\dfrac{2a^2\lambda}{\lvert 1-\lambda^2\rvert}$$
+
+（因为 $\lvert AB\rvert=2a$，$P$ 到 $AB$ 的距离最大为半径 $r$。）
+
+**拓展 4（$\lambda$ 与圆的位置关系）**　$\lambda\to1$ 时半径 $\to\infty$，圆退化为垂直平分线；$\lambda\to\infty$ 或 $\lambda\to0$ 时，圆收缩为一点（$B$ 或 $A$ 本身）。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

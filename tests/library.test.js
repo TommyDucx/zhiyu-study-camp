@@ -90,3 +90,54 @@ test('full book overviews sort before atlas pages at the same folder level', () 
   const documents = built.tree[0].children[0].documents.map((doc) => doc.badge);
   assert.deepEqual(documents, ['全书', '总览', '速览', '图谱']);
 });
+
+test('knowledge packs become subject → source document → heading → point leaves', () => {
+  const built = library.buildPointLibrary({
+    documents: [
+      {
+        id: 'd1', source: '化学/必修一/第1章.html', title: '第1章 · 物质及其变化',
+        fileName: '第1章-物质及其变化-知识点整理.html', subject: '化学', folderPath: '必修一',
+      },
+    ],
+    points: [
+      {
+        id: 'p1', docId: 'd1', title: '1.1 物质的分类', level: 3, order: 0,
+        file: 'points/p1.html', headingPath: ['一、基础知识'], excerpt: '混合物与纯净物',
+      },
+      {
+        id: 'p2', docId: 'd1', title: '1.2 分散系与胶体', level: 3, order: 1,
+        file: 'points/p2.html', headingPath: ['一、基础知识'], excerpt: '胶体的丁达尔效应',
+      },
+      {
+        id: 'p3', docId: 'd1', title: '易错自测', level: 3, order: 2,
+        file: 'points/p3.html', headingPath: ['三、易错易混清单'], excerpt: '',
+      },
+    ],
+    stats: { documents: 1, points: 3 },
+  });
+  assert.equal(built.total, 3);
+  assert.equal(built.documentCount, 1);
+  assert.equal(built.tree[0].name, '化学');
+  const book = built.tree[0].children[0];
+  assert.equal(book.name, '必修一');
+  const sourceDocument = book.children[0];
+  assert.equal(sourceDocument.name, '第1章 · 物质及其变化');
+  assert.deepEqual(sourceDocument.children.map((node) => node.name), ['一、基础知识', '三、易错易混清单']);
+  assert.deepEqual(sourceDocument.children[0].documents.map((doc) => doc.title), ['1.1 物质的分类', '1.2 分散系与胶体']);
+  assert.equal(sourceDocument.children[0].documents[0].url, 'knowledge-pack/points/p1.html');
+  assert.equal(sourceDocument.children[0].documents[0].isPoint, true);
+});
+
+test('knowledge point search matches excerpts as well as titles', () => {
+  const built = library.buildPointLibrary({
+    documents: [{ id: 'd1', source: '生物/必修一/第1章.html', title: '第1章', subject: '生物', folderPath: '必修一' }],
+    points: [
+      { id: 'p1', docId: 'd1', title: '细胞学说', level: 3, order: 0, file: 'points/p1.html', headingPath: [], excerpt: '施莱登与施旺提出细胞学说' },
+      { id: 'p2', docId: 'd1', title: '显微镜', level: 3, order: 1, file: 'points/p2.html', headingPath: [], excerpt: '物镜与目镜的放大倍数' },
+    ],
+    stats: { documents: 1, points: 2 },
+  });
+  const filtered = library.filterLibrary(built, '施旺');
+  assert.equal(filtered.total, 1);
+  assert.equal(library.collectDocumentIds(filtered.tree[0])[0], 'p1');
+});

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一、定义与三种身份</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 一、定义与三种身份
+
+**定义：** 对椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$，点 $P(x_0,y_0)$ 的**极线**是
+
+$$\ell_P:\quad \frac{x_0x}{a^2}+\frac{y_0y}{b^2}=1$$
+
+反之，直线 $\ell:\dfrac{ux}{a^2}+\dfrac{vy}{b^2}=1$ 的**极点**是 $P(u,v)$。点与直线由此建立一一对应。
+
+**三种身份（同一个方程，三种几何意义）：**
+
+| 点 $P$ 的位置 | $\ell_P$ 是什么 | 为什么 |
+| --- | --- | --- |
+| 在曲线上 | 过 $P$ 的**切线** | 半代入，$\Delta=0$ |
+| 在曲线外 | 过 $P$ 所引两切线的**切点弦** | 见下面推导二 |
+| 在曲线内 | **虚弦**（与曲线无实交点） | 方程仍有意义，用于调和关系 |
+
+**推导一（半代入）：** 把 $x^2\to x_0x$、$y^2\to y_0y$，即得 $\dfrac{x_0x}{a^2}+\dfrac{y_0y}{b^2}=1$。这是"$\Delta=0$ 的结论"，细节见题型十二的「半代入」。
+
+**推导二（切点弦，最漂亮的一步）：** 设从 $P(x_0,y_0)$ 引出的两条切线的切点为 $T_1(x_1,y_1)$、$T_2(x_2,y_2)$。
+
+由"点在曲线上时的切线方程"，过 $T_1$ 的切线是 $\dfrac{x_1x}{a^2}+\dfrac{y_1y}{b^2}=1$。因为这条切线**经过** $P$，代入 $P$ 得
+
+$$\frac{x_1x_0}{a^2}+\frac{y_1y_0}{b^2}=1$$
+
+同理对 $T_2$：$\dfrac{x_2x_0}{a^2}+\dfrac{y_2y_0}{b^2}=1$。
+
+把这两式**反过来读**：$(x_1,y_1)$ 与 $(x_2,y_2)$ 都满足方程 $\dfrac{x_0x}{a^2}+\dfrac{y_0y}{b^2}=1$——两点确定一条直线，所以切点弦 $T_1T_2$ 的方程就是它。$\blacksquare$
+
+> 这一步的精髓是**"点在线上"与"线过点"是同一个方程**：$\dfrac{x_1x_0}{a^2}+\dfrac{y_1y_0}{b^2}=1$ 既可读作"$P$ 在 $T_1$ 的切线上"，也可读作"$T_1$ 在 $P$ 的极线上"。整个极点极线理论都建立在这个对称性上。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

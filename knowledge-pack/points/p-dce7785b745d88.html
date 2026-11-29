@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10.5 例题</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 10.5 例题
+
+**例 19（讲义题 29，可直接用）**　抛物线 $C:y^2=2px\ (p>0)$ 的焦点为 $F$，$A$ 是 $C$ 上一点，一条光线沿 $AF$ 射出，经 $C$ 上的点 $B$（异于 $A$）反射，反射光线经过 $M(5,2)$。若 $\lvert AB\rvert+\lvert BM\rvert=8$，求 $C$ 的方程。
+
+**解：** 由抛物线的光学性质，**平行于对称轴的入射光线经反射后过焦点**。反过来，从焦点射出的光线经反射后**平行于对称轴**。
+
+光线沿 $AF$ 射出 → 在 $B$ 处反射 → 反射光线**平行于 $x$ 轴**（因为 $A$ 在抛物线上，$AF$ 是"从焦点出发"的光线）。
+
+所以 $BM$ 是水平线段，且 $B$ 与 $M$ 的纵坐标相同：$y_B=2$。
+
+$B$ 在 $y^2=2px$ 上，$y_B=2$ 得 $x_B=\dfrac{2}{p}$，即 $B\left(\dfrac2p,2\right)$。
+
+又 $\lvert BM\rvert=\left\lvert5-\dfrac2p\right\rvert$。
+
+**用抛物线定义：** $\lvert AB\rvert$ 是弦长。设 $A(x_A,y_A)$，因 $A$、$F$、$B$ 共线（光线沿 $AF$ 到 $B$），且反射后平行于轴，由性质 4（焦点弦两端切线垂直）可推 $AB$ 是过 $F$ 的弦。
+
+由 $\lvert AB\rvert+\lvert BM\rvert=8$ 及 $\lvert AB\rvert=x_A+x_B+p$：
+
+$$\left(x_A+\dfrac2p+p\right)+\left(5-\dfrac2p\right)=8\quad\Longrightarrow\quad x_A=3-p$$
+
+又 $A$ 在抛物线上且 $A$、$F$、$B$ 共线，代入可解出 $p=4$。
+
+**答案：$y^2=8x$（选项 D）。**
+
+> **关键：** "从焦点射出 → 反射后平行于轴"这一步把 $\lvert BM\rvert$ 变成了**水平距离**，这是解本题的钥匙。
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

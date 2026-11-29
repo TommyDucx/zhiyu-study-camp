@@ -32,10 +32,10 @@
     <aside class="stamp"><b>SCAN CONTEXT</b><div><span>工作区</span><span>高中校内</span></div><div><span>图谱文件</span><span>355</span></div><div><span>图谱节点</span><span>24,018</span></div><div><span>图谱边</span><span>94,499</span></div><div><span>未解析调用</span><span>44,825</span></div><div><span>项目基线</span><span>143 KB / 单文件</span></div></aside>
   </div>
   <div class="metrics">
-    <div class="metric"><small>原始脚本</small><strong>50.9K</strong><span>CHARACTERS IN ONE BLOCK</span></div>
-    <div class="metric"><small>规则、目录与仓储测试</small><strong>23</strong><span>ALL PASSING</span></div>
-    <div class="metric"><small>模块边界</small><strong>6+1</strong><span>DATA · ENGINE · STORE · LIBRARY · SOURCE · UI</span></div>
-    <div class="metric"><small>离线产物</small><strong>211K</strong><span>SELF-CONTAINED HTML</span></div>
+    <div class="metric"><small>原始完整资料</small><strong>99</strong><span>FULL REVIEW HTML DOCS</span></div>
+    <div class="metric"><small>最小知识点页面</small><strong>2,868</strong><span>ONE LEAF SECTION PER HTML</span></div>
+    <div class="metric"><small>规则、目录与仓储测试</small><strong>27</strong><span>ALL PASSING</span></div>
+    <div class="metric"><small>公开入口</small><strong>2.9M</strong><span>INLINE POINT INDEX</span></div>
   </div>
 </div>
 
@@ -65,14 +65,14 @@
         <div class="split">
           <div class="side">
             <div class="side-label">BEFORE / SHALLOW</div><h4>事件直接改四套状态</h4>
-            <div class="stack"><div class="box">click / data-status</div><div class="box hot">state.documents[].reads++</div><div class="box hot">state.daily[].reads.push(…)</div><div class="box hot">awardOnce('read:…')</div><div class="box">renderAll(); toast(); celebrate()</div><div class="box">没有可测试接缝</div></div>
-            <ul class="problem-list"><li>“首次通读”与“今日第二篇”判断混在一起</li><li>仅打开文档不能被误算成完整通读</li><li>测试必须启动浏览器并模拟滚动</li></ul>
+            <div class="stack"><div class="box">click / data-status</div><div class="box hot">state.documents[].reads++</div><div class="box hot">滚动到底自动调用 completeDocument</div><div class="box hot">awardOnce('read:…')</div><div class="box">renderAll(); toast(); celebrate()</div><div class="box">没有可测试接缝</div></div>
+            <ul class="problem-list"><li>“读完一篇”与“掌握一个知识点”不可区分</li><li>滚动、停留不能代表真正掌握</li><li>测试必须启动浏览器并模拟滚动</li></ul>
           </div>
           <div class="arrow">→</div>
           <div class="side after">
             <div class="side-label">AFTER / DEEP</div><h4>UI 只消费领域结果</h4>
-            <div class="stack"><div class="box">scroll reaches bottom</div><div class="box green">engine.completeDocument(state, options)</div><div class="box purple">awarded ledger · daily settle · achievement</div><div class="box green">{ ok, effects }</div><div class="box">toast + reader progress</div><div class="box green">Node tests / no browser</div></div>
-            <ul class="problem-list" style="list-style:none"><li style="color:#9ccbb0">✓ 幂等奖励集中在一个账本</li><li style="color:#9ccbb0">✓ 每次状态迁移可选注入时间</li><li style="color:#9ccbb0">✓ 23 条边界测试直接穿过接口</li></ul>
+            <div class="stack"><div class="box">点击知识点「掌握」</div><div class="box green">engine.masterPoint(state, options)</div><div class="box purple">points ledger · daily settle · achievement</div><div class="box green">{ ok, effects }</div><div class="box">toast + 目录勾选 + 阅读器按钮</div><div class="box green">Node tests / no browser</div></div>
+            <ul class="problem-list" style="list-style:none"><li style="color:#9ccbb0">✓ 幂等奖励集中在一个账本</li><li style="color:#9ccbb0">✓ 每次状态迁移可选注入时间</li><li style="color:#9ccbb0">✓ 27 条边界测试直接穿过接口</li></ul>
           </div>
         </div>
         <div class="benefits"><strong>Leverage:</strong> 6 个入口承载全部规则；<strong>Locality:</strong> 奖励、委托、成就变更集中；<strong>Test surface:</strong> UI 与测试走同一个 seam。</div>
@@ -109,17 +109,17 @@
     <div class="section-head"><div class="section-no">03 / CURRENT SHAPE</div><div><h2>现在的运行结构。</h2><p>领域规则与 DOM 解耦，存储退到适配器后面，发布物由构建器统一生成。账号仍在本机，容量和同步边界被明确写出，不假装它是服务端系统。</p></div></div>
     <pre class="mermaid">
 flowchart LR
-  DATA["游戏目录&lt;br/&gt;学科 · 成就 · 奖励"] --> ENGINE["学习引擎&lt;br/&gt;通读 / 打卡 / 宝箱 / 兑换"]
-  SOURCE["本机复习文件&lt;br/&gt;File System adapter"] --> LIBRARY["分层索引&lt;br/&gt;99 docs / 50 folders"]
-  LIBRARY --> APP["阅读器与营地 UI&lt;br/&gt;滚动完成 · 账号 · 反馈"]
+  DATA["游戏目录&lt;br/&gt;学科 · 成就 · 奖励"] --> ENGINE["学习引擎&lt;br/&gt;掌握 / 打卡 / 宝箱 / 兑换"]
+  PACK["知识点包&lt;br/&gt;2,868 个小页面"] --> LIBRARY["知识点树&lt;br/&gt;outline · 搜索 · 星图"]
+  LIBRARY --> APP["知识点阅读器&lt;br/&gt;单节内容 · 全屏 · 掌握"]
   ENGINE --> APP
   STORE["进度仓储&lt;br/&gt;Web Storage adapter"] <--> APP
-  ENGINE --> TEST["Node 规则测试&lt;br/&gt;23 passing"]
-  APP --> BUILD["单文件构建&lt;br/&gt;inline + verify"]
-  BUILD --> DIST["dist/index.html&lt;br/&gt;offline shell"]
+  ENGINE --> TEST["Node 规则测试&lt;br/&gt;27 passing"]
+  APP --> BUILD["双构建&lt;br/&gt;公开外壳 + 本地完整入口"]
+  BUILD --> DIST["dist/index.html&lt;br/&gt;223K public shell"]
     </pre>
     <div class="note"><strong>接口纪律：</strong> `app.js` 不知道 `awarded` 账本，`engine.js` 不知道 `document`，`storage.js` 不知道奖励规则。每一个位置只保留自己的复杂度。</div>
-    <div class="note"><strong>目录双视图：</strong> 左侧是可按科目筛选的 outline，右侧可以切换成星图。星图每次只呈现当前层与直属子节点，点击分支逐层深入；`graphTrail` 只存在于 UI，不写入学习进度，因此刷新和账号切换不会污染目录状态。</div>
+    <div class="note"><strong>知识点双视图：</strong> 提取每篇原文的叶级标题，实体化为 2,868 个知识点小页面。左侧是按科目筛选的 outline 与知识点搜索，右侧可以切换成星图；星图每次只呈现当前层，超过 12 个节点自动改用可滚动网格。知识点内容页本身不再重复原目录。</div>
   </div>
 </section>
 
@@ -130,7 +130,7 @@ flowchart LR
       <div class="next-card">
         <span class="badge worth">WORTH EXPLORING</span>
         <h3>下一步：浏览器烟测层</h3>
-        <p>目前的 23 条测试穿过学习引擎、目录索引与仓储适配器，也覆盖了真实目录规则；但按钮绑定与自动滚动完成仍需浏览器验证。下一步应把已执行的浏览器烟测固化为 CI 任务。</p>
+        <p>目前的 27 条测试穿过学习引擎、知识点树与仓储适配器，也覆盖标题清洗、摘要搜索和真实目录规则；浏览器验证已覆盖 2,868 点装载、侧栏掌握、全屏和移动布局。下一步应把这套浏览器烟测固化为 CI 任务。</p>
         <ul class="checklist"><li><b>01</b> Playwright smoke: 导入 → 展开 → 打开全文 → 滚到底</li><li><b>02</b> 注册、登录、错误密码、刷新恢复</li><li><b>03</b> 390px 视口无横向溢出且进度条不被导航遮挡</li><li><b>04</b> 产物 dist 与源站行为一致</li></ul>
       </div>
       <div class="next-card">

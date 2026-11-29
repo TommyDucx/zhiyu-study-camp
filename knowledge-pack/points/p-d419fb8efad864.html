@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三、椭圆：斜率之比 与 过定点 ★★★</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 三、椭圆：斜率之比 与 过定点 ★★★
+
+**结论 1（斜率之比）：** 椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ 的左、右顶点为 $A(-a,0)$、$B(a,0)$，$M$、$N$ 是椭圆上两点，直线 $MN$ 交 $x$ 轴于 $Q(m,0)$（$m\neq\pm a$），则
+
+$$\boxed{\frac{k_{AM}}{k_{BN}} = \frac{a-m}{a+m}}$$
+
+**证明（参数法，六行）：**
+
+设 $M(a\cos\alpha,\,b\sin\alpha)$、$N(a\cos\beta,\,b\sin\beta)$，记 $u=\tan\dfrac{\alpha}{2}$、$v=\tan\dfrac{\beta}{2}$。由半角公式
+
+$$k_{AM} = \frac{b\sin\alpha}{a\cos\alpha+a} = \frac{b}{a}\cdot\frac{\sin\alpha}{1+\cos\alpha} = \frac{b}{a}\,u,\qquad k_{BN} = \frac{b\sin\beta}{a\cos\beta-a} = \frac{b}{a}\cdot\frac{\sin\beta}{\cos\beta-1} = -\frac{b}{a}\cdot\frac{1}{v}$$
+
+（因为 $\dfrac{\sin\beta}{\cos\beta-1}=-\dfrac{\sin\beta}{1-\cos\beta}=-\cot\dfrac{\beta}{2}=-\dfrac1v$。）
+
+再求 $MN$ 与 $x$ 轴的交点，由截距公式：
+
+$$m = \frac{x_My_N-x_Ny_M}{y_N-y_M} = \frac{a\sin(\beta-\alpha)}{\sin\beta-\sin\alpha} = a\cdot\frac{\cos\frac{\beta-\alpha}{2}}{\cos\frac{\alpha+\beta}{2}} = a\cdot\frac{1+uv}{1-uv}$$
+
+（最后一步用和差化积，并把 $\cos\frac{\alpha\pm\beta}{2}$ 用 $u,v$ 表示。）由 $m(1-uv)=a(1+uv)$ 解得
+
+$$uv = \frac{m-a}{m+a}$$
+
+于是
+
+$$\frac{k_{AM}}{k_{BN}} = \frac{\frac{b}{a}u}{-\frac{b}{a}\cdot\frac1v} = -uv = -\frac{m-a}{m+a} = \frac{a-m}{a+m} \qquad\blacksquare$$
+
+**结论 2（逆定理：定值 $\Rightarrow$ 定点）** 若 $\dfrac{k_{AM}}{k_{BN}}=\lambda$（定值，$\lambda\neq1$），则 $MN$ 恒过 $x$ 轴上的定点
+
+$$m = a\cdot\frac{1-\lambda}{1+\lambda},\qquad \text{即定点 } Q\left(a\frac{1-\lambda}{1+\lambda},\,0\right)$$
+
+（由 $\lambda=\dfrac{a-m}{a+m}$ 反解 $m$。）
+
+**结论 3（相邻斜率之积，常与结论 1 配套用）**
+
+$$k_{AM}\cdot k_{AN} = -\frac{b^2}{a^2}\cdot\frac{a-m}{a+m},\qquad k_{BM}\cdot k_{BN} = +\frac{b^2}{a^2}\cdot\frac{a+m}{a-m}$$
+
+**证明：** $k_{AN}=\dfrac{b}{a}v$，与 $k_{AM}=\dfrac ba u$ 相乘得 $\dfrac{b^2}{a^2}uv=\dfrac{b^2}{a^2}\cdot\dfrac{m-a}{m+a}$，取相反数即第一个式子。第二个同理（$k_{BM}=-\dfrac ba\cdot\dfrac1u$、$k_{BN}=-\dfrac ba\cdot\dfrac1v$，乘积 $\dfrac{b^2}{a^2}\cdot\dfrac1{uv}$）。
+
+> **$\lambda=1$ 会怎样？** 由 $m=a\dfrac{1-\lambda}{1+\lambda}$ 得 $m=0$，即 $MN$ 过**中心**。此时 $k_{AM}=k_{BN}$，正是"过中心的弦与两顶点连线平行"。
+
+**例 2** 椭圆 $\dfrac{x^2}{4}+y^2=1$，$A(-2,0)$、$B(2,0)$，$MN$ 过 $Q(1,0)$。
+
+**（1）** 求 $\dfrac{k_{AM}}{k_{BN}}$；**（2）** 若反过来已知 $\dfrac{k_{AM}}{k_{BN}}=\dfrac13$，求 $MN$ 过的定点。
+
+**解：**（1）$\dfrac{a-m}{a+m}=\dfrac{2-1}{2+1}=\dfrac13$。
+
+（2）$m=2\cdot\dfrac{1-\frac13}{1+\frac13}=2\cdot\dfrac{2/3}{4/3}=1$，即 $MN$ 恒过 $Q(1,0)$。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

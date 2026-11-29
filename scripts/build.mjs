@@ -62,8 +62,21 @@ async function main() {
   });
 
   await mkdir(join(root, 'dist'), { recursive: true });
-  await writeFile(join(root, 'dist/index.html'), html, 'utf8');
-  await writeFile(join(root, '知屿学习营地.html'), html, 'utf8');
+  let manifestInfo = '';
+  let finalHtml = html;
+  try {
+    const manifest = JSON.parse(await readFile(join(root, 'knowledge-pack/manifest.json'), 'utf8'));
+    const payload = JSON.stringify(manifest).replace(/<\/script/gi, '<\\/script');
+    finalHtml = html.replace(
+      '<script id="knowledge-pack-data" type="application/json" data-pack-base="knowledge-pack/"></script>',
+      `<script id="knowledge-pack-data" type="application/json" data-pack-base="knowledge-pack/">${payload}</script>`,
+    );
+    manifestInfo = ` + full point pack (${manifest.stats?.points || 0} points / ${manifest.stats?.documents || 0} docs)`;
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
+  await writeFile(join(root, 'dist/index.html'), finalHtml, 'utf8');
+  await writeFile(join(root, '知屿学习营地.html'), finalHtml, 'utf8');
   await writeFile(join(root, 'dist/.nojekyll'), '', 'utf8');
   await cp(join(root, 'docs'), join(root, 'dist/docs'), { recursive: true });
   await cp(join(root, 'assets'), join(root, 'dist/assets'), { recursive: true });
@@ -72,8 +85,9 @@ async function main() {
   }
 
   const kb = (Buffer.byteLength(html) / 1024).toFixed(1);
-  console.log(`Built dist/index.html and 知屿学习营地.html (${kb} KB each, fully self-contained).`);
-  console.log('Copied architecture docs to dist/docs for GitHub Pages.');
+  const finalKb = (Buffer.byteLength(finalHtml) / 1024).toFixed(1);
+  console.log(`Built dist/index.html and 知屿学习营地.html (${finalKb} KB${manifestInfo}; public shell ${kb} KB).`);
+  console.log('Copied architecture docs to dist for GitHub Pages (knowledge-pack is bundled by the Pages workflow).');
 }
 
 main().catch((error) => {

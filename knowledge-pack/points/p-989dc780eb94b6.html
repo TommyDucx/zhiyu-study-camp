@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4.5 例题</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 4.5 例题
+
+**例 7（讲义题 12，可直接用）**　点 $A(2,1)$，$F$ 是椭圆 $\dfrac{x^2}{9}+\dfrac{y^2}{5}=1$ 的**左焦点**，$P$ 是椭圆上任意点，求 $\lvert PF\rvert+\lvert PA\rvert$ 的最小值。
+
+**解：** $a=3$、$b=\sqrt5$、$c=\sqrt{9-5}=2$。左焦点 $F_1(-2,0)$，右焦点 $F_2(2,0)$。
+
+由椭圆定义 $\lvert PF_1\rvert+\lvert PF_2\rvert=2a=6$，故
+
+$$\lvert PF_1\rvert+\lvert PA\rvert=\left(6-\lvert PF_2\rvert\right)+\lvert PA\rvert=6+\left(\lvert PA\rvert-\lvert PF_2\rvert\right)$$
+
+在 $\triangle PAF_2$ 中，由三角不等式 $\lvert PA\rvert-\lvert PF_2\rvert\geq-\lvert AF_2\rvert$，而
+
+$$\lvert AF_2\rvert=\sqrt{(2-2)^2+(1-0)^2}=1$$
+
+所以
+
+$$\lvert PF_1\rvert+\lvert PA\rvert\geq6-1=5$$
+
+（当 $P$ 在 $AF_2$ 的延长线与椭圆的交点处取等号。）
+
+**答案：$5$。**
+
+> **关键一步：** 求"到一个焦点的距离 + 到定点的距离"的最小值，要把**焦点距离换成另一个焦点的距离**，凑成"两点之间线段最短"。
+
+**例 8（讲义题 13）**　椭圆 $C:\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\ (a>b>0)$ 的左、右焦点为 $F_1$、$F_2$，过 $F_2$ 作 $x$ 轴的垂线交 $C$ 于 $A$、$B$，$A$ 在第一象限，且 $\lvert AF_1\rvert=\sqrt2\lvert AF_2\rvert$。若 $P$ 是 $C$ 上的动点，求使 $\triangle PF_1F_2$ 为直角三角形的点 $P$ 的个数。
+
+**解：**
+
+**第一步：求离心率。** 过 $F_2(c,0)$ 的垂线交椭圆于 $A\left(c,\dfrac{b^2}{a}\right)$，故 $\lvert AF_2\rvert=\dfrac{b^2}{a}$；又 $\lvert AF_1\rvert=2a-\lvert AF_2\rvert=2a-\dfrac{b^2}{a}$。
+
+由 $\lvert AF_1\rvert=\sqrt2\lvert AF_2\rvert$：
+
+$$2a-\dfrac{b^2}{a}=\sqrt2\cdot\dfrac{b^2}{a}\quad\Longrightarrow\quad2a=\dfrac{(1+\sqrt2)b^2}{a}\quad\Longrightarrow\quad b^2=\dfrac{2a^2}{1+\sqrt2}=2a^2(\sqrt2-1)$$
+
+于是
+
+$$c^2=a^2-b^2=a^2\left[1-2(\sqrt2-1)\right]=a^2(3-2\sqrt2)=a^2(\sqrt2-1)^2$$
+
+$$c=a(\sqrt2-1)$$
+
+**第二步：分类讨论直角顶点。**
+
+- **直角在 $F_1$：** $P$ 在直线 $x=-c$ 上，与椭圆交于 $2$ 个点；
+- **直角在 $F_2$：** $P$ 在直线 $x=c$ 上，与椭圆交于 $2$ 个点；
+- **直角在 $P$：** $P$ 在以 $F_1F_2$ 为直径的圆 $x^2+y^2=c^2$ 上。与椭圆联立：
+
+$$\dfrac{x^2}{a^2}+\dfrac{c^2-x^2}{b^2}=1\quad\Longrightarrow\quad x^2\left(\dfrac{1}{a^2}-\dfrac{1}{b^2}\right)=1-\dfrac{c^2}{b^2}$$
+
+因为 $b<a$，左端系数 $\dfrac{1}{a^2}-\dfrac{1}{b^2}<0$；而 $b^2=0.8284a^2$、$c^2=0.1716a^2$，右端 $1-\dfrac{c^2}{b^2}=1-0.207>0$。异号，**无解**（圆在椭圆内部，不相交）。
+
+**第三步：计数。** 共 $2+2=4$ 个点。
+
+**答案：$4$（选项 C）。**
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

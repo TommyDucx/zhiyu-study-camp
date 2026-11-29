@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9.4 例题</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 9.4 例题
+
+**例 18（讲义题 28）**　抛物线 $C:y^2=2px$ 的焦点为 $F$，准线为 $l$，过 $F$ 的直线交 $C$ 于 $A$、$B$，过 $A$、$B$ 分别作 $l$ 的垂线，垂足为 $M$、$N$。若 $\overrightarrow{AF}=2\overrightarrow{FB}$，求 $S_{\triangle MNF}:S_{\triangle NBF}$。
+
+**解：** 设 $\lvert AF\rvert=m$、$\lvert BF\rvert=n$，由 $\overrightarrow{AF}=2\overrightarrow{FB}$ 得 $m=2n$。
+
+**第一步：用坐标表示。** 设 $A(x_1,y_1)$、$B(x_2,y_2)$，由抛物线定义 $\lvert AF\rvert=x_1+\dfrac p2$、$\lvert BF\rvert=x_2+\dfrac p2$，且
+
+$$y_1^2=2px_1,\qquad y_2^2=2px_2$$
+
+**第二步：用 $m=2n$ 定出 $x_2$。** 因 $A$、$F$、$B$ 共线且 $F$ 在 $x$ 轴上，三点的纵坐标满足 $y_1=-2y_2$（比值为 $2$ 且方向相反）。两边平方：$y_1^2=4y_2^2$，即 $2px_1=4\cdot2px_2$，故
+
+$$x_1=4x_2$$
+
+代入 $m=2n$：
+
+$$4x_2+\dfrac p2=2\left(x_2+\dfrac p2\right)\quad\Longrightarrow\quad2x_2=\dfrac p2\quad\Longrightarrow\quad x_2=\dfrac p4$$
+
+于是 $x_1=p$，$y_1^2=2p^2$，取 $y_1=p\sqrt2$、$y_2=-\dfrac{p\sqrt2}{2}$。
+
+**第三步：算两个三角形。**
+
+$M\left(-\dfrac p2,p\sqrt2\right)$、$N\left(-\dfrac p2,-\dfrac{p\sqrt2}{2}\right)$、$F\left(\dfrac p2,0\right)$。
+
+$MN$ 在准线上，$\lvert MN\rvert=p\sqrt2+\dfrac{p\sqrt2}{2}=\dfrac{3\sqrt2}{2}p$；$F$ 到准线的距离为 $p$：
+
+$$S_{\triangle MNF}=\dfrac12\cdot\dfrac{3\sqrt2}{2}p\cdot p=\dfrac{3\sqrt2}{4}p^2$$
+
+$NB$ 水平（$y$ 坐标相同），$\lvert NB\rvert=\dfrac p4-\left(-\dfrac p2\right)=\dfrac{3p}{4}$；$B$ 到准线的距离为 $\dfrac p4+\dfrac p2=\dfrac{3p}{4}$…… 取 $\triangle NBF$ 的底 $NB$ 与高（$F$ 到 $NB$ 的距离 $=\dfrac{p\sqrt2}{2}$）：
+
+$$S_{\triangle NBF}=\dfrac12\cdot\dfrac{3p}{4}\cdot\dfrac{p\sqrt2}{2}=\dfrac{3\sqrt2}{16}p^2$$
+
+$$\frac{S_{\triangle MNF}}{S_{\triangle NBF}}=\dfrac{3\sqrt2/4}{3\sqrt2/16}=4$$
+
+**答案：$4$ 倍。**
+
+> **关键：** 由 $\overrightarrow{AF}=2\overrightarrow{FB}$ 推出 $y_1=-2y_2$，再由 $y^2=2px$ 得 $x_1=4x_2$——**"焦半径之比 = 纵坐标之比"**是焦点弦问题的通用突破口。
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

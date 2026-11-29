@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>五、完全四边形与极线</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 五、完全四边形与极线
+
+**定理：** 设 $A$、$B$、$C$、$D$ 是曲线上的四点（内接完全四边形），三组对边的交点（**对角点**）为
+
+$$P=AB\cap CD,\qquad Q=AD\cap BC,\qquad R=AC\cap BD$$
+
+则**任一对角点的极线，是另外两个对角点所确定的直线**。即
+
+$$\ell_P=QR,\qquad \ell_Q=PR,\qquad \ell_R=PQ$$
+
+**证明（三步：前两步本节已证，第三步是射影几何的标准结论）：**
+
+**第一步（配极原理，已证）：** $Q\in\ell_P \Longleftrightarrow P\in\ell_Q$。所以要证 $\ell_P=QR$，只需证 $P$ 同时在 $\ell_Q$ 与 $\ell_R$ 上。
+
+**第二步（切点弦的对偶，已证）：** $Q=AD\cap BC$ 是两条弦的交点，由第一节推导二，$\ell_Q$ 就是"$A$、$D$ 处的两条切线的切点弦"与"$B$、$C$ 处的两条切线的切点弦"这两条直线——它们其实是**同一条**（都等于 $\ell_Q$）。这正是"四点共线于两条交线"的对偶表述。
+
+**第三步（Desargues 对偶）：** 对圆锥曲线的内接完全四边形，"$\ell_P$ 过 $Q$ 与 $R$"这一命题，等价于**射影平面上的 Desargues 定理在配极变换下的对偶形式**。它也是第七节「极线的几何作法」的理论依据。完整证明需要射影几何的交比与对合体系，**高中阶段作结论引用**（选填可直接用；解答题用"半代入 + 两点确定一线"的课内语言表达）。
+
+**数值核对（可手算复核，说明结论确实成立）：** 椭圆 $\dfrac{x^2}{4}+y^2=1$ 上取四点
+
+$$A(2,\,0),\quad B(1,\,0.866),\quad C(-1.879,\,0.342),\quad D(-0.684,\,-0.940)$$
+
+算出三个对角点
+
+$$P=AB\cap CD\;(-16.45,\ 15.98),\quad Q=AD\cap BC\;(8.238,\ 2.183),\quad R=AC\cap BD\;(0.329,\ 0.147)$$
+
+$P$ 的极线为 $\dfrac{-16.45x}{4}+15.98y=1$，即 $-4.113x+15.98y=1$。代入 $Q$、$R$：
+
+$$-4.113\times8.238+15.98\times2.183 = -33.88+34.88 = 1.00\;\checkmark$$
+
+$$-4.113\times0.329+15.98\times0.147 = -1.353+2.349 = 0.996\approx1\;\checkmark$$
+
+两点都满足，故 $\ell_P=QR$ 成立 ✓
+
+**用途（把"三线共点/三点共线"一步看穿）：**
+
+- 题目给"$P=AB\cap CD$ 是定点，求证 $AD$ 与 $BC$ 的交点在某定直线上" → 该定直线就是 $\ell_P$，半代入**一行写出**；
+- 反之，要证"$QR$ 过定点"，只需说明它是某个定点 $P$ 的极线。
+
+**例 4** 椭圆 $\dfrac{x^2}{9}+\dfrac{y^2}{4}=1$，$P(4,2)$ 在椭圆外，过 $P$ 作两条割线交椭圆于 $A,B$ 与 $C,D$。求证：$AD$ 与 $BC$ 的交点 $Q$ 在定直线 $\ell_P$ 上。
+
+**解：** 由完全四边形定理，$Q$ 的极线是 $P$ 与 $R$（$AC\cap BD$）的连线；而由配极原理，$Q$ 在 $\ell_P$ 上 $\Longleftrightarrow$ $P$ 在 $\ell_Q$ 上，即 $P$ 在 $QR$ 上。
+
+直接写 $\ell_P$：$\dfrac{4x}{9}+\dfrac{2y}{4}=1$，即 $\boxed{8x+9y=18}$。
+
+所以 $Q$ 恒在直线 $8x+9y=18$ 上——**一行写完**，无需联立任何方程。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

@@ -12,9 +12,11 @@ const engine = createEngine({
 });
 
 const at = (day = 22, hour = 10) => new Date(2026, 10, day, hour, 0, 0);
-const doc = (id, subject = '数学') => ({
-  documentId: `数学/复习/${id}.html`,
-  title: id,
+const point = (index, subject = '数学') => ({
+  pointId: `point-${subject}-${index}`,
+  documentPath: `${subject}/资料.html`,
+  headingId: `h-${index}`,
+  title: `知识点 ${index}`,
   subject,
   at: at(),
 });
@@ -23,81 +25,95 @@ function fresh() {
   return engine.defaultState('测试学员');
 }
 
-test('new state starts with a starter balance and no reading progress', () => {
+test('new state starts with a starter balance and no mastered points', () => {
   const state = fresh();
   const snapshot = engine.snapshot(state);
   assert.equal(snapshot.xp, 0);
   assert.equal(snapshot.coins, 30);
   assert.equal(snapshot.level.level, 1);
-  assert.equal(snapshot.uniqueDocuments, 0);
-  assert.deepEqual(snapshot.quests.progress, 0);
+  assert.equal(snapshot.masteredPoints, 0);
+  assert.equal(snapshot.quests.points, 0);
 });
 
-test('opening a document records an open but never grants reading XP', () => {
+test('opening a document records an open but never grants XP', () => {
   const state = fresh();
-  const result = engine.openDocument(state, doc('直线与圆'));
+  const result = engine.openDocument(state, {
+    documentId: '数学/资料/知识点.html',
+    title: '知识点',
+    subject: '数学',
+    at: at(),
+  });
   assert.equal(result.ok, true);
-  assert.equal(state.documents['数学/复习/直线与圆.html'].opens, 1);
-  assert.equal(state.documents['数学/复习/直线与圆.html'].reads, 0);
+  assert.equal(state.documents['数学/资料/知识点.html'].opens, 1);
   assert.equal(state.xp, 0);
+  assert.equal(state.coins, 30);
   assert.deepEqual(result.effects, []);
 });
 
-test('completing a document grants first-read XP and the first achievement', () => {
+test('mastering the first point grants point and first-achievement rewards', () => {
   const state = fresh();
-  const result = engine.completeDocument(state, doc('直线与圆'));
+  const result = engine.masterPoint(state, point(1));
   assert.equal(result.ok, true);
-  assert.equal(state.documents['数学/复习/直线与圆.html'].reads, 1);
-  assert.equal(state.xp, 55, '15 XP read + 30 XP first daily read + 10 XP first achievement');
-  assert.equal(state.coins, 47);
+  assert.equal(state.xp, 20, '10 point + 10 first achievement');
+  assert.equal(state.coins, 36, '3 point + 3 achievement');
+  assert.ok(state.points['point-数学-1']);
   assert.ok(state.achievements.first);
-  assert.deepEqual(engine.daily(state).reads, ['数学/复习/直线与圆.html']);
+  assert.deepEqual(engine.daily(state, dayKey(at())).points, ['point-数学-1']);
 });
 
-test('re-reading increments the read count but not the first-read reward', () => {
+test('mastering the same point twice is idempotent', () => {
   const state = fresh();
-  engine.completeDocument(state, doc('直线与圆'));
-  const afterFirst = state.xp;
-  engine.completeDocument(state, doc('直线与圆'));
-  assert.equal(state.documents['数学/复习/直线与圆.html'].reads, 2);
-  assert.equal(state.xp, afterFirst);
+  engine.masterPoint(state, point(1));
+  const xp = state.xp;
+  const coins = state.coins;
+  const again = engine.masterPoint(state, point(1));
+  assert.equal(again.ok, false);
+  assert.equal(again.reason, 'already-mastered');
+  assert.equal(state.xp, xp);
+  assert.equal(state.coins, coins);
 });
 
-test('two distinct documents complete the daily route only once', () => {
+test('three mastered points complete the first daily quest only once', () => {
   const state = fresh();
-  engine.completeDocument(state, doc('直线与圆'));
-  engine.completeDocument(state, doc('圆锥曲线'));
-  assert.equal(engine.quests(state).readOne, true);
-  assert.equal(engine.quests(state).readTwo, true);
-  assert.equal(state.xp, 95);
-  assert.equal(state.coins, 59);
+  engine.masterPoint(state, point(1));
+  engine.masterPoint(state, point(2));
+  engine.masterPoint(state, point(3));
+  assert.equal(engine.quests(state, dayKey(at())).three, true);
+  assert.equal(state.xp, 70);
+  assert.equal(state.coins, 52);
+  const repeat = engine.masterPoint(state, point(3));
+  assert.equal(repeat.ok, false);
+  assert.equal(state.xp, 70);
+});
+
+test('six points plus check-in and chest complete the daily route', () => {
+  const state = fresh();
+  for (let index = 1; index <= 6; index += 1) engine.masterPoint(state, point(index));
+  assert.equal(state.xp, 125, '6 points + first + three + six rewards');
+  assert.equal(engine.quests(state, dayKey(at())).six, true);
+  assert.equal(engine.quests(state, dayKey(at())).allDone, false);
 
   const checked = engine.checkIn(state, { at: at() });
   assert.equal(checked.ok, true);
-  assert.equal(state.xp, 155, 'adds check-in and the all-route bonus');
-  assert.equal(state.coins, 84);
-  assert.equal(engine.quests(state).allDone, true);
+  assert.equal(state.xp, 185);
+  assert.equal(state.coins, 94);
+  assert.equal(engine.quests(state, dayKey(at())).allDone, true);
 
-  const repeated = engine.checkIn(state, { at: at() });
-  assert.equal(repeated.ok, false);
-  assert.equal(state.xp, 155);
+  const opened = engine.openChest(state, { at: at() });
+  assert.equal(opened.ok, true);
+  assert.equal(state.xp, 205);
+  assert.equal(state.coins, 104);
+  const again = engine.openChest(state, { at: at() });
+  assert.equal(again.ok, false);
 });
 
-test('daily chest stays locked until all three quests are complete and opens once', () => {
+test('daily chest stays locked before all three quests are complete', () => {
   const state = fresh();
-  engine.completeDocument(state, doc('直线与圆'));
+  engine.masterPoint(state, point(1));
+  engine.masterPoint(state, point(2));
   const locked = engine.openChest(state, { at: at() });
   assert.equal(locked.ok, false);
   assert.equal(locked.reason, 'chest-locked');
-
-  engine.completeDocument(state, doc('圆锥曲线'));
-  engine.checkIn(state, { at: at() });
-  const opened = engine.openChest(state, { at: at() });
-  assert.equal(opened.ok, true);
-  const after = state.xp;
-  const again = engine.openChest(state, { at: at() });
-  assert.equal(again.ok, false);
-  assert.equal(state.xp, after);
 });
 
 test('streak is calculated across consecutive calendar days', () => {
@@ -105,27 +121,22 @@ test('streak is calculated across consecutive calendar days', () => {
   engine.checkIn(state, { at: at(20) });
   engine.checkIn(state, { at: at(21) });
   engine.checkIn(state, { at: at(22) });
-  assert.equal(engine.metrics(state).streak, 3);
-  assert.equal(engine.metrics(state).bestStreak, 3);
-  assert.ok(state.achievements.streak3, 'the 3-day achievement unlocks automatically');
+  assert.equal(engine.currentStreak(state, dayKey(at(22))), 3);
+  assert.equal(engine.bestStreak(state), 3);
+  assert.ok(state.achievements.streak3);
 });
 
-test('five subjects unlock the subject-wide achievement', () => {
+test('mastering one point in five subjects unlocks the subject achievement', () => {
   const state = fresh();
   const subjects = ['语文', '数学', '物理', '化学', '生物'];
   subjects.forEach((subject, index) => {
-    engine.completeDocument(state, {
-      documentId: `${subject}/总览.html`,
-      title: `${subject}总览`,
-      subject,
-      at: at(22, 9 + index),
-    });
+    engine.masterPoint(state, point(index + 1, subject));
   });
   assert.equal(engine.metrics(state).subjectsSeen, 5);
   assert.ok(state.achievements.collector);
 });
 
-test('rewards enforce balance, duplicate ownership and a repeatable item', () => {
+test('rewards enforce balance, duplicate ownership and repeatable items', () => {
   const state = fresh();
   state.coins = 500;
   const first = engine.redeem(state, { rewardId: 'frame', at: at() });
@@ -148,24 +159,25 @@ test('rewards enforce balance, duplicate ownership and a repeatable item', () =>
   assert.equal(poor.reason, 'insufficient-coins');
 });
 
-test('normalization rejects unknown subjects and de-duplicates daily reads', () => {
+test('normalization rejects unfinished points and de-duplicates daily points', () => {
   const state = engine.normalize({
     xp: -10,
     coins: '12',
-    documents: {
-      '数学/圆锥曲线.html': { opens: '2', reads: '1', subject: '数学', title: '圆锥曲线' },
-      '伪学科/坏资料.html': { reads: 99, subject: '伪学科' },
+    points: {
+      good: { documentPath: '数学/资料.html', title: '已掌握', subject: '数学', masteredAt: '2026-11-22T02:00:00.000Z' },
+      bad: { documentPath: '数学/资料.html', title: '没有时间', subject: '数学' },
     },
     daily: {
-      '2026-11-22': { reads: ['数学/圆锥曲线.html', '数学/圆锥曲线.html', '伪学科/坏资料.html'] },
-      nonsense: { reads: ['数学/圆锥曲线.html'] },
+      '2026-11-22': { points: ['good', 'good', 'bad'] },
+      nonsense: { points: ['good'] },
     },
     profile: { name: '  ', theme: 'neon' },
   });
   assert.equal(state.xp, 0);
   assert.equal(state.coins, 12);
-  assert.equal(state.documents['伪学科/坏资料.html'].subject, '');
-  assert.deepEqual(state.daily['2026-11-22'].reads, ['数学/圆锥曲线.html', '伪学科/坏资料.html']);
+  assert.ok(state.points.good);
+  assert.equal(state.points.bad, undefined);
+  assert.deepEqual(state.daily['2026-11-22'].points, ['good', 'bad']);
   assert.equal(Object.hasOwn(state.daily, 'nonsense'), false);
   assert.equal(state.profile.name, '本机访客');
   assert.equal(state.profile.theme, 'paper');
@@ -180,6 +192,15 @@ test('levels use a quadratic curve and expose progress within the current level'
   assert.equal(info.current, 50);
   assert.equal(info.needed, 200);
   assert.equal(data.LEVEL_NAMES[0], '新芽');
+});
+
+test('point IDs are isolated per document and daily counts stay unique', () => {
+  const state = fresh();
+  engine.masterPoint(state, { ...point(1), pointId: 'doc-a::h1' });
+  engine.masterPoint(state, { ...point(1), pointId: 'doc-b::h1' });
+  assert.equal(engine.metrics(state).masteredPoints, 2);
+  assert.equal(engine.metrics(state).masteredDocuments, 1);
+  assert.deepEqual(engine.daily(state, dayKey(at())).points, ['doc-a::h1', 'doc-b::h1']);
 });
 
 test('dayKey is local-calendar based and addDays crosses month boundaries', () => {

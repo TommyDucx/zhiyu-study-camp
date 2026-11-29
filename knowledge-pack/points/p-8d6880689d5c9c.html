@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4.2 由第二定义推出标准方程（完整）</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 4.2 由第二定义推出标准方程（完整）
+
+以椭圆为例：取焦点 $F(c,0)$、准线 $x=\dfrac{a^2}{c}$，且 $e=\dfrac ca$。
+
+设 $P(x,y)$，由 $\dfrac{\sqrt{(x-c)^2+y^2}}{\left\lvert x-\dfrac{a^2}{c}\right\rvert}=\dfrac ca$，两边平方：
+
+$$(x-c)^2+y^2=\dfrac{c^2}{a^2}\left(x-\dfrac{a^2}{c}\right)^2$$
+
+**左端** $=x^2-2cx+c^2+y^2$。
+
+**右端** $=\dfrac{c^2}{a^2}\left(x^2-\dfrac{2a^2}{c}x+\dfrac{a^4}{c^2}\right)=\dfrac{c^2}{a^2}x^2-2cx+a^2$。
+
+两式相等，$-2cx$ 相消：
+
+$$x^2\left(1-\dfrac{c^2}{a^2}\right)+y^2=a^2-c^2$$
+
+即
+
+$$\dfrac{a^2-c^2}{a^2}x^2+y^2=a^2-c^2\quad\Longrightarrow\quad\dfrac{x^2}{a^2}+\dfrac{y^2}{a^2-c^2}=1$$
+
+令 $b^2=a^2-c^2$，得 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$。证毕。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

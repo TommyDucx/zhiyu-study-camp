@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三、极线过定点定理</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 三、极线过定点定理
+
+**定理：** 若点 $P$ 在**定直线** $l:ux+vy+w=0$ 上运动，则 $P$ 的极线**恒过定点** $Q\left(-\dfrac{a^2u}{w},-\dfrac{b^2v}{w}\right)$（$w\neq0$）；反之，若极线恒过定点，则 $P$ 在定直线上运动。
+
+**证明：** 设 $P(x_0,y_0)$ 在 $l$ 上，即 $ux_0+vy_0+w=0$，也就是 $ux_0+vy_0=-w$。
+
+$P$ 的极线是 $\dfrac{x_0x}{a^2}+\dfrac{y_0y}{b^2}=1$。要找与 $P$ 无关的定点 $(X,Y)$，即要求对所有满足上式的 $(x_0,y_0)$ 都有
+
+$$\frac{X}{a^2}x_0+\frac{Y}{b^2}y_0=1$$
+
+比较两个关于 $(x_0,y_0)$ 的一次式，它们必须成比例：存在 $\lambda$ 使
+
+$$\frac{X}{a^2}=\lambda u,\qquad \frac{Y}{b^2}=\lambda v,\qquad 1=\lambda(-w)$$
+
+由第三式 $\lambda=-\dfrac1w$，代回得
+
+$$X=-\frac{a^2u}{w},\qquad Y=-\frac{b^2v}{w} \qquad\blacksquare$$
+
+> **$w=0$ 的情形：** 此时 $l$ 过原点，$P$ 的极线是一族**平行线**（"定点"在无穷远处）。这与"过定点的退化形式是平行线族"是同一件事。
+
+**这就是"极线化归"的全部原理**：把"动直线过定点"翻译成"动点在定直线上"，或者反过来。证明过定点时，只需**算出两个特殊位置的极线、求它们的交点**即可。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

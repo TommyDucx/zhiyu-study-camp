@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9.2 面积公式（两种证明）</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 9.2 面积公式（两种证明）
+
+**公式：**
+
+$$\boxed{S=b^2\tan\dfrac\theta2=c\lvert y_0\rvert}$$
+
+**证明一（余弦定理 + 三角恒等变换）：**
+
+由余弦定理：
+
+$$4c^2=r_1^2+r_2^2-2r_1r_2\cos\theta=(r_1+r_2)^2-2r_1r_2(1+\cos\theta)$$
+
+代入 $r_1+r_2=2a$：
+
+$$4c^2=4a^2-2r_1r_2(1+\cos\theta)\quad\Longrightarrow\quad r_1r_2=\dfrac{4(a^2-c^2)}{2(1+\cos\theta)}=\dfrac{2b^2}{1+\cos\theta}$$
+
+于是
+
+$$S=\dfrac12r_1r_2\sin\theta=\dfrac{b^2\sin\theta}{1+\cos\theta}=b^2\tan\dfrac\theta2$$
+
+（最后一步用了半角公式 $\dfrac{\sin\theta}{1+\cos\theta}=\tan\dfrac\theta2$。）
+
+**证明二（用坐标）：** $\triangle PF_1F_2$ 以 $F_1F_2$ 为底，高为 $\lvert y_0\rvert$：
+
+$$S=\dfrac12\cdot2c\cdot\lvert y_0\rvert=c\lvert y_0\rvert$$
+
+两式相等，即 $b^2\tan\dfrac\theta2=c\lvert y_0\rvert$。证毕。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

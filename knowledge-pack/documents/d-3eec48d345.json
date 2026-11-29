@@ -1,0 +1,594 @@
+{
+  "id": "d-3eec48d345",
+  "source": "化学/必修一/全书汇总（速览版）.html",
+  "fileName": "全书汇总（速览版）.html",
+  "title": "全书汇总",
+  "pageTitle": "必修一《化学物质及其变化》 全书汇总（速览版）",
+  "subject": "化学",
+  "folderPath": "必修一",
+  "sourceModified": 1795274736934.7769,
+  "css": "styles/d-3eec48d345.css",
+  "points": [
+    {
+      "id": "p-b6e006fb7eb1ec",
+      "title": "01-第1章-物质及其变化",
+      "level": 3,
+      "order": 0,
+      "file": "points/p-b6e006fb7eb1ec.html",
+      "headingPath": [
+        "01第一部分 四章思维导图"
+      ],
+      "excerpt": "01-第1章-物质及其变化 必修一第 1 章物质及其变化物质的分类· 树状分类：物质→混合物/纯净物；纯净物→单质/化合物；化合物→氧化物/酸/碱/盐· 交叉分类：同一物质可从不同角度分类（如 Na2CO3 既是钠盐又是碳酸盐）· 酸性氧化物与碱反应；碱性氧化物与酸反应；Al2O3 是两性氧化物· 不成盐氧化物：CO、NO、H2O酸性氧化物不一定是非金属氧化物（如 Mn2O7）；金属氧化物不一定是碱性氧化物（如 Al2O3、Na2O 2）分散系与胶体· 分类依据：分散质粒子直径。溶液 <1 nm、胶体 1~100 "
+    },
+    {
+      "id": "p-e05758677c5d1b",
+      "title": "02-第2章-海水中的重要元素",
+      "level": 3,
+      "order": 1,
+      "file": "points/p-e05758677c5d1b.html",
+      "headingPath": [
+        "01第一部分 四章思维导图"
+      ],
+      "excerpt": "02-第2章-海水中的重要元素 必修一第 2 章钠和氯钠的性质· 物理性质：银白色、质软、密度比水小比煤油大、熔点低· 保存在煤油中（隔绝空气与水）· 常温与 O2：4Na + O2 = 2Na2O（白色）· 点燃与 O2：2Na + O2 = Na2O2（淡黄色）· 与水：2Na + 2H2O = 2NaOH + H2↑钠与水反应的离子方程式中钠写 Na，不写 Na+；水不拆五大现象：浮、熔、游、响、红钠投入盐溶液是「先水后盐」，不置换出金属钠的化合物· Na2O：白色，碱性氧化物，Na2O + H2O = 2N"
+    },
+    {
+      "id": "p-3cd648886e11ce",
+      "title": "03-第3章-铁-金属材料",
+      "level": 3,
+      "order": 2,
+      "file": "points/p-3cd648886e11ce.html",
+      "headingPath": [
+        "01第一部分 四章思维导图"
+      ],
+      "excerpt": "03-第3章-铁-金属材料 必修一第 3 章铁 金属材料铁三角Fe/Fe2+/Fe3+· Fe → Fe2+：弱氧化剂（H+、Cu2+、S、I2）· Fe → Fe3+：强氧化剂（Cl2、HNO3、浓 H2SO4）· Fe2+ → Fe3+：氧化剂（Cl2、O2、H2O2）· Fe3+ → Fe2+：还原剂（Fe、Cu、I−、S2−）· 核心反应：2Fe3+ + Fe = 3Fe2+；2Fe3+ + Cu = 2Fe2+ + Cu2+铁与盐酸生成 Fe2+，与 Cl2 生成 Fe3+Fe3+ 遇「铁、铜、碘离子、硫"
+    },
+    {
+      "id": "p-9bbff9e6fb3a0d",
+      "title": "04-第4章-物质结构-元素周期律",
+      "level": 3,
+      "order": 3,
+      "file": "points/p-9bbff9e6fb3a0d.html",
+      "headingPath": [
+        "01第一部分 四章思维导图"
+      ],
+      "excerpt": "04-第4章-物质结构-元素周期律 必修一第 4 章物质结构元素周期律原子结构· 原子 = 原子核（质子 + 中子）+ 核外电子· 质量数 A = 质子数 Z + 中子数 N· 原子电中性：质子数 = 核外电子数 = 核电荷数 = 原子序数· 阳离子电子数 = Z − n；阴离子电子数 = Z + n· 核素：一定数目质子和中子的一种原子质量数是整数，相对原子质量是加权平均值（可小数）离子电子数要按电荷数加减，别直接用 Z同位素· 定义：质子数相同、中子数不同的同一元素的不同原子· 氢的三种同位素：氕 11H、氘 "
+    },
+    {
+      "id": "p-2a8633474480a8",
+      "title": "01-第1章-物质及其变化",
+      "level": 3,
+      "order": 4,
+      "file": "points/p-2a8633474480a8.html",
+      "headingPath": [
+        "02第二部分 规律与结论速记"
+      ],
+      "excerpt": "01-第1章-物质及其变化 ① 分类的三个「唯一判据」 判断对象唯一判据溶液 / 胶体 / 浊液分散质粒子直径胶体 / 溶液丁达尔效应电解质 / 非电解质是否本身在水溶液或熔融态下电离 ② 电解质口气表 说法正误铜是电解质×（单质）盐酸是电解质×（混合物）COX2\\ce{CO2}COX2​ 是电解质×（本身不电离）BaSOX4\\ce{BaSO4}BaSOX4​ 是强电解质√（难溶但溶解部分完全电离）强电解质溶液导电一定强×（看离子浓度） ③ 离子方程式「四查」 查拆、查电荷、查产物、查少量过量。 ④ 氧化还原一句话"
+    },
+    {
+      "id": "p-c7e31391893711",
+      "title": "02-第2章-海水中的重要元素",
+      "level": 3,
+      "order": 5,
+      "file": "points/p-c7e31391893711.html",
+      "headingPath": [
+        "02第二部分 规律与结论速记"
+      ],
+      "excerpt": "02-第2章-海水中的重要元素 ① 钠的「五浮熔游响红」 浮（比水轻）、熔（熔点低、放热）、游（HX2\\ce{H2}HX2​ 推动）、响（爆鸣）、红（生成碱）。 ② 钠的两个「条件反应」 条件与 OX2\\ce{O2}OX2​ 的产物常温NaX2O\\ce{Na2O}NaX2​O（白色）点燃NaX2OX2\\ce{Na2O2}NaX2​OX2​（淡黄色） ③ 三种钠盐的转化链 NaX2COX3⇌Δ或 NaOHCOX2+HX2ONaHCOX3\\ce{Na2CO3 <=>[CO2 + H2O][\\Delta 或 NaOH] "
+    },
+    {
+      "id": "p-9e6381615b055c",
+      "title": "03-第3章-铁-金属材料",
+      "level": 3,
+      "order": 6,
+      "file": "points/p-9e6381615b055c.html",
+      "headingPath": [
+        "02第二部分 规律与结论速记"
+      ],
+      "excerpt": "03-第3章-铁-金属材料 ① 铁的两个价态：看氧化剂「强弱」 氧化剂产物HX+\\ce{H+}HX+、CuX2+\\ce{Cu^2+}CuX2+、S\\ce{S}S、IX2\\ce{I2}IX2​（弱）FeX2+\\ce{Fe^2+}FeX2+ClX2\\ce{Cl2}ClX2​、HNOX3\\ce{HNO3}HNOX3​、浓 HX2SOX4\\ce{H2SO4}HX2​SOX4​（强）FeX3+\\ce{Fe^3+}FeX3+ ② FeX3+\\ce{Fe^3+}FeX3+ 的「四个还原剂」 铁、铜、碘离子、硫离子 —— 遇 Fe"
+    },
+    {
+      "id": "p-fe94a826e2fef5",
+      "title": "04-第4章-物质结构-元素周期律",
+      "level": 3,
+      "order": 7,
+      "file": "points/p-fe94a826e2fef5.html",
+      "headingPath": [
+        "02第二部分 规律与结论速记"
+      ],
+      "excerpt": "04-第4章-物质结构-元素周期律 ① 原子的两个核心等式 A=Z+N原子：电子数=ZA = Z + N \\qquad \\text{原子：电子数} = ZA=Z+N原子：电子数=Z 离子：阳离子电子数 =Z−n= Z - n=Z−n；阴离子电子数 =Z+n= Z + n=Z+n。 ② 同位素的两条判据 质子数相同、中子数不同 —— 缺一不可。 ③ 核外电子排布三条铁律 每层最多 2n22n^22n2；最外层 ≤8\\le 8≤8（K 层为最外层时 ≤2\\le 2≤2）；次外层 ≤18\\le 18≤18。 ④ 周期表两"
+    },
+    {
+      "id": "p-379910a9cafd23",
+      "title": "01-第1章-物质及其变化",
+      "level": 3,
+      "order": 8,
+      "file": "points/p-379910a9cafd23.html",
+      "headingPath": [
+        "03第三部分 易错总集"
+      ],
+      "excerpt": "01-第1章-物质及其变化 #易错点正确认识1认为胶体的本质特征是丁达尔效应本质特征是粒子直径 1~100 nm；丁达尔效应只是区分方法2说「胶体带电」胶体不带电，是胶体粒子带电3用 NaOH\\ce{NaOH}NaOH 制 Fe(OH)X3\\ce{Fe(OH)3}Fe(OH)X3​ 胶体必须用沸水滴加饱和 FeClX3\\ce{FeCl3}FeClX3​ 溶液4长时间煮沸制胶体会聚沉，出现红褐色后立即停止5用过滤法分离胶体与溶液应使用半透膜渗析6认为「能导电的物质就是电解质」金属、石墨能导电但既不是电解质也不是非电解"
+    },
+    {
+      "id": "p-bae5a1c9449cb7",
+      "title": "02-第2章-海水中的重要元素",
+      "level": 3,
+      "order": 9,
+      "file": "points/p-bae5a1c9449cb7.html",
+      "headingPath": [
+        "03第三部分 易错总集"
+      ],
+      "excerpt": "02-第2章-海水中的重要元素 #易错点正确认识1认为钠保存在水中或空气中必须保存在煤油中2钠与水反应时把钠写成 NaX+\\ce{Na+}NaX+钠是单质，写 Na\\ce{Na}Na3认为钠与 OX2\\ce{O2}OX2​ 反应只生成 NaX2O\\ce{Na2O}NaX2​O点燃时生成 NaX2OX2\\ce{Na2O2}NaX2​OX2​4认为 NaX2OX2\\ce{Na2O2}NaX2​OX2​ 是碱性氧化物不是（与酸反应还放出 OX2\\ce{O2}OX2​）5认为 NaX2OX2\\ce{Na2O2}NaX2​O"
+    },
+    {
+      "id": "p-716f6c15274f5a",
+      "title": "03-第3章-铁-金属材料",
+      "level": 3,
+      "order": 10,
+      "file": "points/p-716f6c15274f5a.html",
+      "headingPath": [
+        "03第三部分 易错总集"
+      ],
+      "excerpt": "03-第3章-铁-金属材料 #易错点正确认识1认为铁与盐酸反应生成 FeClX3\\ce{FeCl3}FeClX3​生成 FeClX2\\ce{FeCl2}FeClX2​（HX+\\ce{H+}HX+ 是弱氧化剂）2认为铁与 ClX2\\ce{Cl2}ClX2​ 反应生成 FeClX2\\ce{FeCl2}FeClX2​生成 FeClX3\\ce{FeCl3}FeClX3​3认为铁与浓硫酸常温下反应常温钝化，不继续反应4认为 FeX3OX4\\ce{Fe3O4}FeX3​OX4​ 是碱性氧化物不是（组成可看作 FeO ⋅ FeX"
+    },
+    {
+      "id": "p-824bbecfecec16",
+      "title": "04-第4章-物质结构-元素周期律",
+      "level": 3,
+      "order": 11,
+      "file": "points/p-824bbecfecec16.html",
+      "headingPath": [
+        "03第三部分 易错总集"
+      ],
+      "excerpt": "04-第4章-物质结构-元素周期律 #易错点正确认识1把「质量数」当成「相对原子质量」质量数是整数（质子数 + 中子数）2认为同位素的质子数不同同位素质子数相同、中子数不同3认为同位素的化学性质差异很大化学性质几乎完全相同，物理性质有差异4认为同位素的物理性质也相同质量、放射性等不同5认为 K 层作为最外层能排 8 个电子K 层为最外层时最多 2 个6把钾的排布写成 2, 8, 9应为 2, 8, 8, 17把钙的排布写成 2, 8, 10应为 2, 8, 8, 28认为每层最多容纳 n2n^2n2 个电子是 2n"
+    },
+    {
+      "id": "p-7ceaf788654e58",
+      "title": "01-第1章-物质及其变化",
+      "level": 3,
+      "order": 12,
+      "file": "points/p-7ceaf788654e58.html",
+      "headingPath": [
+        "04第四部分 易错自测（判断题 + 答案）"
+      ],
+      "excerpt": "01-第1章-物质及其变化 判断正误，并说明理由。 胶体的本质特征是能产生丁达尔效应。分散系的分类依据是分散质粒子直径的大小。胶体粒子带电，所以胶体带电。制备 Fe(OH)X3\\ce{Fe(OH)3}Fe(OH)X3​ 胶体时，向 NaOH\\ce{NaOH}NaOH 溶液中滴加饱和 FeClX3\\ce{FeCl3}FeClX3​ 溶液。溶液和胶体都能透过滤纸，也都能透过半透膜。铜、石墨、盐酸都能导电，所以它们都是电解质。COX2\\ce{CO2}COX2​、SOX2\\ce{SO2}SOX2​、NHX3\\ce{NH3}"
+    },
+    {
+      "id": "p-d0d88cf8324d03",
+      "title": "02-第2章-海水中的重要元素",
+      "level": 3,
+      "order": 13,
+      "file": "points/p-d0d88cf8324d03.html",
+      "headingPath": [
+        "04第四部分 易错自测（判断题 + 答案）"
+      ],
+      "excerpt": "02-第2章-海水中的重要元素 判断正误，并说明理由。 钠应保存在煤油中，因为钠的密度比煤油大。钠在常温下与氧气反应生成 NaX2OX2\\ce{Na2O2}NaX2​OX2​。钠与水反应时，钠浮在水面上，熔成小球，四处游动，发出嘶嘶声，溶液变红。钠与水反应的离子方程式为 2 Na+2 HX2O=2 NaX++2 OHX−+HX2↑\\ce{2Na + 2H2O = 2Na+ + 2OH- + H2 ^}2Na+2HX2​O=2NaX++2OHX−+HX2​↑。NaX2OX2\\ce{Na2O2}NaX2​OX2​ 是碱"
+    },
+    {
+      "id": "p-37516cb3cf7928",
+      "title": "03-第3章-铁-金属材料",
+      "level": 3,
+      "order": 14,
+      "file": "points/p-37516cb3cf7928.html",
+      "headingPath": [
+        "04第四部分 易错自测（判断题 + 答案）"
+      ],
+      "excerpt": "03-第3章-铁-金属材料 判断正误，并说明理由。 铁与稀盐酸反应生成 FeClX3\\ce{FeCl3}FeClX3​ 和 HX2\\ce{H2}HX2​。铁在氯气中燃烧生成 FeClX3\\ce{FeCl3}FeClX3​。常温下，铁与浓硫酸不反应，是因为铁与浓硫酸不发生任何变化。FeX3OX4\\ce{Fe3O4}FeX3​OX4​ 是一种碱性氧化物。FeX3OX4\\ce{Fe3O4}FeX3​OX4​ 与稀盐酸反应时，FeX3OX4\\ce{Fe3O4}FeX3​OX4​ 既作氧化剂又作还原剂。向 FeSOX4\\ce"
+    },
+    {
+      "id": "p-e2ea1a3131c179",
+      "title": "04-第4章-物质结构-元素周期律",
+      "level": 3,
+      "order": 15,
+      "file": "points/p-e2ea1a3131c179.html",
+      "headingPath": [
+        "04第四部分 易错自测（判断题 + 答案）"
+      ],
+      "excerpt": "04-第4章-物质结构-元素周期律 判断正误，并说明理由。 原子的质量数等于质子数加中子数，也等于该原子的相对原子质量。同位素是指质子数相同、中子数不同的同一元素的不同原子。11H^{1}_{1}\\text{H}11​H、12H^{2}_{1}\\text{H}12​H、13H^{3}_{1}\\text{H}13​H 是三种不同的元素。同位素的化学性质几乎相同，物理性质也完全相同。核外电子排布时，最外层电子数不能超过 8 个。钾原子的核外电子排布为 2, 8, 9。每层最多容纳的电子数为 n2n^2n2。元素周期表共"
+    },
+    {
+      "id": "p-7a376497d8f9d9",
+      "title": "表 1 物质分类速查",
+      "level": 4,
+      "order": 16,
+      "file": "points/p-7a376497d8f9d9.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "01-第1章-物质及其变化"
+      ],
+      "excerpt": "表 1 物质分类速查 概念判据 / 要点混合物 vs 纯净物是否由一种物质组成单质 vs 化合物是否由一种元素组成酸性氧化物与碱反应生成盐和水（多数非金属氧化物）碱性氧化物与酸反应生成盐和水（多数金属氧化物）两性氧化物AlX2OX3\\ce{Al2O3}AlX2​OX3​，既能与酸又能与碱反应不成盐氧化物CO\\ce{CO}CO、NO\\ce{NO}NO、HX2O\\ce{H2O}HX2​O"
+    },
+    {
+      "id": "p-dd529b90361e97",
+      "title": "表 2 分散系速查",
+      "level": 4,
+      "order": 17,
+      "file": "points/p-dd529b90361e97.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "01-第1章-物质及其变化"
+      ],
+      "excerpt": "表 2 分散系速查 分散系粒子直径滤纸半透膜丁达尔效应溶液<1 nm< 1\\ \\text{nm}<1 nm能能无胶体1∼100 nm1\\sim100\\ \\text{nm}1∼100 nm能不能有浊液>100 nm> 100\\ \\text{nm}>100 nm不能不能无（不透明） 胶体的性质：丁达尔效应（区分胶体和溶液）、布朗运动、电泳、聚沉。"
+    },
+    {
+      "id": "p-af85deb9805ccf",
+      "title": "表 3 电解质速查",
+      "level": 4,
+      "order": 18,
+      "file": "points/p-af85deb9805ccf.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "01-第1章-物质及其变化"
+      ],
+      "excerpt": "表 3 电解质速查 类别判据实例强电解质完全电离（===）强酸、强碱、大多数盐弱电解质部分电离（⇌\\rightleftharpoons⇌）弱酸、弱碱、水非电解质两态都不导电多数有机物、COX2\\ce{CO2}COX2​、SOX2\\ce{SO2}SOX2​、NHX3\\ce{NH3}NHX3​都不是单质、混合物Cu\\ce{Cu}Cu、ClX2\\ce{Cl2}ClX2​、盐酸"
+    },
+    {
+      "id": "p-d0c2654b8efc21",
+      "title": "表 4 离子方程式拆写速查",
+      "level": 4,
+      "order": 19,
+      "file": "points/p-d0c2654b8efc21.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "01-第1章-物质及其变化"
+      ],
+      "excerpt": "表 4 离子方程式拆写速查 拆成离子保留化学式强酸、强碱、可溶性盐弱酸、弱碱、难溶盐、气体、水、单质、氧化物 四查：查拆、查电荷、查产物、查少量过量。"
+    },
+    {
+      "id": "p-59543e4ccedfd1",
+      "title": "表 5 离子共存速查",
+      "level": 4,
+      "order": 20,
+      "file": "points/p-59543e4ccedfd1.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "01-第1章-物质及其变化"
+      ],
+      "excerpt": "表 5 离子共存速查 不能共存的原因典型组合生成沉淀BaX2+\\ce{Ba^2+ }BaX2+ 与 SOX4X2−\\ce{SO4^2-}SOX4​X2−；AgX+\\ce{Ag+}AgX+ 与 ClX−\\ce{Cl-}ClX−生成气体HX+\\ce{H+}HX+ 与 COX3X2−\\ce{CO3^2-}COX3​X2−；NHX4X+\\ce{NH4+}NHX4​X+ 与 OHX−\\ce{OH-}OHX−（加热）生成弱电解质HX+\\ce{H+}HX+ 与 CHX3COOX−\\ce{CH3COO-}CHX3​COOX−；OH"
+    },
+    {
+      "id": "p-149219d6e3f2ac",
+      "title": "表 6 氧化还原速查",
+      "level": 4,
+      "order": 21,
+      "file": "points/p-149219d6e3f2ac.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "01-第1章-物质及其变化"
+      ],
+      "excerpt": "表 6 氧化还原速查 项目内容本质电子的转移（得失或偏移）特征元素化合价的升降还原剂升价、失电子、被氧化、发生氧化反应、得氧化产物氧化剂降价、得电子、被还原、发生还原反应、得还原产物口诀升失氧、降得还；若说剂，正相反强弱判断氧化性：氧化剂 >>> 氧化产物；还原性：还原剂 >>> 还原产物"
+    },
+    {
+      "id": "p-f5e1e4101e1a11",
+      "title": "表 7 四大基本反应类型与氧化还原的关系",
+      "level": 4,
+      "order": 22,
+      "file": "points/p-f5e1e4101e1a11.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "01-第1章-物质及其变化"
+      ],
+      "excerpt": "表 7 四大基本反应类型与氧化还原的关系 反应类型是否氧化还原置换反应一定是化合反应不一定（如 CaO+HX2O\\ce{CaO + H2O}CaO+HX2​O 不是）分解反应不一定（如 CaCOX3\\ce{CaCO3}CaCOX3​ 分解不是）复分解反应一定不是"
+    },
+    {
+      "id": "p-7a66fd01d60886",
+      "title": "表 8 常见氧化剂、还原剂速查",
+      "level": 4,
+      "order": 23,
+      "file": "points/p-7a66fd01d60886.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "01-第1章-物质及其变化"
+      ],
+      "excerpt": "表 8 常见氧化剂、还原剂速查 类别物质常见氧化剂OX2\\ce{O2}OX2​、ClX2\\ce{Cl2}ClX2​、浓 HX2SOX4\\ce{H2SO4}HX2​SOX4​、HNOX3\\ce{HNO3}HNOX3​、KMnOX4\\ce{KMnO4}KMnOX4​、FeClX3\\ce{FeCl3}FeClX3​、HX2OX2\\ce{H2O2}HX2​OX2​常见还原剂Al\\ce{Al}Al、Zn\\ce{Zn}Zn、Fe\\ce{Fe}Fe、HX2\\ce{H2}HX2​、CO\\ce{CO}CO、C\\ce{C}C、KI\\c"
+    },
+    {
+      "id": "p-add4cac1b55a1f",
+      "title": "表 9 考前 30 秒自查",
+      "level": 4,
+      "order": 24,
+      "file": "points/p-add4cac1b55a1f.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "01-第1章-物质及其变化"
+      ],
+      "excerpt": "表 9 考前 30 秒自查 [ ] 胶体的本质特征写的是「粒子直径」还是「丁达尔效应」？[ ] 「胶体粒子带电」写对了吗？（不是「胶体带电」）[ ] 离子方程式里的弱酸、难溶盐、气体、水都没拆吗？[ ] 电荷守恒查了吗？（两边电荷总数相等）[ ] 题目里的「无色」「使石蕊变红」「加入铝粉」这些暗线都读出来了吗？[ ] 铁与盐酸生成的是 FeX2+\\ce{Fe^2+}FeX2+ 还是 FeX3+\\ce{Fe^3+}FeX3+？[ ] 「被氧化」的是还原剂还是氧化剂？（还原剂）[ ] 双线桥标「得/失」了吗？单线桥只画"
+    },
+    {
+      "id": "p-a61768c846563f",
+      "title": "表 1 钠及其化合物速查",
+      "level": 4,
+      "order": 25,
+      "file": "points/p-a61768c846563f.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "02-第2章-海水中的重要元素"
+      ],
+      "excerpt": "表 1 钠及其化合物速查 物质颜色关键反应Na\\ce{Na}Na银白色2 Na+2 HX2O=2 NaOH+HX2↑\\ce{2Na + 2H2O = 2NaOH + H2 ^}2Na+2HX2​O=2NaOH+HX2​↑NaX2O\\ce{Na2O}NaX2​O白色NaX2O+HX2O=2 NaOH\\ce{Na2O + H2O = 2NaOH}NaX2​O+HX2​O=2NaOHNaX2OX2\\ce{Na2O2}NaX2​OX2​淡黄色2 NaX2OX2+2 HX2O=4 NaOH+OX2↑\\ce{2Na2O2 + "
+    },
+    {
+      "id": "p-56b2e4e3a1e9a3",
+      "title": "表 2 钠与水反应现象速查",
+      "level": 4,
+      "order": 26,
+      "file": "points/p-56b2e4e3a1e9a3.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "02-第2章-海水中的重要元素"
+      ],
+      "excerpt": "表 2 钠与水反应现象速查 字现象原因浮浮在水面密度比水小熔熔成小球反应放热、熔点低游四处游动HX2\\ce{H2}HX2​ 推动响嘶嘶声生成 HX2\\ce{H2}HX2​红溶液变红生成 NaOH\\ce{NaOH}NaOH"
+    },
+    {
+      "id": "p-49eb7076b22a27",
+      "title": "表 3 氯及其化合物速查",
+      "level": 4,
+      "order": 27,
+      "file": "points/p-49eb7076b22a27.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "02-第2章-海水中的重要元素"
+      ],
+      "excerpt": "表 3 氯及其化合物速查 物质颜色状态关键性质ClX2\\ce{Cl2}ClX2​黄绿色气体强氧化性，有毒新制氯水浅黄绿色含 ClX2\\ce{Cl2}ClX2​、HClO\\ce{HClO}HClO、HCl\\ce{HCl}HCl，有漂白性久置氯水无色只剩稀盐酸，无漂白性HClO\\ce{HClO}HClO—弱酸、强氧化性、不稳定NaClO\\ce{NaClO}NaClO—漂白液的有效成分Ca(ClO)X2\\ce{Ca(ClO)2}Ca(ClO)X2​—漂白粉的有效成分"
+    },
+    {
+      "id": "p-fa7411babba19b",
+      "title": "表 4 三种漂白剂对比",
+      "level": 4,
+      "order": 28,
+      "file": "points/p-fa7411babba19b.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "02-第2章-海水中的重要元素"
+      ],
+      "excerpt": "表 4 三种漂白剂对比 漂白剂原理品红褪色后加热SOX2\\ce{SO2}SOX2​化合漂白恢复红色ClX2\\ce{Cl2}ClX2​ / HClO\\ce{HClO}HClO氧化漂白不恢复活性炭吸附漂白不恢复"
+    },
+    {
+      "id": "p-36857f40ec3fb6",
+      "title": "表 5 物质的量四公式速查",
+      "level": 4,
+      "order": 29,
+      "file": "points/p-36857f40ec3fb6.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "02-第2章-海水中的重要元素"
+      ],
+      "excerpt": "表 5 物质的量四公式速查 已知量公式适用条件质量 mmmn=m/Mn = m/Mn=m/M一切物质微粒数 NNNn=N/NAn = N/N_An=N/NA​一切物质气体体积 VVVn=V/Vmn = V/V_mn=V/Vm​标准状况下的气体溶液浓度 cccn=cVn = cVn=cVVVV 为溶液体积"
+    },
+    {
+      "id": "p-6660dfa9c39de5",
+      "title": "表 6 常用常数速查",
+      "level": 4,
+      "order": 30,
+      "file": "points/p-6660dfa9c39de5.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "02-第2章-海水中的重要元素"
+      ],
+      "excerpt": "表 6 常用常数速查 常数数值阿伏加德罗常数 NAN_ANA​6.02×1023 mol−16.02 \\times 10^{23}\\ \\text{mol}^{-1}6.02×1023 mol−1气体摩尔体积 VmV_mVm​（标况）22.4 L⋅mol−122.4\\ \\text{L}\\cdot\\text{mol}^{-1}22.4 L⋅mol−1标准状况0 ∘C0\\ ^\\circ\\text{C}0 ∘C、101 kPa101\\ \\text{kPa}101 kPa常温常压约 25 ∘C25\\ ^\\circ\\text{"
+    },
+    {
+      "id": "p-f234085c370136",
+      "title": "表 7 溶液配制误差速查",
+      "level": 4,
+      "order": 31,
+      "file": "points/p-f234085c370136.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "02-第2章-海水中的重要元素"
+      ],
+      "excerpt": "表 7 溶液配制误差速查 操作nnnVVV结果定容俯视—偏小偏高定容仰视—偏大偏低未洗涤烧杯玻璃棒偏小—偏低液体溅出偏小—偏低未冷却就定容—偏小偏高砝码生锈偏大—偏高容量瓶原有蒸馏水——无影响"
+    },
+    {
+      "id": "p-9fc2dfb7c110c9",
+      "title": "表 8 考前 30 秒自查",
+      "level": 4,
+      "order": 32,
+      "file": "points/p-9fc2dfb7c110c9.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "02-第2章-海水中的重要元素"
+      ],
+      "excerpt": "表 8 考前 30 秒自查 [ ] 钠与水反应的离子方程式里，钠写的是 Na\\ce{Na}Na 还是 NaX+\\ce{Na+}NaX+？[ ] NaX2OX2\\ce{Na2O2}NaX2​OX2​ 是不是碱性氧化物？（不是）[ ] NaX2OX2\\ce{Na2O2}NaX2​OX2​ 中氧是几价？（−1-1−1 价）[ ] 干燥氯气有漂白性吗？（没有）[ ] 漂白粉的有效成分写对了吗？（Ca(ClO)X2\\ce{Ca(ClO)2}Ca(ClO)X2​）[ ] 用 V/22.4V/22.4V/22.4 时，检查了「气"
+    },
+    {
+      "id": "p-8b277626b9f470",
+      "title": "表 1 铁三角速查",
+      "level": 4,
+      "order": 33,
+      "file": "points/p-8b277626b9f470.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "03-第3章-铁-金属材料"
+      ],
+      "excerpt": "表 1 铁三角速查 转化加入的试剂方程式Fe→FeX2+\\ce{Fe -> Fe^2+}Fe​FeX2+弱氧化剂（HX+\\ce{H+}HX+、CuX2+\\ce{Cu^2+}CuX2+、S\\ce{S}S、IX2\\ce{I2}IX2​）Fe+2 HX+=FeX2++HX2↑\\ce{Fe + 2H+ = Fe^2+ + H2 ^}Fe+2HX+=FeX2++HX2​↑Fe→FeX3+\\ce{Fe -> Fe^3+}Fe​FeX3+强氧化剂（ClX2\\ce{Cl2}ClX2​、HNOX3\\ce{HNO3}HNOX3​）2 "
+    },
+    {
+      "id": "p-84e98bbc9341cb",
+      "title": "表 2 铁的氧化物速查",
+      "level": 4,
+      "order": 34,
+      "file": "points/p-84e98bbc9341cb.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "03-第3章-铁-金属材料"
+      ],
+      "excerpt": "表 2 铁的氧化物速查 项目FeO\\ce{FeO}FeOFeX2OX3\\ce{Fe2O3}FeX2​OX3​FeX3OX4\\ce{Fe3O4}FeX3​OX4​颜色黑红棕黑俗名—铁红磁性氧化铁价态+2+2+2+3+3+3+2+2+2、+3+3+3"
+    },
+    {
+      "id": "p-a1700e7e2cee11",
+      "title": "表 3 铁的氢氧化物速查",
+      "level": 4,
+      "order": 35,
+      "file": "points/p-a1700e7e2cee11.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "03-第3章-铁-金属材料"
+      ],
+      "excerpt": "表 3 铁的氢氧化物速查 项目Fe(OH)X2\\ce{Fe(OH)2}Fe(OH)X2​Fe(OH)X3\\ce{Fe(OH)3}Fe(OH)X3​颜色白色红褐色制备FeX2++2 OHX−=Fe(OH)X2↓\\ce{Fe^2+ + 2OH- = Fe(OH)2 v}FeX2++2OHX−=Fe(OH)X2​↓FeX3++3 OHX−=Fe(OH)X3↓\\ce{Fe^3+ + 3OH- = Fe(OH)3 v}FeX3++3OHX−=Fe(OH)X3​↓稳定性易被氧化较稳定氧化反应4Fe(OH)X2+OX2+2 HX"
+    },
+    {
+      "id": "p-3dd1a3dfb72dd3",
+      "title": "表 4 铁离子检验速查",
+      "level": 4,
+      "order": 36,
+      "file": "points/p-3dd1a3dfb72dd3.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "03-第3章-铁-金属材料"
+      ],
+      "excerpt": "表 4 铁离子检验速查 离子试剂现象FeX3+\\ce{Fe^3+}FeX3+KSCN\\ce{KSCN}KSCN 溶液血红色FeX3+\\ce{Fe^3+}FeX3+NaOH\\ce{NaOH}NaOH 溶液红褐色沉淀FeX2+\\ce{Fe^2+}FeX2+KSCN\\ce{KSCN}KSCN 不变红 → 加氯水变红血红色FeX2+\\ce{Fe^2+}FeX2+NaOH\\ce{NaOH}NaOH 溶液白 → 灰绿 → 红褐FeX2+\\ce{Fe^2+}FeX2+酸性 KMnOX4\\ce{KMnO4}KMnOX4​紫红色褪去"
+    },
+    {
+      "id": "p-082679d7683a20",
+      "title": "表 5 铝的两性速查",
+      "level": 4,
+      "order": 37,
+      "file": "points/p-082679d7683a20.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "03-第3章-铁-金属材料"
+      ],
+      "excerpt": "表 5 铝的两性速查 物质与强酸与强碱Al\\ce{Al}Al2 Al+6 HX+=2 AlX3++3 HX2↑\\ce{2Al + 6H+ = 2Al^3+ + 3H2 ^}2Al+6HX+=2AlX3++3HX2​↑2 Al+2 OHX−+2 HX2O=2 AlOX2X−+3 HX2↑\\ce{2Al + 2OH- + 2H2O = 2AlO2- + 3H2 ^}2Al+2OHX−+2HX2​O=2AlOX2​X−+3HX2​↑AlX2OX3\\ce{Al2O3}AlX2​OX3​AlX2OX3+6 HX+=2 AlX"
+    },
+    {
+      "id": "p-9b75077739829c",
+      "title": "表 6 合金速查",
+      "level": 4,
+      "order": 38,
+      "file": "points/p-9b75077739829c.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "03-第3章-铁-金属材料"
+      ],
+      "excerpt": "表 6 合金速查 合金成分特性生铁Fe\\ce{Fe}Fe + 2%∼4.3%2\\%\\sim4.3\\%2%∼4.3% C\\ce{C}C硬而脆钢Fe\\ce{Fe}Fe + 0.03%∼2%0.03\\%\\sim2\\%0.03%∼2% C\\ce{C}C硬而韧不锈钢Fe\\ce{Fe}Fe + Cr\\ce{Cr}Cr + Ni\\ce{Ni}Ni耐腐蚀铝合金Al\\ce{Al}Al + Cu\\ce{Cu}Cu + Mg\\ce{Mg}Mg + Si\\ce{Si}Si轻、强度大青铜Cu\\ce{Cu}Cu + Sn\\ce{Sn}Sn耐磨"
+    },
+    {
+      "id": "p-fe8a27d2cb4d4d",
+      "title": "表 7 重要反应方程式速查",
+      "level": 4,
+      "order": 39,
+      "file": "points/p-fe8a27d2cb4d4d.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "03-第3章-铁-金属材料"
+      ],
+      "excerpt": "表 7 重要反应方程式速查 反应方程式铁与盐酸Fe+2 HCl=FeClX2+HX2↑\\ce{Fe + 2HCl = FeCl2 + H2 ^}Fe+2HCl=FeClX2​+HX2​↑铁与氯气2 Fe+3 ClX2→点燃2 FeClX3\\ce{2Fe + 3Cl2 ->[\\text{点燃}] 2FeCl3}2Fe+3ClX2​点燃​2FeClX3​FeX3+\\ce{Fe^3+}FeX3+ 与铁2 FeX3++Fe=3 FeX2+\\ce{2Fe^3+ + Fe = 3Fe^2+}2FeX3++Fe=3FeX2+Fe"
+    },
+    {
+      "id": "p-194ad390c9fec8",
+      "title": "表 8 考前 30 秒自查",
+      "level": 4,
+      "order": 40,
+      "file": "points/p-194ad390c9fec8.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "03-第3章-铁-金属材料"
+      ],
+      "excerpt": "表 8 考前 30 秒自查 [ ] 铁与酸（盐酸/稀硫酸）生成的是 FeX2+\\ce{Fe^2+}FeX2+ 还是 FeX3+\\ce{Fe^3+}FeX3+？（FeX2+\\ce{Fe^2+}FeX2+）[ ] 铁与 ClX2\\ce{Cl2}ClX2​、HNOX3\\ce{HNO3}HNOX3​ 生成的是 FeX3+\\ce{Fe^3+}FeX3+ 吗？（是）[ ] Fe(OH)X2\\ce{Fe(OH)2}Fe(OH)X2​ 的变色现象写全「白 → 灰绿 → 红褐」了吗？[ ] 检验 FeX2+\\ce{Fe^2+}FeX"
+    },
+    {
+      "id": "p-d52b5c926d92dc",
+      "title": "表 1 原子结构速查",
+      "level": 4,
+      "order": 41,
+      "file": "points/p-d52b5c926d92dc.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "04-第4章-物质结构-元素周期律"
+      ],
+      "excerpt": "表 1 原子结构速查 项目关系质量数A=Z+NA = Z + NA=Z+N原子电中性质子数 = 核外电子数 = 核电荷数 = 原子序数阳离子电子数Z−nZ - nZ−n阴离子电子数Z+nZ + nZ+n原子符号ZAX^{A}_{Z}\\text{X}ZA​X"
+    },
+    {
+      "id": "p-1c2af0b7e13f49",
+      "title": "表 2 核外电子排布速查",
+      "level": 4,
+      "order": 42,
+      "file": "points/p-1c2af0b7e13f49.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "04-第4章-物质结构-元素周期律"
+      ],
+      "excerpt": "表 2 核外电子排布速查 规律内容能量最低先排能量低的层每层容量2n22n^22n2最外层≤8\\le 8≤8（K 为最外层时 ≤2\\le 2≤2）次外层≤18\\le 18≤18 电子层符号：K（2）、L（8）、M（18）、N（32）。"
+    },
+    {
+      "id": "p-824f5247473953",
+      "title": "表 3 元素周期表速查",
+      "level": 4,
+      "order": 43,
+      "file": "points/p-824f5247473953.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "04-第4章-物质结构-元素周期律"
+      ],
+      "excerpt": "表 3 元素周期表速查 项目数量 / 内容周期数7（短周期 3 个：2、8、8；长周期 4 个：18、18、32、32）族数16（7 主族 + 7 副族 + Ⅷ 族 + 0 族）周期序数=== 电子层数主族序数=== 最外层电子数 === 最高正化合价"
+    },
+    {
+      "id": "p-29e6cbf89419a2",
+      "title": "表 4 元素周期律速查",
+      "level": 4,
+      "order": 44,
+      "file": "points/p-29e6cbf89419a2.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "04-第4章-物质结构-元素周期律"
+      ],
+      "excerpt": "表 4 元素周期律速查 项目同周期（左→右）同主族（上→下）电子层数相同增多最外层电子数递增（1→71 \\to 71→7）相同原子半径减小增大金属性减弱增强非金属性增强减弱最高正化合价+1→+7+1 \\to +7+1→+7相同最高价氧化物水化物碱性减弱增强最高价氧化物水化物酸性增强减弱氢化物稳定性增强减弱"
+    },
+    {
+      "id": "p-20bbe004f68d47",
+      "title": "表 5 碱金属与卤族速查",
+      "level": 4,
+      "order": 45,
+      "file": "points/p-20bbe004f68d47.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "04-第4章-物质结构-元素周期律"
+      ],
+      "excerpt": "表 5 碱金属与卤族速查 碱金属（ⅠA）卤族（ⅦA）元素Li、Na、K、Rb、CsF、Cl、Br、I最外层电子17从上到下半径增大增大从上到下金属性增强减弱从上到下非金属性减弱减弱与水/氢气反应越来越剧烈越来越难"
+    },
+    {
+      "id": "p-133d82ab86901b",
+      "title": "表 6 化学键速查",
+      "level": 4,
+      "order": 46,
+      "file": "points/p-133d82ab86901b.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "04-第4章-物质结构-元素周期律"
+      ],
+      "excerpt": "表 6 化学键速查 键型成键粒子判断依据实例离子键阴、阳离子活泼金属 + 活泼非金属NaCl\\ce{NaCl}NaCl、MgO\\ce{MgO}MgO极性共价键不同种原子非金属 + 非金属（不同种）HCl\\ce{HCl}HCl、HX2O\\ce{H2O}HX2​O非极性共价键同种原子非金属 + 非金属（同种）HX2\\ce{H2}HX2​、ClX2\\ce{Cl2}ClX2​、OX2X2−\\ce{O2^2-}OX2​X2−"
+    },
+    {
+      "id": "p-c5151ff5d461b6",
+      "title": "表 7 物质类别速查",
+      "level": 4,
+      "order": 47,
+      "file": "points/p-c5151ff5d461b6.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "04-第4章-物质结构-元素周期律"
+      ],
+      "excerpt": "表 7 物质类别速查 类别判据实例离子化合物含离子键NaCl\\ce{NaCl}NaCl、NaOH\\ce{NaOH}NaOH、NHX4Cl\\ce{NH4Cl}NHX4​Cl、NaX2OX2\\ce{Na2O2}NaX2​OX2​共价化合物只含共价键HCl\\ce{HCl}HCl、HX2O\\ce{H2O}HX2​O、COX2\\ce{CO2}COX2​、CHX4\\ce{CH4}CHX4​"
+    },
+    {
+      "id": "p-a62ae6a6fb9779",
+      "title": "表 8 考前 30 秒自查",
+      "level": 4,
+      "order": 48,
+      "file": "points/p-a62ae6a6fb9779.html",
+      "headingPath": [
+        "05第五部分 速查表汇总",
+        "04-第4章-物质结构-元素周期律"
+      ],
+      "excerpt": "表 8 考前 30 秒自查 [ ] A=Z+NA = Z + NA=Z+N 用对了吗？离子电子数是 Z−nZ-nZ−n 还是 Z+nZ+nZ+n？[ ] 同位素判断的两条判据都满足吗？（质子数同 + 中子数不同）[ ] 钾的排布是 2, 8, 8, 1 还是 2, 8, 9？[ ] 周期数是不是等于电子层数？[ ] 主族序数是不是等于最外层电子数？[ ] 半径比较清楚是「同周期」「同主族」还是「同种元素不同微粒」吗？[ ] 比较非金属性用的是最高价氧化物水化物的酸性吗？[ ] NaOH\\ce{NaOH}NaOH、N"
+    },
+    {
+      "id": "p-6c6455812d2228",
+      "title": "06第六部分 考前冲刺卡",
+      "level": 2,
+      "order": 49,
+      "file": "points/p-6c6455812d2228.html",
+      "headingPath": [],
+      "excerpt": "06第六部分 考前冲刺卡 进考场前 30 秒扫一遍： 写关系 → 找变量 → 用原理 → 判方向，四步走。「需要加热」≠「吸热反应」；反应条件与吸放热无关。任何常数（K、Ka、Kw、Ksp）都只受温度影响。加水稀释时，程度变大、浓度变小（电离与水解都是如此）。判断平衡用「变量不变」——先问这个量在过程中会不会变。电子不下水，离子不上岸：电子只走导线，离子只在溶液中。原电池「负氧正还」，电解池「阳阳阴阴」——极名不要混。滴定误差只看 V(标)；锥形瓶加蒸馏水无影响。三大守恒：电荷守恒全是离子；物料守恒有分子；质子守恒"
+    }
+  ]
+}

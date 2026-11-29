@@ -1,27 +1,23 @@
 # 领域词汇
 
-本文件定义知屿中稳定的领域概念。代码、测试、文档和后续架构讨论应使用这里的名字。
-
 | 术语 | 定义 | 代码入口 |
 | --- | --- | --- |
-| **复习文档（Review Document）** | 用户本机的一篇完整复习 HTML。路径是它在进度中的稳定 ID。 | `records[]` → `documents` |
-| **复习资料库（Review Library）** | 通过文件夹权限连接的完整复习文档集合。内容不进入公开仓库。 | `src/content-source.js` |
-| **分层索引（Review Tree）** | 由文件路径生成的“学科 → 教材 / 专题 → 章节 → 文档”结构。 | `src/library.js` |
-| **大纲视图（Outline View）** | 按学科分 tab、可逐级展开或收起的目录树；适合扫描和搜索。 | `renderLibrary()` |
-| **星图视图（Constellation View）** | 每次只显示当前层级及直属子节点，以中心节点和连线呈现；点击分支逐层深入。 | `renderGraph()` |
-| **图形层级（Graph Level）** | 星图当前的中心节点及其直接子节点；不写入学习进度。 | `graphTrail` |
-| **内容来源（Content Source）** | 提供文件记录与读取能力的**适配器**；现有目录句柄和 FileList 两种。 | `ZYContentSource` |
-| **学习引擎（Learning Engine）** | 负责通读、每日委托、宝箱、成就和兑换规则的深层**模块**。 | `src/engine.js` |
-| **进度状态（Progress State）** | 某学习者的完整可序列化数据：XP、叶币、文档进度、打卡、流水、成就与兑换。 | `engine.defaultState()` |
-| **打开（Open）** | 在阅读器中加载一篇文档。打开本身不产生任何奖励。 | `engine.openDocument()` |
-| **完整通读（Full Read）** | 阅读器从文档顶部滚动到底部后上报的一次完成。只有它会触发阅读奖励。 | `engine.completeDocument()` |
-| **每日航线（Daily Route）** | 每个本地自然日的三项委托：打卡、读完第一篇、读完第二篇。 | `engine.quests()` |
-| **连续打卡（Streak）** | 从今天（或昨天）向前追溯的连续打卡天数。 | `engine.metrics()` |
-| **叶币（Leaf Coin）** | 可用于奖励兑换的本机货币，只由学习行为和成就产生。 | `state.coins` |
-| **奖励（Reward）** | 补给站中的装扮或自我奖励。一次性奖励只能拥有一次。 | `src/data.js` → `REWARDS` |
-| **成就（Achievement）** | 由通读篇数、覆盖学科、连续天数或等级自动解锁的里程碑。 | `engine.evaluateAchievements()` |
-| **营地（Camp）** | 首页对学习进度的视觉呈现：角色、营火、宝箱、等级与装扮。 | `src/app.js` |
-| **本机账号（Local Account）** | 仅存在于当前浏览器中的学习者身份，用于隔离多人进度。 | `src/storage.js` |
-| **进度仓储（Progress Repository）** | 存储**接缝**上的**适配器**，当前为 Web Storage。 | `src/storage.js` |
-| **目录句柄（Directory Handle）** | File System Access 授予的读取权限句柄，保存在 IndexedDB，不包含文件内容。 | `restoreHandle()` |
-| **单文件交付（Single-file Delivery）** | 将样式、目录、引擎、索引、内容适配器与 UI 内联为一个可离线启动的 HTML 外壳。 | `scripts/build.mjs` |
+| **知识点（Knowledge Point）** | 原文中一个叶级标题及其直属内容；被重新排版成一个独立小 HTML。 | `knowledge-pack/points/*.html` |
+| **知识点包（Knowledge Pack）** | 由 99 篇原文生成的私有内容目录：清单、知识点页面、共享样式、动态渲染脚本。 | `knowledge-pack/` |
+| **知识点清单（Manifest）** | 记录每篇原资料与每个知识点的标题、路径、摘要和层级关系。 | `knowledge-pack/manifest.json` |
+| **标题切片（Heading Sectioning）** | 按叶级标题与下一同级/更高级标题的边界截取正文的流程。 | `scripts/build-knowledge-pack.mjs` |
+| **知识点树（Point Tree）** | 学科 → 原目录 → 原资料 → 标题分支 → 叶级知识点。 | `library.buildPointLibrary()` |
+| **原资料（Source Document）** | 拆分前的完整复习 HTML；在知识点树中作为一个可折叠分支。 | `manifest.documents[]` |
+| **大纲（Outline）** | 按科目筛选、可逐层展开的侧栏知识点树。 | `renderLibrary()` |
+| **星图（Constellation）** | 每次显示当前层与直属子节点的网状导航；点击分支深入、点击知识点阅读。 | `renderGraph()` |
+| **知识点搜索** | 按知识点标题、路径和正文摘要过滤大纲。 | `library.filterLibrary()` |
+| **掌握（Mastery）** | 用户主动确认掌握某个知识点；唯一会产生掌握奖励的行为。 | `engine.masterPoint()` |
+| **每日委托（Daily Route）** | 打卡、掌握 3 个知识点、掌握 6 个知识点。 | `engine.quests()` |
+| **学习引擎** | 管理掌握、打卡、宝箱、成就、兑换的深层模块，无 DOM / 存储依赖。 | `src/engine.js` |
+| **进度状态** | 某学习者的可序列化 XP、叶币、知识点掌握、打卡、流水与奖励。 | `engine.defaultState()` |
+| **阅读器（Reader）** | 显示单个知识点或原文的 iframe 容器；支持全屏。 | `#reader-panel` |
+| **全屏阅读** | 浏览器 Fullscreen API 或 fixed 降级层，只放大阅读器，不重排知识点。 | `toggleReaderFullscreen()` |
+| **原文回退模式** | 没有知识点包时，选择本机文件夹并按整篇 HTML 阅读；没有知识点掌握。 | `indexRecords()` |
+| **本机完整入口** | 内嵌知识点清单、正文读取 `knowledge-pack/` 的 `知屿学习营地.html`。 | `scripts/build.mjs` |
+| **叶币（Leaf Coin）** | 由掌握、打卡、成就产生的本机货币，用于兑换。 | `state.coins` |
+| **星火速答（Spark Quiz）** | 首页热身小游戏：根据知识点摘录判断所属学科，不计经验。 | `startQuiz()` |

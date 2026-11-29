@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5.4 例题</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 5.4 例题
+
+**例 9（讲义题 15，可直接用）**　双曲线 $C:\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$，焦点到一条渐近线的距离为 $\sqrt7$，离心率 $e=\dfrac{3\sqrt2}{2}$。过左焦点 $F$ 的直线 $l$ 交双曲线**同一支**于 $A$、$B$ 两点，若 $\lvert AF\rvert+\lvert BF\rvert=\lambda\lvert AF\rvert\cdot\lvert BF\rvert$，求 $\lambda$。
+
+**解：**
+
+**第一步：定 $a$、$b$、$c$。** 焦点到渐近线 $bx-ay=0$ 的距离：
+
+$$d=\dfrac{\lvert bc-0\rvert}{\sqrt{a^2+b^2}}=\dfrac{bc}{c}=b=\sqrt7$$
+
+又 $e^2=\dfrac{c^2}{a^2}=1+\dfrac{b^2}{a^2}=\dfrac92$，故 $\dfrac{b^2}{a^2}=\dfrac72$，即 $a^2=\dfrac{2b^2}{7}=2$，$a=\sqrt2$，$b=\sqrt7$，$c=3$。
+
+**第二步：用焦半径公式（注意"同一支"是左支）。**
+
+因为过**左**焦点且交于**同一支**的弦，只能与**左支**（$x\leq-\sqrt2$）相交（若与右支相交，一条直线至多与右支交于一点，凑不成弦）。对左支上的点，到左焦点 $F(-3,0)$ 的距离为
+
+$$\lvert AF\rvert=-\dfrac{3}{\sqrt2}x_1-\sqrt2,\qquad \lvert BF\rvert=-\dfrac{3}{\sqrt2}x_2-\sqrt2$$
+
+（因为左支上 $x+ \dfrac23<0$，取绝对值后变号。）
+
+设过 $F$ 的直线为 $x=my-3$，代入双曲线 $\dfrac{x^2}{2}-\dfrac{y^2}{7}=1$：
+
+$$7(my-3)^2-2y^2=14\quad\Longrightarrow\quad(7m^2-2)y^2-42my+49=0$$
+
+$$y_1+y_2=\dfrac{42m}{7m^2-2},\qquad y_1y_2=\dfrac{49}{7m^2-2}$$
+
+由 $x_i=my_i-3$ 可得
+
+$$x_1+x_2=m(y_1+y_2)-6=\dfrac{12}{7m^2-2},\qquad x_1x_2=\dfrac{-14m^2-18}{7m^2-2}$$
+
+于是
+
+$$\lvert AF\rvert+\lvert BF\rvert=-\dfrac{3}{\sqrt2}\cdot\dfrac{12}{7m^2-2}-2\sqrt2
+=\dfrac{-18\sqrt2-2\sqrt2(7m^2-2)}{7m^2-2}=\dfrac{-14\sqrt2(m^2+1)}{7m^2-2}$$
+
+$$\lvert AF\rvert\lvert BF\rvert=\dfrac92x_1x_2+3(x_1+x_2)+2=\dfrac{-49(m^2+1)}{7m^2-2}$$
+
+两式相除，$(m^2+1)$ 与 $(7m^2-2)$ **全部约去**：
+
+$$\lambda=\dfrac{14\sqrt2}{49}=\dfrac{2\sqrt2}{7}$$
+
+**答案：$\lambda=\dfrac{2\sqrt2}{7}$（与 $m$ 无关，是定值）。**
+
+> **方法提炼：** ① 先判"同支"是哪一支（决定焦半径公式的符号）；② 用 $x=my+t$ 设直线（过 $x$ 轴定点，避免讨论斜率）；③ 韦达定理代入后，**含 $m$ 的因式应当整体约去**——若约不掉，说明前面某步算错了。
+
+**例 10（讲义题 16）**　$A$、$B$ 在抛物线 $y^2=2px\ (p>0)$ 上，$\lvert AB\rvert=20$，$M$ 为 $AB$ 中点，$M$ 到 $y$ 轴的距离为 $d$。若 $d$ 的最小值为 $7$，求此时直线 $AB$ 的斜率 $k\ (k>0)$。
+
+**解：**
+
+**第一步：用中点弦公式把 $d$、$k$、$\lvert AB\rvert$ 串起来。**
+
+设 $M(x_0,y_0)$。由点差法（模型七），弦 $AB$ 的斜率 $k=\dfrac{p}{y_0}$；且弦所在直线为
+
+$$y-y_0=\dfrac{p}{y_0}(x-x_0)\quad\Longrightarrow\quad x=\dfrac{y_0}{p}(y-y_0)+x_0$$
+
+代入 $y^2=2px$：
+
+$$y^2=2y_0(y-y_0)+2px_0\quad\Longrightarrow\quad y^2-2y_0y+\left(2y_0^2-2px_0\right)=0$$
+
+故 $y_1+y_2=2y_0$（自洽），$y_1y_2=2y_0^2-2px_0$，于是
+
+$$(y_1-y_2)^2=(y_1+y_2)^2-4y_1y_2=4y_0^2-4\left(2y_0^2-2px_0\right)=4\left(2px_0-y_0^2\right)$$
+
+弦长：
+
+$$\lvert AB\rvert^2=(x_1-x_2)^2+(y_1-y_2)^2=(y_1-y_2)^2\left(1+\dfrac1{k^2}\right)=(y_1-y_2)^2\cdot\dfrac{y_0^2+p^2}{p^2}$$
+
+（因为 $k=\dfrac{p}{y_0}$，$1+\dfrac1{k^2}=1+\dfrac{y_0^2}{p^2}$。）
+
+代入 $(y_1-y_2)^2=4(2px_0-y_0^2)$，并用 $x_0=d$：
+
+$$400=\dfrac{4\left(2pd-y_0^2\right)\left(y_0^2+p^2\right)}{p^2} \qquad (\ast)$$
+
+**第二步：把 $d$ 解成 $y_0^2$ 的函数。** 记 $u=y_0^2\geq0$，由 $(\ast)$：
+
+$$\left(2pd-u\right)\left(u+p^2\right)=100p^2\quad\Longrightarrow\quad d=\dfrac{1}{2p}\left[u+\dfrac{100p^2}{u+p^2}\right]$$
+
+令 $f(u)=u+\dfrac{100p^2}{u+p^2}$，则
+
+$$f'(u)=1-\dfrac{100p^2}{(u+p^2)^2}=0\quad\Longrightarrow\quad u+p^2=10p\quad\Longrightarrow\quad u=10p-p^2$$
+
+（需 $p\leq10$；本题有解，故成立。）此时
+
+$$f_{\min}=(10p-p^2)+10p=20p-p^2$$
+
+**第三步：用 $d_{\min}=7$ 求 $p$。**
+
+$$7=\dfrac{20p-p^2}{2p}=10-\dfrac p2\quad\Longrightarrow\quad p=6$$
+
+于是 $u=y_0^2=10\times6-36=24$，$y_0=2\sqrt6$（取正，因 $k>0$）。
+
+$$\boxed{k=\dfrac{p}{y_0}=\dfrac{6}{2\sqrt6}=\dfrac{\sqrt6}{2}}$$
+
+**答案：$k=\dfrac{\sqrt6}{2}$。**
+
+> **关键：** ① 用**中点弦公式** $k=\dfrac{p}{y_0}$ 消去斜率；② 把 $\lvert AB\rvert$ 写成 $x_0$（即 $d$）与 $y_0$ 的关系；③ 对 $u=y_0^2$ 求导求最值。
+> **易错：** 若直接令 $k\to\infty$（$y_0=0$）以为取到最值，会与"$k>0$"矛盾——最值在 $u=10p-p^2$ 处取到，不是 $u=0$。
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

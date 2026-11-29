@@ -1,0 +1,220 @@
+{
+  "id": "d-50dcc65793",
+  "source": "物理/大招与公式速查/大招合集.html",
+  "fileName": "大招合集.html",
+  "title": "大招合集",
+  "pageTitle": "大招合集",
+  "subject": "物理",
+  "folderPath": "大招与公式速查",
+  "sourceModified": 1791685509734.3108,
+  "css": "styles/d-50dcc65793.css",
+  "points": [
+    {
+      "id": "p-44c51e258ffada",
+      "title": "【技巧】1 三个自由点电荷的平衡口诀",
+      "level": 3,
+      "order": 0,
+      "file": "points/p-44c51e258ffada.html",
+      "headingPath": [
+        "01一、静电场"
+      ],
+      "excerpt": "【技巧】1 三个自由点电荷的平衡口诀 出处：原页 P16（印刷体规律＋红笔圈注） 三点共线、同夹异、大夹小、近小远大 口诀含义三点共线三个电荷必须排在一条直线上同夹异中间那个电荷与两侧异号大夹小电荷量大的夹在中间（两侧的都比它小…）近小远大电荷量小的离中间那个更近 用法：判断「三球仅靠静电力静止」类选择题，不用算，直接套口诀排除选项。 原页 P16"
+    },
+    {
+      "id": "p-bb4f7cb54876d2",
+      "title": "【大招】2 求场强的四个偷懒法（圆盘・立方体・圆环）",
+      "level": 3,
+      "order": 1,
+      "file": "points/p-bb4f7cb54876d2.html",
+      "headingPath": [
+        "01一、静电场"
+      ],
+      "excerpt": "【大招】2 求场强的四个偷懒法（圆盘・立方体・圆环） 出处：原页 P39 原话：「场强的求法：只会求点电荷场强 E=kQ/r2E=kQ/r^2E=kQ/r2；大招：圆盘、立方体、大圆环」 遇到不能直接用点电荷公式的带电体时，按这四招依次试： #大招怎么做①对称法对称点场强大小相等、方向相反；对称中心 E=0E=0E=0②等效法（数割点）若某点由若干对称电荷共同贡献，可直接判 E=0E=0E=0，据此排除选项③割补法不完整的几何体 → 补成完整，再用「整体 − 补上的那块」④微元法把带电体切成无穷小元，逐个叠加 原页"
+    },
+    {
+      "id": "p-6d44a3250732f7",
+      "title": "【技巧】3 必须掌握的三个图像",
+      "level": 3,
+      "order": 2,
+      "file": "points/p-6d44a3250732f7.html",
+      "headingPath": [
+        "01一、静电场"
+      ],
+      "excerpt": "【技巧】3 必须掌握的三个图像 出处：原页 P19 图像纵轴读法φ\\varphiφ–xxx电势斜率 = −Ex-E_x−Ex​；极值点处 E=0E=0E=0EEE–xxx场强面积（带符号）= −Δφ-\\Delta\\varphi−ΔφEpE_pEp​–xxx电势能斜率 = −Fx-F_x−Fx​；极值点处 F=0F=0F=0 一句话：由 φ 求 E 看斜率，由 E 求 U 看面积。 原页 P19"
+    },
+    {
+      "id": "p-0585d14e2f4bb2",
+      "title": "【技巧】4 EpE_pEp​–xxx 图像的两个读法",
+      "level": 3,
+      "order": 3,
+      "file": "points/p-0585d14e2f4bb2.html",
+      "headingPath": [
+        "01一、静电场"
+      ],
+      "excerpt": "【技巧】4 EpE_pEp​–xxx 图像的两个读法 出处：原页 P22（真题练习 4） 笔记里红笔强调：「EpE_pEp​–xxx 不是 EEE–xxx」 —— 别把电势能图当电场图读；斜率看力：斜率越大，该处电场力越大；看极值点定 E=0E=0E=0 的位置，再据此判断场强方向；结合动能定理 ΔEk=W合\\Delta E_k = W_{\\text{合}}ΔEk​=W合​ 交叉验证。 原页 P22"
+    },
+    {
+      "id": "p-b615044b168fb4",
+      "title": "【大招】5 电容器动态分析（电容器无敌大招）",
+      "level": 3,
+      "order": 4,
+      "file": "points/p-b615044b168fb4.html",
+      "headingPath": [
+        "01一、静电场"
+      ],
+      "excerpt": "【大招】5 电容器动态分析（电容器无敌大招） 出处：原页 P27 / P30 / P31 / P36 （1）两条主线（P27、P31） U 不变（接电源） ⟹ E=UdU\\text{ 不变（接电源）}\\ \\Longrightarrow\\ E=\\dfrac{U}{d}U 不变（接电源） ⟹ E=dU​ Q 不变（断电源） ⟹ E=4πkQεS （与 d 无关！）Q\\text{ 不变（断电源）}\\ \\Longrightarrow\\ E=\\dfrac{4\\pi kQ}{\\varepsilon S}\\ \\text{（与 }"
+    },
+    {
+      "id": "p-05620863d6cbcf",
+      "title": "【技巧】6 复合场的「等效重力」",
+      "level": 3,
+      "order": 5,
+      "file": "points/p-05620863d6cbcf.html",
+      "headingPath": [
+        "01一、静电场"
+      ],
+      "excerpt": "【技巧】6 复合场的「等效重力」 出处：原页 P20 带电粒子同时受重力和电场力（都是恒力）时，把二者合成为一个恒力，问题立刻退化成「只有一个力」的简单情形： 合力为零 → 匀速直线；合力与速度共线 → 匀变速直线；合力与速度不共线 → 类平抛 / 圆周（按平抛或圆周处理）。 等效重力 mg′=(mg)2+(qE)2mg'=\\sqrt{(mg)^2+(qE)^2}mg′=(mg)2+(qE)2​，等效「最低点」在合力方向所指处。 原页 P20"
+    },
+    {
+      "id": "p-5545a8b741dab2",
+      "title": "【技巧】7 类平抛的两个角",
+      "level": 3,
+      "order": 6,
+      "file": "points/p-5545a8b741dab2.html",
+      "headingPath": [
+        "01一、静电场"
+      ],
+      "excerpt": "【技巧】7 类平抛的两个角 出处：原页 P7 速度角：tan⁡θ=vyv0=qULmdv02位移角：tan⁡α=yx=qUL2mdv02\\text{速度角：}\\tan\\theta=\\dfrac{v_y}{v_0}=\\dfrac{qUL}{mdv_0^{2}}\\qquad\\qquad \\text{位移角：}\\tan\\alpha=\\dfrac{y}{x}=\\dfrac{qUL}{2mdv_0^{2}}速度角：tanθ=v0​vy​​=mdv02​qUL​位移角：tanα=xy​=2mdv02​qUL​ tan⁡θ=2t"
+    },
+    {
+      "id": "p-0e4448f96c6183",
+      "title": "【技巧】8 电表改装",
+      "level": 3,
+      "order": 7,
+      "file": "points/p-0e4448f96c6183.html",
+      "headingPath": [
+        "02二、恒定电流"
+      ],
+      "excerpt": "【技巧】8 电表改装 出处：原页 P16 改装为接法串/并联的电阻改装后内阻电流表并联分流R1=Rgn−1R_1=\\dfrac{R_g}{n-1}R1​=n−1Rg​​变小（RA=RgnR_A=\\dfrac{R_g}{n}RA​=nRg​​）电压表串联分压R2=(n−1)RgR_2=(n-1)R_gR2​=(n−1)Rg​变大（RV=nRgR_V=nR_gRV​=nRg​） 口诀：并小串大 —— 并联小电阻扩电流量程，串联大电阻扩电压量程。 注意：电流计两端电压 UgU_gUg​ 不变（不是电流不变），所以要先算 "
+    },
+    {
+      "id": "p-61b66868dd3132",
+      "title": "【技巧】9 电源输出功率的极值",
+      "level": 3,
+      "order": 8,
+      "file": "points/p-61b66868dd3132.html",
+      "headingPath": [
+        "02二、恒定电流"
+      ],
+      "excerpt": "【技巧】9 电源输出功率的极值 出处：原页 P47 / P48 P出=I2R=E2R(R+r)2⟹R=r 时 Pmax⁡=E24rP_{\\text{出}}=I^{2}R=\\dfrac{E^{2}R}{(R+r)^{2}}\\qquad\\Longrightarrow\\qquad R=r \\text{ 时 } P_{\\max}=\\dfrac{E^{2}}{4r}P出​=I2R=(R+r)2E2R​⟹R=r 时 Pmax​=4rE2​ 图象是开口向下的抛物线，顶点在 R=rR=rR=r；此时效率只有 50%（最大功率与最高"
+    },
+    {
+      "id": "p-58d1841f22cfe2",
+      "title": "【技巧】10 游标卡尺读数",
+      "level": 3,
+      "order": 9,
+      "file": "points/p-58d1841f22cfe2.html",
+      "headingPath": [
+        "02二、恒定电流"
+      ],
+      "excerpt": "【技巧】10 游标卡尺读数 出处：原页 P7 读数=主尺读数+主副尺对齐处格数×精确度\\text{读数}=\\text{主尺读数}+\\text{主副尺对齐处格数}\\times\\text{精确度}读数=主尺读数+主副尺对齐处格数×精确度 游标卡尺不估读；10 分度 = 0.1 mm、20 分度 = 0.05 mm、50 分度 = 0.02 mm；螺旋测微器要估读到 0.001 mm。 原页 P7"
+    },
+    {
+      "id": "p-fdc1dfa81bac1b",
+      "title": "【技巧】11 参考圆（旋转矢量法）",
+      "level": 3,
+      "order": 10,
+      "file": "points/p-fdc1dfa81bac1b.html",
+      "headingPath": [
+        "03三、机械振动与机械波"
+      ],
+      "excerpt": "【技巧】11 参考圆（旋转矢量法） 出处：原页 P20 匀速圆周运动在任意直径方向上的投影，都是简谐运动。 把简谐运动看成「一个匀速圆周运动在某个方向上的影子」： x=Acos⁡(ωt+φ0)x=A\\cos(\\omega t+\\varphi_0)x=Acos(ωt+φ0​) 用途： 判断某时刻位移、速度、加速度的方向；比较两质点谁先回到平衡位置；求「第一次到达某位置」所需的时间。 原页 P20"
+    },
+    {
+      "id": "p-426a5324b9beab",
+      "title": "【技巧】12 四分之一周期内路程等于 AAA 的条件",
+      "level": 3,
+      "order": 11,
+      "file": "points/p-426a5324b9beab.html",
+      "headingPath": [
+        "03三、机械振动与机械波"
+      ],
+      "excerpt": "【技巧】12 四分之一周期内路程等于 AAA 的条件 出处：原页 P25 笔记原文：「四分之 TTT 内通过路程等于 AAA 的出发点，只能是从平衡位置或者振幅处出发。」 从平衡位置或最大位移处起算 → 每 T4\\dfrac{T}{4}4T​ 走 AAA；从其他位置起算 → 每 T4\\dfrac{T}{4}4T​ 走的路程不等于 AAA（可能在 AAA 上下浮动）；一个完整周期走 4A4A4A，半个周期走 2A2A2A（这两条与起点无关）。 原页 P25"
+    },
+    {
+      "id": "p-d54d37be85a70a",
+      "title": "【大招】13 波形平移法 ＆ 参考图",
+      "level": 3,
+      "order": 12,
+      "file": "points/p-d54d37be85a70a.html",
+      "headingPath": [
+        "03三、机械振动与机械波"
+      ],
+      "excerpt": "【大招】13 波形平移法 ＆ 参考图 出处：原页 P35、P3 原话：「波动：大招 ⇒ 波形平移；振动：大招 ⇒ 参考图」 这是本套笔记给「波的图像」问题定的总纲 —— 先判断题目问的是「波」还是「质点」： 题目问的对象用哪个大招怎么做波的传播（波长、波速、传播方向、某点何时到波峰）波形平移法把整条波形沿传播方向平移一小段，看目标点的位移怎么变某质点的振动（振动方向、路程、回到平衡位置的时刻）参考图（参考圆）把该质点单独画在参考圆上，用旋转矢量判断 原话：「波动 ⇒ 波形平移；振动 ⇒ 参考图」——先分清对象，再选"
+    },
+    {
+      "id": "p-8f97c9ebfde06c",
+      "title": "【技巧】14 在图上标出振动方向",
+      "level": 3,
+      "order": 13,
+      "file": "points/p-8f97c9ebfde06c.html",
+      "headingPath": [
+        "03三、机械振动与机械波"
+      ],
+      "excerpt": "【技巧】14 在图上标出振动方向 出处：原页 P39 在 yyy–xxx（波形）图上标某点的振动方向 → 上下坡法 / 同侧法 / 微平移法；在 yyy–ttt（振动）图上标方向 → 看斜率（斜率为正速度向上，为负向下）。 判断口诀：波的传播方向与质点振动方向在波形的同一侧（同侧法）。 原页 P39"
+    },
+    {
+      "id": "p-151f2f1c31665e",
+      "title": "【大招】15 另一种大招：sin⁡Bsin⁡θ\\dfrac{\\sin B}{\\sin\\theta}sinθsinB​ 法",
+      "level": 3,
+      "order": 14,
+      "file": "points/p-151f2f1c31665e.html",
+      "headingPath": [
+        "03三、机械振动与机械波"
+      ],
+      "excerpt": "【大招】15 另一种大招：sin⁡Bsin⁡θ\\dfrac{\\sin B}{\\sin\\theta}sinθsinB​ 法 出处：原页 P25 原话：「另一种大招」 处理几何光学中「光线在几何体（球、圆柱、棱镜）内折射几次」的问题时， 把每次折射的两个角写在一起连乘/连等，用 sin⁡θ1sin⁡θ2⋅sin⁡θ3sin⁡θ4=1(介质相同时)配合n=sin⁡θ大sin⁡θ小\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}\\cdot\\dfrac{\\sin\\theta_3}{\\sin\\theta_4"
+    },
+    {
+      "id": "p-00266195e58864",
+      "title": "【技巧】16 全反射与临界角",
+      "level": 3,
+      "order": 15,
+      "file": "points/p-00266195e58864.html",
+      "headingPath": [
+        "04四、光学"
+      ],
+      "excerpt": "【技巧】16 全反射与临界角 出处：原页 P4 sin⁡C=1n\\sin C=\\dfrac{1}{n}sinC=n1​ 发生条件（两条都要满足）： 光从光密介质射向光疏介质；入射角大于或等于临界角。 结论：介质折射率 nnn 越大，临界角 CCC 越小（越容易全反射）——紫光的临界角比红光大。 原页 P4"
+    },
+    {
+      "id": "p-868235f2b53a11",
+      "title": "【技巧】17 光的色散：红紫光对比",
+      "level": 3,
+      "order": 16,
+      "file": "points/p-868235f2b53a11.html",
+      "headingPath": [
+        "04四、光学"
+      ],
+      "excerpt": "【技巧】17 光的色散：红紫光对比 出处：原页 P19 物理量红 光紫 光频率 fff小大波长 λ\\lambdaλ长短折射率 nnn小大介质中速度 v=c/nv=c/nv=c/n大小偏折程度小大临界角 CCC大小双缝干涉条纹间距大小 一句话：紫光「频率高、折射大、速度慢、临界角小、条纹密、偏折大」。 原页 P19"
+    },
+    {
+      "id": "p-9da4d3638beceb",
+      "title": "【技巧】18 波的干涉：加强点与减弱点",
+      "level": 3,
+      "order": 17,
+      "file": "points/p-9da4d3638beceb.html",
+      "headingPath": [
+        "04四、光学"
+      ],
+      "excerpt": "【技巧】18 波的干涉：加强点与减弱点 出处：原页 P19 产生干涉的必要条件：两列波频率相同（相位差恒定）。 位置到两波源的路程差（两波源同相时）振动加强点Δr=nλ\\Delta r=n\\lambdaΔr=nλ（n=0,1,2,…n=0,1,2,\\dotsn=0,1,2,…）振动减弱点Δr=(2n+1)λ2\\Delta r=(2n+1)\\dfrac{\\lambda}{2}Δr=(2n+1)2λ​ 笔记里强调：加强点不等于「一直在波峰」 —— 它是振幅最大（A=A1+A2A=A_1+A_2A=A1​+A2​），仍在"
+    },
+    {
+      "id": "p-771edc79030c17",
+      "title": "05附：大招速记卡",
+      "level": 2,
+      "order": 18,
+      "file": "points/p-771edc79030c17.html",
+      "headingPath": [],
+      "excerpt": "05附：大招速记卡 板块大招 / 技巧一句话库仑力平衡三点共线、同夹异、大夹小、近小远大判断三电荷平衡不用算场强求解对称 / 等效 / 割补 / 微元不完整就补成完整再减电场图像φ 看斜率，E 看面积，EpE_pEp​ 看斜率由 φ 求 E 看斜率电容器动态U 不变 ⇒ E=U/dE=U/dE=U/d；Q 不变 ⇒ E=4πkQεSE=\\dfrac{4\\pi kQ}{\\varepsilon S}E=εS4πkQ​Q 不变时 E 与 d 无关电容器记忆「相亲河」比喻河长人多 C 大，河宽难吸 C 小复合场等效重力两个"
+    }
+  ]
+}

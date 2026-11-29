@@ -1,0 +1,238 @@
+{
+  "id": "d-fe363e24b0",
+  "source": "物理/必修三/04-强基与竞赛专题/强基与竞赛专题-知识点整理.html",
+  "fileName": "强基与竞赛专题-知识点整理.html",
+  "title": "强基与竞赛专题",
+  "pageTitle": "强基与竞赛专题 · 知识点整理",
+  "subject": "物理",
+  "folderPath": "必修三/04-强基与竞赛专题",
+  "sourceModified": 1791685466631.2266,
+  "css": "styles/d-fe363e24b0.css",
+  "points": [
+    {
+      "id": "p-3e52b6c1a30db8",
+      "title": "1 静电场的唯一定理与镜像法",
+      "level": 3,
+      "order": 0,
+      "file": "points/p-3e52b6c1a30db8.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "1 静电场的唯一定理与镜像法 唯一定理：在一个给定区域内，若 区域内的电荷分布已知；区域边界上的电势（或边界面上的电荷）给定， 则区域内的静电场唯一确定。 这句话是静电学的「底气」：只要凑出一组满足全部条件的解，它就是真解，不必再找第二个。 镜像法正是钻了这个空子——把导体用一组「假电荷」替掉，让边界条件仍然成立。 镜像法的思路：导体表面的边界条件是「面为等势面」。于是我们在导体内部放一组假想的点电荷（镜 像电荷），使得「原电荷 + 镜像电荷」在导体表面各点产生的合电势为常数。这样一来，导体表面上方的场 与真实场处"
+    },
+    {
+      "id": "p-caf16d0216665e",
+      "title": "2 叠加原理与场强/电势的矢量合成",
+      "level": 3,
+      "order": 1,
+      "file": "points/p-caf16d0216665e.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "2 叠加原理与场强/电势的矢量合成 场强的叠加：多个场源在某点产生的场强按矢量相加 E⃗=E⃗1+E⃗2+⋯+E⃗n\\vec{E}=\\vec{E}_1+\\vec{E}_2+\\cdots+\\vec{E}_nE=E1​+E2​+⋯+En​ 电势的叠加：电势是标量，直接代数相加 φ=φ1+φ2+⋯+φn=∑ikqiri\\varphi=\\varphi_1+\\varphi_2+\\cdots+\\varphi_n=\\sum_i k\\dfrac{q_i}{r_i}φ=φ1​+φ2​+⋯+φn​=i∑​kri​qi​​ 差别是致命的"
+    },
+    {
+      "id": "p-a807007daf10c8",
+      "title": "3 高斯定理的初步思想",
+      "level": 3,
+      "order": 2,
+      "file": "points/p-a807007daf10c8.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3 高斯定理的初步思想 电通量 ΦE=∮SEcos⁡θ dS\\Phi_E=\\oint_S E\\cos\\theta\\,\\mathrm{d}SΦE​=∮S​EcosθdS θ\\thetaθ 是场强与面法线的夹角；通量是带正负的标量（穿出取正、穿入取负）。 高斯定理（静电场） ∮SEcos⁡θ dS=Q内ε0\\oint_S E\\cos\\theta\\,\\mathrm{d}S=\\dfrac{Q_{\\text{内}}}{\\eps_0}∮S​EcosθdS=ε0​Q内​​ 只有高斯面内部的净电荷才对通量有贡献；面外的电荷只让通量"
+    },
+    {
+      "id": "p-4c94c1e97b9c88",
+      "title": "4 等效重力场与复合场的等效处理",
+      "level": 3,
+      "order": 3,
+      "file": "points/p-4c94c1e97b9c88.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "4 等效重力场与复合场的等效处理 等效重力（重力 + 匀强电场） 带电体同时受恒定的重力 mgmgmg 与电场力 qEqEqE 时，把合力当成一个「等效重力」： mg′=(mg)2+(qE)2g′=(mg)2+(qE)2mtan⁡α=qEmgmg'=\\sqrt{(mg)^{2}+(qE)^{2}}\\qquad g'=\\dfrac{\\sqrt{(mg)^{2}+(qE)^{2}}}{m}\\qquad \\tan\\alpha=\\dfrac{qE}{mg}mg′=(mg)2+(qE)2​g′=m(mg)2+(qE)2​​t"
+    },
+    {
+      "id": "p-40386c3b8e03b0",
+      "title": "5 电场线族与等势面族的正交性、电势的级数展开",
+      "level": 3,
+      "order": 4,
+      "file": "points/p-40386c3b8e03b0.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "5 电场线族与等势面族的正交性、电势的级数展开 正交性：电场线族与等势面族处处垂直。等价地 E⃗=−∇φEx=−∂φ∂x,Ey=−∂φ∂y\\vec{E}=-\\nabla\\varphi\\qquad E_x=-\\dfrac{\\partial\\varphi}{\\partial x},\\quad E_y=-\\dfrac{\\partial\\varphi}{\\partial y}E=−∇φEx​=−∂x∂φ​,Ey​=−∂y∂φ​ 电场线密的地方 ≡ 等势面密的地方 ≡ 场强大；沿电场线方向电势降低最快（−E-E−E 图面积 "
+    },
+    {
+      "id": "p-a79d1be11383cb",
+      "title": "6 基尔霍夫定律与复杂电路的节点法 / 回路法",
+      "level": 3,
+      "order": 5,
+      "file": "points/p-a79d1be11383cb.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "6 基尔霍夫定律与复杂电路的节点法 / 回路法 两条定律（对任意复杂电路普遍成立） 节点（KCL）： ∑I入=∑I出\\text{节点（KCL）：}\\ \\sum I_{\\text{入}}=\\sum I_{\\text{出}}节点（KCL）： ∑I入​=∑I出​ 回路（KVL）： ∑U=0\\text{回路（KVL）：}\\ \\sum U=0回路（KVL）： ∑U=0 KCL 是电荷守恒的体现：节点不能积累电荷；KVL 是静电场保守性的体现：绕闭合回路一周电场力做功为零。 节点法（以节点电势为未知量） 选一个节点为参考零电势"
+    },
+    {
+      "id": "p-c311ff48e7c304",
+      "title": "7 等效电源（戴维南 / 诺顿等效）与星三角（Δ–Y）变换",
+      "level": 3,
+      "order": 6,
+      "file": "points/p-c311ff48e7c304.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "7 等效电源（戴维南 / 诺顿等效）与星三角（Δ–Y）变换 戴维南等效：任何含源线性二端网络，对外都可等效为一个理想电压源 UocU_{\\text{oc}}Uoc​ 与一个电阻 ReqR_{\\text{eq}}Req​ 串联。 诺顿等效：也可等效为一个理想电流源 IscI_{\\text{sc}}Isc​ 与一个电阻 ReqR_{\\text{eq}}Req​ 并联。 Req=UocIsc \\boxed{\\,R_{\\text{eq}}=\\dfrac{U_{\\text{oc}}}{I_{\\text{sc}}}\\,}Req"
+    },
+    {
+      "id": "p-5589b6c800419f",
+      "title": "8 无限电阻 / 电容网络的自相似法；RC 电路的稳态与暂态",
+      "level": 3,
+      "order": 7,
+      "file": "points/p-5589b6c800419f.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "8 无限电阻 / 电容网络的自相似法；RC 电路的稳态与暂态 自相似法（无限网络） 无限网络「去掉第一节后仍是它自己」——这就是自相似。若总等效电阻为 ReqR_{\\text{eq}}Req​，那么去掉第一节后 剩下的网络等效电阻也是 ReqR_{\\text{eq}}Req​，于是 Req=r+R ReqR+ReqR_{\\text{eq}}=r+\\dfrac{R\\,R_{\\text{eq}}}{R+R_{\\text{eq}}}Req​=r+R+Req​RReq​​ 整理成一元二次方程 Req2−rReq−rR=0R"
+    },
+    {
+      "id": "p-0409559db2ef0a",
+      "title": "9 洛伦兹力下的磁聚焦、螺旋线运动与回旋加速器",
+      "level": 3,
+      "order": 8,
+      "file": "points/p-0409559db2ef0a.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "9 洛伦兹力下的磁聚焦、螺旋线运动与回旋加速器 基本关系：v⊥Bv\\perp Bv⊥B 时 mv2r=qvB\\dfrac{mv^{2}}{r}=qvBrmv2​=qvB，得 r=mvqBT=2πmqBf=qB2πmr=\\dfrac{mv}{qB}\\qquad T=\\dfrac{2\\pi m}{qB}\\qquad f=\\dfrac{qB}{2\\pi m}r=qBmv​T=qB2πm​f=2πmqB​ 关键：TTT 与速率、半径无关（非相对论情形）——这正是磁聚焦与回旋加速器的立足点。 （1）磁聚焦 一群从同一点出发、"
+    },
+    {
+      "id": "p-d9dd714dd33106",
+      "title": "10 综合物理方法：微元法、对称法、等效法、极限法、量纲分析",
+      "level": 3,
+      "order": 9,
+      "file": "points/p-d9dd714dd33106.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "10 综合物理方法：微元法、对称法、等效法、极限法、量纲分析 竞赛题与高考压轴题的区别，往往不在知识而在方法。这一节把五种通用方法一次备齐。 （1）微元法：连续带电体的场强/电势本应是积分；只要「先取一小段 dq\\mathrm{d}qdq，写出它对所求点的贡献 dE=kdqr2\\mathrm{d}E=k\\dfrac{\\mathrm{d}q}{r^{2}}dE=kr2dq​，再沿整体求和（积分）」，就能把「无穷多」化归为「一个」。 dE=kdqr2⟹E=∫dE\\mathrm{d}E=k\\dfrac{\\mathrm{d"
+    },
+    {
+      "id": "p-92ad1e92d367bc",
+      "title": "02二、结论速记与判定口诀",
+      "level": 2,
+      "order": 10,
+      "file": "points/p-92ad1e92d367bc.html",
+      "headingPath": [],
+      "excerpt": "02二、结论速记与判定口诀 口诀 · 镜像与对称边界定了解就唯一：唯一定理是「凑解」的许可证，凑出一个合法解即为真解。导体面换成镜像电荷：板 → 对称点上的 −q-q−q；球 → 球内距心 R2/dR^{2}/dR2/d 处的 −Rdq-\\dfrac{R}{d}q−dR​q。镜像只对外有效：导体内部是「假的」，只在导体外制造真实场。场强矢量和，电势代数和：E⃗\\vec{E}E 要分解合成，φ\\varphiφ 只加减。对称优先：先找对称元素，轴外分量两两抵消，把矢量式降成标量式。挖补法：缺一块 = 完整体 + 反号的"
+    },
+    {
+      "id": "p-1a4ebe2def70d4",
+      "title": "03三、易错易混清单",
+      "level": 2,
+      "order": 11,
+      "file": "points/p-1a4ebe2def70d4.html",
+      "headingPath": [],
+      "excerpt": "03三、易错易混清单 易错 1 把镜像电荷当成「真的存在」镜像电荷是虚拟的，它只负责在导体外部制造出与真实场相同的分布。导体内部的场是零（静电平 衡），不能拿镜像电荷去算导体内部。 易错 2 导体球的镜像位置写错导体球的镜像电荷在球内、距球心 R2/dR^{2}/dR2/d 处，不是「关于球心对称的 ddd 处」。平面上才是对称位置，球 面上是反演位置。 易错 3 场强相加时直接代数相加E⃗\\vec{E}E 是矢量，必须「先分解、再合成」；只有沿同一方向的分量才能代数相加。电势才是可以直接代 数相加的标量。 易错 "
+    },
+    {
+      "id": "p-543a1e4975dcac",
+      "title": "模型 1 ★ 镜像法求导体面附近电荷受力",
+      "level": 3,
+      "order": 12,
+      "file": "points/p-543a1e4975dcac.html",
+      "headingPath": [
+        "04四、典型模型与通法"
+      ],
+      "excerpt": "模型 1 ★ 镜像法求导体面附近电荷受力 通法 定边界：确认导体面是等势面（接地 → φ=0\\varphi=0φ=0），记录几何参数（板距 ddd 或球半径 RRR 与距离）；放镜像：平面 → 对称位置上放 −q-q−q；球面 → 球内距心 R2/dR^{2}/dR2/d 处放 −Rdq-\\dfrac{R}{d}q−dR​q；删导体：把导体整个抹掉，只留「原电荷 + 镜像电荷」两个自由点电荷；算力学量：电荷受力 = 它与镜像电荷之间的库仑力： F=kq ∣q′∣(两电荷间距)2F=k\\dfrac{q\\,|q'|}{"
+    },
+    {
+      "id": "p-779bce9d187060",
+      "title": "模型 2 对称性 + 补偿法求非对称带电体场强",
+      "level": 3,
+      "order": 13,
+      "file": "points/p-779bce9d187060.html",
+      "headingPath": [
+        "04四、典型模型与通法"
+      ],
+      "excerpt": "模型 2 对称性 + 补偿法求非对称带电体场强 通法 先补成对称体：把「缺了一块」的带电体补成完整对称体；算完整体的场：完整体在所求点（通常是中心、对称轴上）的场往往为 000 或极易算；算补回的那一块的场：它通常就是最原始的形状（如点电荷、均匀带电小球），可直接用点电荷或高斯 定理；相减：E⃗实=E⃗完整−E⃗补块\\vec{E}_{\\text{实}}=\\vec{E}_{\\text{完整}}-\\vec{E}_{\\text{补块}}E实​=E完整​−E补块​，方向取反号补块的场方向。 要点：只对中心点、对称轴上的点、"
+    },
+    {
+      "id": "p-924978b5adc551",
+      "title": "模型 3 高斯面法求轴对称场",
+      "level": 3,
+      "order": 14,
+      "file": "points/p-924978b5adc551.html",
+      "headingPath": [
+        "04四、典型模型与通法"
+      ],
+      "excerpt": "模型 3 高斯面法求轴对称场 通法（三步） 判对称：带电体有无轴/面/球对称？面（圆柱侧面、平面底、球面）上 EEE 大小是否相等？选面：以对称为中心画高斯面——圆柱（长直线）、扁盒（平面）、球面（球带电）；数电荷、提 EEE：通量里能提的提出积分号，剩下的就是面积；高斯面内的净电荷 = 通量 ÷ ε0\\eps_0ε0​。 典型结论（必须背熟） 带电体场强特点无限长带电直线（λ\\lambdaλ）E=λ2πε0rE=\\dfrac{\\lambda}{2\\pi\\eps_0 r}E=2πε0​rλ​∝1/r\\propto "
+    },
+    {
+      "id": "p-423f6fcc28863c",
+      "title": "模型 4 ★ 等效重力法的完整流程",
+      "level": 3,
+      "order": 15,
+      "file": "points/p-423f6fcc28863c.html",
+      "headingPath": [
+        "04四、典型模型与通法"
+      ],
+      "excerpt": "模型 4 ★ 等效重力法的完整流程 通法 列恒力：写出重力 mgmgmg（竖直向下）与电场力 qEqEqE（沿/逆电场线）；求合力、定等效重力：mg′=(mg)2+(qE)2mg'=\\sqrt{(mg)^{2}+(qE)^{2}}mg′=(mg)2+(qE)2​，方向与竖直夹角 tan⁡α=qEmg\\tan\\alpha=\\dfrac{qE}{mg}tanα=mgqE​；判最高最低：把「等效重力方向」当成新的「竖直向下」——等效最低点在合力方向所指处（速度最大、 绳张力最大），等效最高点在其反方向处（速度最小）；用能"
+    },
+    {
+      "id": "p-6091368a6efe5d",
+      "title": "模型 5 节点法解多电源网络",
+      "level": 3,
+      "order": 16,
+      "file": "points/p-6091368a6efe5d.html",
+      "headingPath": [
+        "04四、典型模型与通法"
+      ],
+      "excerpt": "模型 5 节点法解多电源网络 通法 标节点：给每个「三支及以上导线交点」编号，选一个接地为 φ=0\\varphi=0φ=0；设未知：其余节点的电势为未知量，个数 =n−1=n-1=n−1（nnn 为独立节点数）；列 KCL：对每个未知节点写「流出电流和 = 0」，每条支路用 I=φa−φb±ERI=\\dfrac{\\varphi_a-\\varphi_b\\pm E}{R}I=Rφa​−φb​±E​（含电源的支路按极性加 EEE）；解方程：得到各节点电势，再回代求任意支路电流；用 KVL 抽查一个回路验证。 要点：方程的"
+    },
+    {
+      "id": "p-d09f94d49f1769",
+      "title": "模型 6 ★ 无限网络的自相似",
+      "level": 3,
+      "order": 17,
+      "file": "points/p-d09f94d49f1769.html",
+      "headingPath": [
+        "04四、典型模型与通法"
+      ],
+      "excerpt": "模型 6 ★ 无限网络的自相似 通法 认形状：网络无限重复同一节（梯形串并联、二维网格、无穷分形）；设总量：设「从端口看进去的总等效量」为 XXX；写递推：因为「去掉一节后还是同一个网络」，第一节之后的残余部分等效量仍是 XXX；解方程并取舍：整理为代数方程（电阻常是二次方程），取物理上可行的正根。 梯形网络（首节串 rrr、节点间并 RRR） Req=r+R ReqR+Req⟹Req=r+r2+4rR2R_{\\text{eq}}=r+\\dfrac{R\\,R_{\\text{eq}}}{R+R_{\\text{eq}}"
+    },
+    {
+      "id": "p-38ac32268fef95",
+      "title": "模型 7 ★ 磁聚焦与几何光学类比",
+      "level": 3,
+      "order": 18,
+      "file": "points/p-38ac32268fef95.html",
+      "headingPath": [
+        "04四、典型模型与通法"
+      ],
+      "excerpt": "模型 7 ★ 磁聚焦与几何光学类比 通法 看是否 v⊥Bv\\perp Bv⊥B：若是，运动为圆周，r=mvqBr=\\dfrac{mv}{qB}r=qBmv​；抓周期不变：T=2πmqBT=\\dfrac{2\\pi m}{qB}T=qB2πm​ 与速率无关 → 所有粒子同时完成一圈；抓几何：从同一点出发、方向略散开的粒子，一周期后回到同一点 → 自动聚焦；与几何光学类比：磁场相当于介质，r∝vr\\propto vr∝v；粒子的「折射」是「速度方向变、速率不变」，与光的 折射（速率/波长变化）在几何图像上高度相似。 要点"
+    },
+    {
+      "id": "p-eaddac9ebc96d5",
+      "title": "模型 8 ★ 回旋加速器的圈数与能量",
+      "level": 3,
+      "order": 19,
+      "file": "points/p-eaddac9ebc96d5.html",
+      "headingPath": [
+        "04四、典型模型与通法"
+      ],
+      "excerpt": "模型 8 ★ 回旋加速器的圈数与能量 通法 只看间隙：电场只在间隙做功，每次穿越得能 ΔEk=qU\\Delta E_k=qUΔEk​=qU；磁场不做功、只让粒子转弯；列圈数：一圈穿越间隙两次 → n=Ek2qUn=\\dfrac{E_k}{2qU}n=2qUEk​​；用半径定末速：粒子最终沿最大半径 RRR 的圆形轨道飞出，vmax⁡=qBRmv_{\\max}=\\dfrac{qBR}{m}vmax​=mqBR​，于是 Ek=12mvmax⁡2=q2B2R22mE_{k}=\\dfrac{1}{2}mv_{\\max}^{"
+    },
+    {
+      "id": "p-ae0717a183bffd",
+      "title": "05五、本章速查表",
+      "level": 2,
+      "order": 20,
+      "file": "points/p-ae0717a183bffd.html",
+      "headingPath": [],
+      "excerpt": "05五、本章速查表 主题公式 / 结论要点唯一定理边界条件 + 区域内电量 → 场唯一凑解即可用平面镜像q′=−qq'=-qq′=−q，距板 ddd上半空间等效两自由电荷球面镜像q′=−Rdqq'=-\\dfrac{R}{d}qq′=−dR​q，距心 R2d\\dfrac{R^{2}}{d}dR2​反演位置，非对称位置场强叠加E⃗=∑E⃗i\\vec{E}=\\sum\\vec{E}_iE=∑Ei​矢量合成，需分解电势叠加φ=∑kqiri\\varphi=\\sum k\\dfrac{q_i}{r_i}φ=∑kri​qi​​标量，"
+    }
+  ]
+}

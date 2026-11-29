@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>二、坎迪定理：去掉"中点"条件 ★★</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 二、坎迪定理：去掉"中点"条件 ★★
+
+**定理（坎迪定理 / Candy）：** $M$ 是弦 $PQ$ 上**任意一点**（不必是中点），过 $M$ 的两弦 $AB$、$CD$ 中，$AD$、$BC$ 分别交 $PQ$ 于 $X$、$Y$，则
+
+$$\boxed{\frac{1}{|MY|} - \frac{1}{|MX|} = \frac{1}{|MQ|} - \frac{1}{|MP|}}$$
+
+（各量取**长度**，$M$ 在弦内部，$P$、$Q$ 分居 $M$ 两侧。）
+
+**它是蝴蝶定理的严格推广：** 当 $M$ 是中点时 $|MP|=|MQ|$，右边为 $0$，立刻得到 $\dfrac{1}{|MY|}=\dfrac{1}{|MX|}$，即 $|MX|=|MY|$——正是蝴蝶定理。
+
+> **⚠️ 符号约定：** 若改成有向线段，写成 $\dfrac{1}{\overline{MY}}-\dfrac{1}{\overline{MX}}=\dfrac{1}{\overline{MQ}}-\dfrac{1}{\overline{MP}}$ 时，中点情形右边为 $\dfrac{2}{\overline{MQ}}\neq0$，反而**不退化**。所以这个定理**必须用长度**，这是最容易记错的地方。
+
+**为什么高中可以直接用：** 坎迪定理本质是"交比不变"的射影命题（把 $M$ 沿 $PQ$ 投到中点，交比在射影变换下不变，中点的蝴蝶定理成立即推出一般情形的倒数和关系）。完整的初等证明要十几步相似或一大段曲线系运算，**选填题直接引用，解答题若要用，先用坐标法对具体曲线验证一遍**（见下面例 1 的做法）。
+
+**例 1（用数值验证一遍，考场照此写即可）**　圆 $x^2+y^2=25$，弦 $PQ$ 为 $x$ 轴上从 $(-5,0)$ 到 $(5,0)$ 的弦，$M(2,0)$。过 $M$ 作两弦：$l_1:y=x-2$、$l_2:y=-2x+4$，交点依次为 $A,B$（$l_1$ 上）与 $C,D$（$l_2$ 上）。
+
+联立 $l_1$ 与圆得 $2x^2-4x-21=0$，故 $A\left(\dfrac{2-\sqrt{46}}{2},\dfrac{-2-\sqrt{46}}{2}\right)$（**下**）、$B\left(\dfrac{2+\sqrt{46}}{2},\dfrac{-2+\sqrt{46}}{2}\right)$（**上**）；联立 $l_2$ 得 $5x^2-16x-9=0$，取 $C$ 在**下**、$D$ 在**上**，得 $C\left(\dfrac{8+\sqrt{109}}{5},\dfrac{4-2\sqrt{109}}{5}\right)$、$D\left(\dfrac{8-\sqrt{109}}{5},\dfrac{4+2\sqrt{109}}{5}\right)$。
+
+算出 $AD$、$BC$ 与 $x$ 轴的交点 $X(-1.499,0)$、$Y(4.100,0)$，于是
+
+$$\frac{1}{|MY|}-\frac{1}{|MX|} = \frac{1}{2.100}-\frac{1}{3.499}\approx 0.1904,\qquad \frac{1}{|MQ|}-\frac{1}{|MP|} = \frac13-\frac17\approx 0.1905$$
+
+两边相等（差值来自四舍五入）✓
+
+> **配对的坑：** $A$、$B$ 必须**一上一下**（$B$ 在上），$C$、$D$ 也**一上一下**，且 $A$ 与 $D$ 异侧。若按 $x$ 坐标排序去连 $AD$，连出来的是"下—下"两条几乎平行的线，交点跑到很远且等式不成立。
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

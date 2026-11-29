@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>结论6：焦点弦的几何性质</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 结论6：焦点弦的几何性质
+
+![焦点弦的几何性质](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2ODAiIGhlaWdodD0iNDYwIiB2aWV3Qm94PSIwIDAgNjgwIDQ2MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI0ZGRkZGRiIvPjxwb2x5bGluZSBwb2ludHM9IjE4MS4wLDIzMC4wIDQ4OC4yLDIzMC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNCOEIyQTUiIHN0cm9rZS13aWR0aD0iMS4yMCIgc3Ryb2tlLW9wYWNpdHk9IjEuMDAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNDg4LjIsMjMwLjAgNDgxLjgsMjMyLjkgNDgxLjgsMjI3LjEiIGZpbGw9IiNCOEIyQTUiLz48cG9seWxpbmUgcG9pbnRzPSIyODkuNyw0MDQuMCAyODkuNyw2NC4yIiBmaWxsPSJub25lIiBzdHJva2U9IiNCOEIyQTUiIHN0cm9rZS13aWR0aD0iMS4yMCIgc3Ryb2tlLW9wYWNpdHk9IjEuMDAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMjg5LjcsNjQuMiAyOTIuNiw3MC41IDI4Ni44LDcwLjUiIGZpbGw9IiNCOEIyQTUiLz48dGV4dCB4PSI0OTIuMiIgeT0iMjQyLjAiIGZvbnQtc2l6ZT0iMTIuNSIgZmlsbD0iIzhGOEE3RSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXdlaWdodD0ibm9ybWFsIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtZmFtaWx5PSJQaW5nRmFuZyBTQyxIaXJhZ2lubyBTYW5zIEdCLEhlbHZldGljYSxBcmlhbCxzYW5zLXNlcmlmIj48dHNwYW4gZHk9IjAuMDAiIGZvbnQtc2l6ZT0iMTIuNSI+eDwvdHNwYW4+PC90ZXh0Pjx0ZXh0IHg9IjI3NS43IiB5PSI3NC4yIiBmb250LXNpemU9IjEyLjUiIGZpbGw9IiM4RjhBN0UiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LWZhbWlseT0iUGluZ0ZhbmcgU0MsSGlyYWdpbm8gU2FucyBHQixIZWx2ZXRpY2EsQXJpYWwsc2Fucy1zZXJpZiI+PHRzcGFuIGR5PSIwLjAwIiBmb250LXNpemU9IjEyLjUiPnk8L3RzcGFuPjwvdGV4dD48cG9seWxpbmUgcG9pbnRzPSIyMzUuMyw0MDQuMCAyMzUuMyw1Ni4wIiBmaWxsPSJub25lIiBzdHJva2U9IiM4RjhBN0UiIHN0cm9rZS13aWR0aD0iMS41MCIgc3Ryb2tlLWRhc2hhcnJheT0iOCA1IiBzdHJva2Utb3BhY2l0eT0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlsaW5lIHBvaW50cz0iNDQyLjMsNDEyLjIgNDQxLjAsNDExLjQgNDM5LjcsNDEwLjYgNDM4LjUsNDA5LjkgNDM3LjIsNDA5LjEgNDM2LjAsNDA4LjQgNDM0LjcsNDA3LjYgNDMzLjUsNDA2LjggNDMyLjMsNDA2LjEgNDMxLjAsNDA1LjMgNDI5LjgsNDA0LjYgNDI4LjYsNDAzLjggNDI3LjQsNDAzLjAgNDI2LjIsNDAyLjMgNDI1LjAsNDAxLjUgNDIzLjgsNDAwLjggNDIyLjYsNDAwLjAgNDIxLjQsMzk5LjMgNDIwLjIsMzk4LjUgNDE5LjEsMzk3LjcgNDE3LjksMzk3LjAgNDE2LjcsMzk2LjIgNDE1LjYsMzk1LjUgNDE0LjQsMzk0LjcgNDEzLjMsMzkzLjkgNDEyLjEsMzkzLjIgNDExLjAsMzkyLjQgNDA5LjksMzkxLjcgNDA4LjcsMzkwLjkgNDA3LjYsMzkwLjEgNDA2LjUsMzg5LjQgNDA1LjQsMzg4LjYgNDA0LjMsMzg3LjkgNDAzLjIsMzg3LjEgNDAyLjEsMzg2LjQgNDAxLjAsMzg1LjYgMzk5LjksMzg0LjggMzk4LjgsMzg0LjEgMzk3LjgsMzgzLjMgMzk2LjcsMzgyLjYgMzk1LjYsMzgxLjggMzk0LjYsMzgxLjAgMzkzLjUsMzgwLjMgMzkyLjUsMzc5LjUgMzkxLjQsMzc4LjggMzkwLjQsMzc4LjAgMzg5LjQsMzc3LjIgMzg4LjQsMzc2LjUgMzg3LjMsMzc1LjcgMzg2LjMsMzc1LjAgMzg1LjMsMzc0LjIgMzg0LjMsMzczLjQgMzgzLjMsMzcyLjcgMzgyLjMsMzcxLjkgMzgxLjMsMzcxLjIgMzgwLjMsMzcwLjQgMzc5LjQsMzY5LjcgMzc4LjQsMzY4LjkgMzc3LjQsMzY4LjEgMzc2LjUsMzY3LjQgMzc1LjUsMzY2LjYgMzc0LjYsMzY1LjkgMzczLjYsMzY1LjEgMzcyLjcsMzY0LjMgMzcxLjcsMzYzLjYgMzcwLjgsMzYyLjggMzY5LjksMzYyLjEgMzY5LjAsMzYxLjMgMzY4LjEsMzYwLjUgMzY3LjEsMzU5LjggMzY2LjIsMzU5LjAgMzY1LjMsMzU4LjMgMzY0LjUsMzU3LjUgMzYzLjYsMzU2LjggMzYyLjcsMzU2LjAgMzYxLjgsMzU1LjIgMzYwLjksMzU0LjUgMzYwLjEsMzUzLjcgMzU5LjIsMzUzLjAgMzU4LjQsMzUyLjIgMzU3LjUsMzUxLjQgMzU2LjcsMzUwLjcgMzU1LjgsMzQ5LjkgMzU1LjAsMzQ5LjIgMzU0LjIsMzQ4LjQgMzUzLjMsMzQ3LjYgMzUyLjUsMzQ2LjkgMzUxLjcsMzQ2LjEgMzUwLjksMzQ1LjQgMzUwLjEsMzQ0LjYgMzQ5LjMsMzQzLjggMzQ4LjUsMzQzLjEgMzQ3LjcsMzQyLjMgMzQ2LjksMzQxLjYgMzQ2LjIsMzQwLjggMzQ1LjQsMzQwLjEgMzQ0LjYsMzM5LjMgMzQzLjksMzM4LjUgMzQzLjEsMzM3LjggMzQyLjQsMzM3LjAgMzQxLjYsMzM2LjMgMzQwLjksMzM1LjUgMzQwLjEsMzM0LjcgMzM5LjQsMzM0LjAgMzM4LjcsMzMzLjIgMzM4LjAsMzMyLjUgMzM3LjMsMzMxLjcgMzM2LjYsMzMwLjkgMzM1LjksMzMwLjIgMzM1LjIsMzI5LjQgMzM0LjUsMzI4LjcgMzMzLjgsMzI3LjkgMzMzLjEsMzI3LjEgMzMyLjQsMzI2LjQgMzMxLjgsMzI1LjYgMzMxLjEsMzI0LjkgMzMwLjQsMzI0LjEgMzI5LjgsMzIzLjQgMzI5LjEsMzIyLjYgMzI4LjUsMzIxLjggMzI3LjgsMzIxLjEgMzI3LjIsMzIwLjMgMzI2LjYsMzE5LjYgMzI2LjAsMzE4LjggMzI1LjMsMzE4LjAgMzI0LjcsMzE3LjMgMzI0LjEsMzE2LjUgMzIzLjUsMzE1LjggMzIyLjksMzE1LjAgMzIyLjMsMzE0LjIgMzIxLjgsMzEzLjUgMzIxLjIsMzEyLjcgMzIwLjYsMzEyLjAgMzIwLjAsMzExLjIgMzE5LjUsMzEwLjUgMzE4LjksMzA5LjcgMzE4LjMsMzA4LjkgMzE3LjgsMzA4LjIgMzE3LjMsMzA3LjQgMzE2LjcsMzA2LjcgMzE2LjIsMzA1LjkgMzE1LjcsMzA1LjEgMzE1LjEsMzA0LjQgMzE0LjYsMzAzLjYgMzE0LjEsMzAyLjkgMzEzLjYsMzAyLjEgMzEzLjEsMzAxLjMgMzEyLjYsMzAwLjYgMzEyLjEsMjk5LjggMzExLjYsMjk5LjEgMzExLjIsMjk4LjMgMzEwLjcsMjk3LjUgMzEwLjIsMjk2LjggMzA5LjcsMjk2LjAgMzA5LjMsMjk1LjMgMzA4LjgsMjk0LjUgMzA4LjQsMjkzLjggMzA3LjksMjkzLjAgMzA3LjUsMjkyLjIgMzA3LjEsMjkxLjUgMzA2LjcsMjkwLjcgMzA2LjIsMjkwLjAgMzA1LjgsMjg5LjIgMzA1LjQsMjg4LjQgMzA1LjAsMjg3LjcgMzA0LjYsMjg2LjkgMzA0LjIsMjg2LjIgMzAzLjgsMjg1LjQgMzAzLjQsMjg0LjYgMzAzLjEsMjgzLjkgMzAyLjcsMjgzLjEgMzAyLjMsMjgyLjQgMzAxLjksMjgxLjYgMzAxLjYsMjgwLjkgMzAxLjIsMjgwLjEgMzAwLjksMjc5LjMgMzAwLjYsMjc4LjYgMzAwLjIsMjc3LjggMjk5LjksMjc3LjEgMjk5LjYsMjc2LjMgMjk5LjIsMjc1LjUgMjk4LjksMjc0LjggMjk4LjYsMjc0LjAgMjk4LjMsMjczLjMgMjk4LjAsMjcyLjUgMjk3LjcsMjcxLjcgMjk3LjQsMjcxLjAgMjk3LjEsMjcwLjIgMjk2LjksMjY5LjUgMjk2LjYsMjY4LjcgMjk2LjMsMjY3LjkgMjk2LjEsMjY3LjIgMjk1LjgsMjY2LjQgMjk1LjYsMjY1LjcgMjk1LjMsMjY0LjkgMjk1LjEsMjY0LjIgMjk0LjgsMjYzLjQgMjk0LjYsMjYyLjYgMjk0LjQsMjYxLjkgMjk0LjIsMjYxLjEgMjkzLjksMjYwLjQgMjkzLjcsMjU5LjYgMjkzLjUsMjU4LjggMjkzLjMsMjU4LjEgMjkzLjEsMjU3LjMgMjkyLjksMjU2LjYgMjkyLjgsMjU1LjggMjkyLjYsMjU1LjAgMjkyLjQsMjU0LjMgMjkyLjIsMjUzLjUgMjkyLjEsMjUyLjggMjkxLjksMjUyLjAgMjkxLjgsMjUxLjMgMjkxLjYsMjUwLjUgMjkxLjUsMjQ5LjcgMjkxLjQsMjQ5LjAgMjkxLjIsMjQ4LjIgMjkxLjEsMjQ3LjUgMjkxLjAsMjQ2LjcgMjkwLjksMjQ1LjkgMjkwLjgsMjQ1LjIgMjkwLjcsMjQ0LjQgMjkwLjYsMjQzLjcgMjkwLjUsMjQyLjkgMjkwLjQsMjQyLjEgMjkwLjMsMjQxLjQgMjkwLjIsMjQwLjYgMjkwLjIsMjM5LjkgMjkwLjEsMjM5LjEgMjkwLjAsMjM4LjMgMjkwLjAsMjM3LjYgMjg5LjksMjM2LjggMjg5LjksMjM2LjEgMjg5LjgsMjM1LjMgMjg5LjgsMjM0LjYgMjg5LjgsMjMzLjggMjg5LjcsMjMzLjAgMjg5LjcsMjMyLjMgMjg5LjcsMjMxLjUgMjg5LjcsMjMwLjggMjg5LjcsMjMwLjAgMjg5LjcsMjI5LjIgMjg5LjcsMjI4LjUgMjg5LjcsMjI3LjcgMjg5LjcsMjI3LjAgMjg5LjgsMjI2LjIgMjg5LjgsMjI1LjQgMjg5LjgsMjI0LjcgMjg5LjksMjIzLjkgMjg5LjksMjIzLjIgMjkwLjAsMjIyLjQgMjkwLjAsMjIxLjcgMjkwLjEsMjIwLjkgMjkwLjIsMjIwLjEgMjkwLjIsMjE5LjQgMjkwLjMsMjE4LjYgMjkwLjQsMjE3LjkgMjkwLjUsMjE3LjEgMjkwLjYsMjE2LjMgMjkwLjcsMjE1LjYgMjkwLjgsMjE0LjggMjkwLjksMjE0LjEgMjkxLjAsMjEzLjMgMjkxLjEsMjEyLjUgMjkxLjIsMjExLjggMjkxLjQsMjExLjAgMjkxLjUsMjEwLjMgMjkxLjYsMjA5LjUgMjkxLjgsMjA4LjcgMjkxLjksMjA4LjAgMjkyLjEsMjA3LjIgMjkyLjIsMjA2LjUgMjkyLjQsMjA1LjcgMjkyLjYsMjA1LjAgMjkyLjgsMjA0LjIgMjkyLjksMjAzLjQgMjkzLjEsMjAyLjcgMjkzLjMsMjAxLjkgMjkzLjUsMjAxLjIgMjkzLjcsMjAwLjQgMjkzLjksMTk5LjYgMjk0LjIsMTk4LjkgMjk0LjQsMTk4LjEgMjk0LjYsMTk3LjQgMjk0LjgsMTk2LjYgMjk1LjEsMTk1LjggMjk1LjMsMTk1LjEgMjk1LjYsMTk0LjMgMjk1LjgsMTkzLjYgMjk2LjEsMTkyLjggMjk2LjMsMTkyLjEgMjk2LjYsMTkxLjMgMjk2LjksMTkwLjUgMjk3LjEsMTg5LjggMjk3LjQsMTg5LjAgMjk3LjcsMTg4LjMgMjk4LjAsMTg3LjUgMjk4LjMsMTg2LjcgMjk4LjYsMTg2LjAgMjk4LjksMTg1LjIgMjk5LjIsMTg0LjUgMjk5LjYsMTgzLjcgMjk5LjksMTgyLjkgMzAwLjIsMTgyLjIgMzAwLjYsMTgxLjQgMzAwLjksMTgwLjcgMzAxLjIsMTc5LjkgMzAxLjYsMTc5LjEgMzAxLjksMTc4LjQgMzAyLjMsMTc3LjYgMzAyLjcsMTc2LjkgMzAzLjEsMTc2LjEgMzAzLjQsMTc1LjQgMzAzLjgsMTc0LjYgMzA0LjIsMTczLjggMzA0LjYsMTczLjEgMzA1LjAsMTcyLjMgMzA1LjQsMTcxLjYgMzA1LjgsMTcwLjggMzA2LjIsMTcwLjAgMzA2LjcsMTY5LjMgMzA3LjEsMTY4LjUgMzA3LjUsMTY3LjggMzA3LjksMTY3LjAgMzA4LjQsMTY2LjIgMzA4LjgsMTY1LjUgMzA5LjMsMTY0LjcgMzA5LjcsMTY0LjAgMzEwLjIsMTYzLjIgMzEwLjcsMTYyLjUgMzExLjIsMTYxLjcgMzExLjYsMTYwLjkgMzEyLjEsMTYwLjIgMzEyLjYsMTU5LjQgMzEzLjEsMTU4LjcgMzEzLjYsMTU3LjkgMzE0LjEsMTU3LjEgMzE0LjYsMTU2LjQgMzE1LjEsMTU1LjYgMzE1LjcsMTU0LjkgMzE2LjIsMTU0LjEgMzE2LjcsMTUzLjMgMzE3LjMsMTUyLjYgMzE3LjgsMTUxLjggMzE4LjMsMTUxLjEgMzE4LjksMTUwLjMgMzE5LjUsMTQ5LjUgMzIwLjAsMTQ4LjggMzIwLjYsMTQ4LjAgMzIxLjIsMTQ3LjMgMzIxLjgsMTQ2LjUgMzIyLjMsMTQ1LjggMzIyLjksMTQ1LjAgMzIzLjUsMTQ0LjIgMzI0LjEsMTQzLjUgMzI0LjcsMTQyLjcgMzI1LjMsMTQyLjAgMzI2LjAsMTQxLjIgMzI2LjYsMTQwLjQgMzI3LjIsMTM5LjcgMzI3LjgsMTM4LjkgMzI4LjUsMTM4LjIgMzI5LjEsMTM3LjQgMzI5LjgsMTM2LjYgMzMwLjQsMTM1LjkgMzMxLjEsMTM1LjEgMzMxLjgsMTM0LjQgMzMyLjQsMTMzLjYgMzMzLjEsMTMyLjkgMzMzLjgsMTMyLjEgMzM0LjUsMTMxLjMgMzM1LjIsMTMwLjYgMzM1LjksMTI5LjggMzM2LjYsMTI5LjEgMzM3LjMsMTI4LjMgMzM4LjAsMTI3LjUgMzM4LjcsMTI2LjggMzM5LjQsMTI2LjAgMzQwLjEsMTI1LjMgMzQwLjksMTI0LjUgMzQxLjYsMTIzLjcgMzQyLjQsMTIzLjAgMzQzLjEsMTIyLjIgMzQzLjksMTIxLjUgMzQ0LjYsMTIwLjcgMzQ1LjQsMTE5LjkgMzQ2LjIsMTE5LjIgMzQ2LjksMTE4LjQgMzQ3LjcsMTE3LjcgMzQ4LjUsMTE2LjkgMzQ5LjMsMTE2LjIgMzUwLjEsMTE1LjQgMzUwLjksMTE0LjYgMzUxLjcsMTEzLjkgMzUyLjUsMTEzLjEgMzUzLjMsMTEyLjQgMzU0LjIsMTExLjYgMzU1LjAsMTEwLjggMzU1LjgsMTEwLjEgMzU2LjcsMTA5LjMgMzU3LjUsMTA4LjYgMzU4LjQsMTA3LjggMzU5LjIsMTA3LjAgMzYwLjEsMTA2LjMgMzYwLjksMTA1LjUgMzYxLjgsMTA0LjggMzYyLjcsMTA0LjAgMzYzLjYsMTAzLjIgMzY0LjUsMTAyLjUgMzY1LjMsMTAxLjcgMzY2LjIsMTAxLjAgMzY3LjEsMTAwLjIgMzY4LjEsOTkuNSAzNjkuMCw5OC43IDM2OS45LDk3LjkgMzcwLjgsOTcuMiAzNzEuNyw5Ni40IDM3Mi43LDk1LjcgMzczLjYsOTQuOSAzNzQuNiw5NC4xIDM3NS41LDkzLjQgMzc2LjUsOTIuNiAzNzcuNCw5MS45IDM3OC40LDkxLjEgMzc5LjQsOTAuMyAzODAuMyw4OS42IDM4MS4zLDg4LjggMzgyLjMsODguMSAzODMuMyw4Ny4zIDM4NC4zLDg2LjYgMzg1LjMsODUuOCAzODYuMyw4NS4wIDM4Ny4zLDg0LjMgMzg4LjQsODMuNSAzODkuNCw4Mi44IDM5MC40LDgyLjAgMzkxLjQsODEuMiAzOTIuNSw4MC41IDM5My41LDc5LjcgMzk0LjYsNzkuMCAzOTUuNiw3OC4yIDM5Ni43LDc3LjQgMzk3LjgsNzYuNyAzOTguOCw3NS45IDM5OS45LDc1LjIgNDAxLjAsNzQuNCA0MDIuMSw3My42IDQwMy4yLDcyLjkgNDA0LjMsNzIuMSA0MDUuNCw3MS40IDQwNi41LDcwLjYgNDA3LjYsNjkuOSA0MDguNyw2OS4xIDQwOS45LDY4LjMgNDExLjAsNjcuNiA0MTIuMSw2Ni44IDQxMy4zLDY2LjEgNDE0LjQsNjUuMyA0MTUuNiw2NC41IDQxNi43LDYzLjggNDE3LjksNjMuMCA0MTkuMSw2Mi4zIDQyMC4yLDYxLjUgNDIxLjQsNjAuNyA0MjIuNiw2MC4wIDQyMy44LDU5LjIgNDI1LjAsNTguNSA0MjYuMiw1Ny43IDQyNy40LDU3LjAgNDI4LjYsNTYuMiA0MjkuOCw1NS40IDQzMS4wLDU0LjcgNDMyLjMsNTMuOSA0MzMuNSw1My4yIDQzNC43LDUyLjQgNDM2LjAsNTEuNiA0MzcuMiw1MC45IDQzOC41LDUwLjEgNDM5LjcsNDkuNCA0NDEuMCw0OC42IDQ0Mi4zLDQ3LjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFFNEIzRSIgc3Ryb2tlLXdpZHRoPSIyLjQwIiBzdHJva2Utb3BhY2l0eT0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMzYxLjUiIGN5PSIxODYuNSIgcj0iMTI2LjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNDNkU4RiIgc3Ryb2tlLXdpZHRoPSIxLjgwIi8+PHBvbHlsaW5lIHBvaW50cz0iNDA4LjMsNjkuMyAzMTQuNiwzMDMuNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUU0QjNFIiBzdHJva2Utd2lkdGg9IjIuMjAiIHN0cm9rZS1vcGFjaXR5PSIxLjAwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWxpbmUgcG9pbnRzPSIzNjEuNSwxODYuNSAyMzUuMywxODYuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzk3QjNEIiBzdHJva2Utd2lkdGg9IjEuODAiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIgc3Ryb2tlLW9wYWNpdHk9IjEuMDAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjM2MS41IiBjeT0iMTg2LjUiIHI9IjMuNiIgZmlsbD0iIzNDNkU4RiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxjaXJjbGUgY3g9IjIzNS4zIiBjeT0iMTg2LjUiIHI9IjMuNiIgZmlsbD0iI0M5N0IzRCIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxjaXJjbGUgY3g9IjM0NC4xIiBjeT0iMjMwLjAiIHI9IjMuNiIgZmlsbD0iI0M5N0IzRCIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxjaXJjbGUgY3g9IjQwOC4zIiBjeT0iNjkuMyIgcj0iMy42IiBmaWxsPSIjQzk3QjNEIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS4zIi8+PGNpcmNsZSBjeD0iMzE0LjYiIGN5PSIzMDMuNyIgcj0iMy42IiBmaWxsPSIjQzk3QjNEIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS4zIi8+PHRleHQgeD0iNDEwLjMiIHk9IjU0LjMiIGZvbnQtc2l6ZT0iMTUuMCIgZmlsbD0iIzJGMkUyQiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjYwMCIgZm9udC1mYW1pbHk9IlBpbmdGYW5nIFNDLEhpcmFnaW5vIFNhbnMgR0IsSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYiPjx0c3BhbiBkeT0iMC4wMCIgZm9udC1zaXplPSIxNS4wIj5BPC90c3Bhbj48L3RleHQ+PHRleHQgeD0iMzEwLjYiIHk9IjMyMy43IiBmb250LXNpemU9IjE1LjAiIGZpbGw9IiMyRjJFMkIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZvbnQtZmFtaWx5PSJQaW5nRmFuZyBTQyxIaXJhZ2lubyBTYW5zIEdCLEhlbHZldGljYSxBcmlhbCxzYW5zLXNlcmlmIj48dHNwYW4gZHk9IjAuMDAiIGZvbnQtc2l6ZT0iMTUuMCI+QjwvdHNwYW4+PC90ZXh0Pjx0ZXh0IHg9IjM3NC41IiB5PSIxNzguNSIgZm9udC1zaXplPSIxMy41IiBmaWxsPSIjM0M2RThGIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iNjAwIiBmb250LWZhbWlseT0iUGluZ0ZhbmcgU0MsSGlyYWdpbm8gU2FucyBHQixIZWx2ZXRpY2EsQXJpYWwsc2Fucy1zZXJpZiI+PHRzcGFuIGR5PSIwLjAwIiBmb250LXNpemU9IjEzLjUiPk08L3RzcGFuPjwvdGV4dD48dGV4dCB4PSIyMTkuMyIgeT0iMTkxLjUiIGZvbnQtc2l6ZT0iMTMuNSIgZmlsbD0iI0E4NjQxRiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjYwMCIgZm9udC1mYW1pbHk9IlBpbmdGYW5nIFNDLEhpcmFnaW5vIFNhbnMgR0IsSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYiPjx0c3BhbiBkeT0iMC4wMCIgZm9udC1zaXplPSIxMy41Ij5OPC90c3Bhbj48L3RleHQ+PHRleHQgeD0iMzQyLjEiIHk9IjI1MC4wIiBmb250LXNpemU9IjE0LjUiIGZpbGw9IiMyRjJFMkIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZvbnQtZmFtaWx5PSJQaW5nRmFuZyBTQyxIaXJhZ2lubyBTYW5zIEdCLEhlbHZldGljYSxBcmlhbCxzYW5zLXNlcmlmIj48dHNwYW4gZHk9IjAuMDAiIGZvbnQtc2l6ZT0iMTQuNSI+RjwvdHNwYW4+PC90ZXh0Pjx0ZXh0IHg9IjQxNy41IiB5PSIzMjMuNSIgZm9udC1zaXplPSIxMi41IiBmaWxsPSIjM0M2RThGIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZvbnQtZmFtaWx5PSJQaW5nRmFuZyBTQyxIaXJhZ2lubyBTYW5zIEdCLEhlbHZldGljYSxBcmlhbCxzYW5zLXNlcmlmIj48dHNwYW4gZHk9IjAuMDAiIGZvbnQtc2l6ZT0iMTIuNSI+5LulIEFCIOS4uuebtOW+hOeahOWchuS4juWHhue6vyBsIOebuOWIhzwvdHNwYW4+PC90ZXh0Pjx0ZXh0IHg9IjQ2LjAiIHk9IjQzNC4wIiBmb250LXNpemU9IjEzLjUiIGZpbGw9IiNBODY0MUYiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC13ZWlnaHQ9IjUwMCIgZm9udC1mYW1pbHk9IlBpbmdGYW5nIFNDLEhpcmFnaW5vIFNhbnMgR0IsSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYiPjx0c3BhbiBkeT0iMC4wMCIgZm9udC1zaXplPSIxMy41Ij7lj6bvvJpGTiDiiqUgQULvvJtGQyDiiqUgRkTvvJtB44CBT+OAgUQg5LiJ54K55YWx57q/77yb5Lik5YiH57q/5Lqk5LqOIE48L3RzcGFuPjwvdGV4dD48L3N2Zz4=)
+
+
+已知 $A(x_1, y_1)$、$B(x_2, y_2)$ 是过抛物线 $y^2 = 2px \ (p > 0)$ 焦点 $F$ 的弦，$M$ 是 $AB$ 的中点，$l$ 是准线（$x = -\dfrac{p}{2}$），$MN \perp l$ 于 $N$；设 $C$、$D$ 分别为 $A$、$B$ 在准线上的射影（垂足）。则：
+
+1. 以弦 $AB$ 为直径的圆与准线 $l$ 相切；以 $AF$（或 $BF$）为直径的圆与 $y$ 轴相切；
+2. **（新）** $FN \perp AB$；$FC \perp FD$；
+3. **（新）** $A$、$O$、$D$ 三点共线；$B$、$O$、$C$ 三点共线；
+4. 过 $A$、$B$ 的抛物线的两条切线互相垂直，且交点恰为 $N$（在准线上）。
+
+**证明（1）：**
+
+$M$ 是 $AB$ 中点。由抛物线定义，$A$、$B$ 到准线的距离分别等于 $|AF|$、$|BF|$，故 $M$ 到准线的距离为：
+
+$$d = \dfrac{|AF| + |BF|}{2} = \dfrac{|AB|}{2}$$
+
+即圆心 $M$ 到准线的距离等于半径，故以 $AB$ 为直径的圆与准线相切。
+
+以 $AF$ 为直径的圆，圆心为 $AF$ 中点 $\left(\dfrac{x_1 + \dfrac{p}{2}}{2},\ \dfrac{y_1}{2}\right)$，半径为 $\dfrac{|AF|}{2} = \dfrac{x_1 + \dfrac{p}{2}}{2}$。
+
+圆心到 $y$ 轴（$x = 0$）的距离为 $\dfrac{x_1 + \dfrac{p}{2}}{2}$，恰等于半径，故该圆与 $y$ 轴相切。$BF$ 同理。
+
+**证明（2）：**
+
+先证 $FN \perp AB$。
+
+$M\left(\dfrac{x_1 + x_2}{2},\ \dfrac{y_1 + y_2}{2}\right)$，$N\left(-\dfrac{p}{2},\ \dfrac{y_1 + y_2}{2}\right)$。
+
+直线 $FN$ 的斜率：
+
+$$k_{FN} = \dfrac{\dfrac{y_1 + y_2}{2} - 0}{-\dfrac{p}{2} - \dfrac{p}{2}} = -\dfrac{y_1 + y_2}{2p}$$
+
+直线 $AB$ 的斜率（由 $x = \dfrac{y^2}{2p}$，$x_1 - x_2 = \dfrac{y_1^2 - y_2^2}{2p}$）：
+
+$$k_{AB} = \dfrac{y_1 - y_2}{x_1 - x_2} = \dfrac{2p}{y_1 + y_2}$$
+
+故：
+
+$$k_{FN} \cdot k_{AB} = -\dfrac{y_1 + y_2}{2p} \cdot \dfrac{2p}{y_1 + y_2} = -1$$
+
+所以 $FN \perp AB$。（当 $y_1 + y_2 = 0$ 时弦垂直于对称轴：此时 $M$ 与 $F$ 重合，$N\left(-\dfrac{p}{2}, 0\right)$ 在 $x$ 轴上，$FN$ 沿 $x$ 轴方向，显然与弦 $AB$ 垂直。）
+
+再证 $FC \perp FD$。
+
+$C\left(-\dfrac{p}{2},\ y_1\right)$，$D\left(-\dfrac{p}{2},\ y_2\right)$。
+
+$$k_{FC} = \dfrac{y_1 - 0}{-\dfrac{p}{2} - \dfrac{p}{2}} = -\dfrac{y_1}{p}, \quad k_{FD} = -\dfrac{y_2}{p}$$
+
+$$k_{FC} \cdot k_{FD} = \dfrac{y_1 y_2}{p^2} = \dfrac{-p^2}{p^2} = -1$$
+
+（最后一步用了结论2的 $y_1 y_2 = -p^2$。）
+
+所以 $FC \perp FD$。
+
+**证明（3）：**
+
+直线 $OA$ 的斜率：
+
+$$k_{OA} = \dfrac{y_1}{x_1} = \dfrac{y_1}{\dfrac{y_1^2}{2p}} = \dfrac{2p}{y_1}$$
+
+直线 $OD$ 的斜率：
+
+$$k_{OD} = \dfrac{y_2}{-\dfrac{p}{2}} = -\dfrac{2y_2}{p}$$
+
+由结论2，$y_1 y_2 = -p^2$，即 $y_2 = -\dfrac{p^2}{y_1}$，代入得：
+
+$$k_{OD} = -\dfrac{2}{p} \cdot \left(-\dfrac{p^2}{y_1}\right) = \dfrac{2p}{y_1} = k_{OA}$$
+
+故 $A$、$O$、$D$ 三点共线。同理可证 $B$、$O$、$C$ 三点共线。
+
+**证明（4）：**
+
+抛物线 $y^2 = 2px$ 在 $A(x_1, y_1)$ 处的切线方程为 $y_1 y = p(x + x_1)$，斜率为 $\dfrac{p}{y_1}$；在 $B(x_2, y_2)$ 处的切线方程为 $y_2 y = p(x + x_2)$，斜率为 $\dfrac{p}{y_2}$。
+
+两切线斜率之积：
+
+$$k_1 k_2 = \dfrac{p^2}{y_1 y_2} = \dfrac{p^2}{-p^2} = -1$$
+
+故两切线互相垂直。
+
+求交点：由 $y_1 y = p(x + x_1)$ 与 $y_2 y = p(x + x_2)$ 两式相减：
+
+$$(y_1 - y_2)y = p(x_1 - x_2) = p\cdot\dfrac{y_1^2 - y_2^2}{2p} = \dfrac{(y_1 - y_2)(y_1 + y_2)}{2}$$
+
+故 $y = \dfrac{y_1 + y_2}{2}$。代入 $y_1 y = p(x + x_1)$：
+
+$$x = \dfrac{y_1 y}{p} - x_1 = \dfrac{y_1(y_1 + y_2)}{2p} - \dfrac{y_1^2}{2p} = \dfrac{y_1 y_2}{2p} = -\dfrac{p}{2}$$
+
+即交点坐标为 $\left(-\dfrac{p}{2},\ \dfrac{y_1 + y_2}{2}\right)$，恰为 $N$ 点，故两条切线的交点在准线上，且交点就是 $N$（结合性质2，$FN \perp AB$ 即 $FN$ 是两切线的交点与焦点的连线）。
+
+证毕。
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

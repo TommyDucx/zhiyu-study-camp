@@ -1,0 +1,40 @@
+{
+  "id": "d-1083b266f1",
+  "source": "数学/圆锥曲线/示意图总览.html",
+  "fileName": "示意图总览.html",
+  "title": "示意图总览",
+  "pageTitle": "圆锥曲线示意图总览",
+  "subject": "数学",
+  "folderPath": "圆锥曲线",
+  "sourceModified": 1794663121144.6465,
+  "css": "styles/d-1083b266f1.css",
+  "points": [
+    {
+      "id": "p-122243d4559325",
+      "title": "椭圆（12 张）",
+      "level": 2,
+      "order": 0,
+      "file": "points/p-122243d4559325.html",
+      "headingPath": [],
+      "excerpt": "椭圆（12 张） xyPF1F2O|PF₁| + |PF₂| = 2a (2a > 2c)椭圆的第一定义 xyPA1A2kPA₁kPA₂kPA₁ · kPA₂ = −b² / a²结论1 · 长轴顶点斜率乘积 xyABMOkOM · kAB = −b² / a²结论2 · 中点弦斜率乘积（点差法） xyABPOkPA · kPB = −b² / a²结论3 · 过原点弦的斜率乘积 xyPF1F2θr₁r₂S = b²·tan(θ/2) = c·|y₀|结论4 · 焦点三角形面积 xyPA₂a−ca+cF1F2P 在"
+    },
+    {
+      "id": "p-048ec551db97ae",
+      "title": "双曲线（8 张）",
+      "level": 2,
+      "order": 1,
+      "file": "points/p-048ec551db97ae.html",
+      "headingPath": [],
+      "excerpt": "双曲线（8 张） xyPF1F2θS = b² / tan(θ/2) = c·|y₀|结论1 · 焦点三角形面积 xyP(x₀, y₀)F1F2|PF₁||PF₂||PF₁| = |ex₀ + a| |PF₂| = |ex₀ − a|结论2 · 焦半径公式 xyPQFα|PF| = b² / |a − c·cosα||QF| = b² / |a + c·cosα||PQ| = |2ab² / (a² − c²cos²α)|结论3 · 焦点弦的焦半径角度式 xyF₂H₁H₂bby = (b/a)xy = −(b/a)"
+    },
+    {
+      "id": "p-61d0ddc91514c8",
+      "title": "抛物线（12 张）",
+      "level": 2,
+      "order": 2,
+      "file": "points/p-61d0ddc91514c8.html",
+      "headingPath": [],
+      "excerpt": "抛物线（12 张） xylx = −p/2PF|PF|d|PF| = d（动点到定点的距离 = 到定直线的距离）抛物线的定义 xylx = −p/2P(x₀, y₀)F|PF| = x₀ + p/2焦半径的最小值为 p/2（在顶点处取得）结论1 · 焦半径公式 xyABFx₁x₂ = p²/4y₁y₂ = −p²设 AB 为过焦点 F 的弦（x = my + p/2）结论2 · 焦点弦的坐标关系 xyABFα|AF| = p / (1 − cosα)|BF| = p / (1 + cosα)α 为弦 AB 的倾斜角"
+    }
+  ]
+}

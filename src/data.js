@@ -26,24 +26,24 @@
 
   const ACHIEVEMENTS = Object.freeze([
     {
-      id: 'first', name: '初次点灯', desc: '完整读完第 1 篇复习资料',
-      icon: 'spark', metric: 'documents', target: 1, xp: 10, coins: 3,
+      id: 'first', name: '初次点灯', desc: '掌握第 1 个知识点',
+      icon: 'spark', metric: 'points', target: 1, xp: 10, coins: 3,
     },
     {
-      id: 'explorer', name: '五篇小径', desc: '累计完整读完 5 篇复习资料',
-      icon: 'book', metric: 'documents', target: 5, xp: 30, coins: 10,
+      id: 'explorer', name: '十点贯通', desc: '累计掌握 10 个知识点',
+      icon: 'book', metric: 'points', target: 10, xp: 30, coins: 10,
     },
     {
-      id: 'collector', name: '五科巡游', desc: '五个学科都至少读完 1 篇',
+      id: 'collector', name: '五科巡游', desc: '五个学科都至少掌握 1 个知识点',
       icon: 'cards', metric: 'subjectsSeen', target: 5, xp: 35, coins: 12,
     },
     {
-      id: 'master5', name: '十五篇精读', desc: '累计完整读完 15 篇复习资料',
-      icon: 'trophy', metric: 'documents', target: 15, xp: 50, coins: 20,
+      id: 'master5', name: '五十点精进', desc: '累计掌握 50 个知识点',
+      icon: 'trophy', metric: 'points', target: 50, xp: 50, coins: 20,
     },
     {
-      id: 'master15', name: '半百卷宗', desc: '累计完整读完 50 篇复习资料',
-      icon: 'shield', metric: 'documents', target: 50, xp: 100, coins: 40,
+      id: 'master15', name: '一百五十点', desc: '累计掌握 150 个知识点',
+      icon: 'shield', metric: 'points', target: 150, xp: 100, coins: 40,
     },
     {
       id: 'streak3', name: '三日营火', desc: '连续打卡达到 3 天',

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8.4 例题</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 8.4 例题
+
+**例 16（讲义题 23）**　圆 $E:(x+p)^2+y^2=r^2$ 与抛物线 $C:y^2=2px$ 交于 $A$、$B$，分别以 $A$、$B$ 为切点作 $E$ 的切线 $l_1$、$l_2$，若 $l_1$、$l_2$ 都过 $C$ 的焦点 $F$，求 $\cos\angle AEB$。
+
+**解（思路）：** 设 $A(x_1,y_1)$ 在抛物线上，$EA$ 是圆的半径，切线 $l_1\perp EA$。
+
+由 $l_1$ 过 $F\left(\dfrac p2,0\right)$ 且 $E(-p,0)$，可得 $EA\perp AF$，即 $\angle EAF=90°$。
+
+又 $A$ 在圆上：$\lvert EA\rvert=r$；在抛物线上：$\lvert AF\rvert=x_1+\dfrac p2$。
+
+由 $A$ 的坐标与 $E$、$F$ 的位置关系（$\lvert EF\rvert=\dfrac{3p}{2}$），在 $\mathrm{Rt}\triangle EAF$ 中：
+
+$$\lvert EA\rvert^2+\lvert AF\rvert^2=\lvert EF\rvert^2\quad\Longrightarrow\quad r^2+\left(x_1+\dfrac p2\right)^2=\dfrac{9p^2}{4}$$
+
+再由 $A$ 在圆上：$(x_1+p)^2+y_1^2=r^2$ 且 $y_1^2=2px_1$，联立可解出 $x_1$、$r$。
+
+最后由对称性，$\angle AEB=2\angle AEF$，用 $\cos\angle AEF=\dfrac{\lvert EA\rvert}{\lvert EF\rvert}=\dfrac{r}{3p/2}$ 及二倍角公式求 $\cos\angle AEB$。
+
+（本题重在**把"切线过焦点"翻译成"半径与焦半径垂直"**，这是圆与抛物线结合的关键转换。）
+
+**例 17（讲义题 25）**　椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ 的左、右焦点为 $F_1$、$F_2$，过 $F_2$ 向圆 $x^2+y^2=\dfrac14b^2$ 引切线交椭圆于点 $P$，$O$ 为原点，若 $\lvert OP\rvert=\lvert OF_2\rvert$，求离心率。
+
+**解：**
+
+**第一步：切线的几何意义。** 圆 $x^2+y^2=\dfrac{b^2}{4}$ 的半径 $\rho=\dfrac b2$。设切点为 $T$，则 $OT\perp PF_2$，且 $\lvert OT\rvert=\dfrac b2$。
+
+**第二步：$\lvert OP\rvert=\lvert OF_2\rvert=c$ 的含义。** $P$ 同时在椭圆与圆 $x^2+y^2=c^2$ 上。联立：
+
+$$\dfrac{x^2}{a^2}+\dfrac{c^2-x^2}{b^2}=1\quad\Longrightarrow\quad x_0^2=\dfrac{a^2\left(c^2-b^2\right)}{c^2}$$
+
+（推导：$x^2\left(\dfrac1{a^2}-\dfrac1{b^2}\right)=1-\dfrac{c^2}{b^2}=\dfrac{b^2-c^2}{b^2}$，两边乘 $a^2b^2$ 整理即得。）
+
+**第三步：弦 $PF_2$ 与圆相切。**
+
+直线 $PF_2$ 过 $F_2(c,0)$ 与 $P(x_0,y_0)$，原点到它的距离等于 $\dfrac b2$：
+
+$$\dfrac{\lvert cy_0\rvert}{\lvert PF_2\rvert}=\dfrac b2$$
+
+而 $\lvert PF_2\rvert^2=(x_0-c)^2+y_0^2=2c(c-x_0)$（用 $x_0^2+y_0^2=c^2$），$y_0^2=c^2-x_0^2$。代入：
+
+$$\dfrac{c^2\left(c^2-x_0^2\right)}{2c(c-x_0)}=\dfrac{b^2}{4}\quad\Longrightarrow\quad\dfrac{c^2(c+x_0)}{2c}=\dfrac{b^2}{4}\quad\Longrightarrow\quad x_0=\dfrac{b^2}{2c}-c$$
+
+**第四步：两式联立求 $e$。** 把 $b^2=a^2-c^2$ 代入 $x_0=\dfrac{a^2-3c^2}{2c}$，再由第二步：
+
+$$\left(\dfrac{a^2-3c^2}{2c}\right)^2=\dfrac{a^2\left(c^2-b^2\right)}{c^2}=\dfrac{a^2\left(2c^2-a^2\right)}{c^2}$$
+
+令 $u=e^2=\dfrac{c^2}{a^2}$，两边同除 $a^4$：
+
+$$(1-3u)^2=4(2u-1)\quad\Longrightarrow\quad9u^2-14u+5=0\quad\Longrightarrow\quad u=1\ \text{或}\ u=\dfrac59$$
+
+$u=1$ 不成立（$e<1$），故
+
+$$e=\sqrt{\dfrac59}=\dfrac{\sqrt5}{3}$$
+
+**答案：$\dfrac{\sqrt5}{3}$（选项 C）。**
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+
+@page { size: A4; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+/* 屏幕预览：加一圈留白，模拟纸张观感；打印时由 @page margin 接管，此处归零 */
+@media screen {
+  body { margin:0 auto; padding:14mm 15mm 16mm; max-width:210mm; background:#FFFFFF; }
+}
+@media print { body { padding:0; margin:0; max-width:none; } }
+
+body { font-family:"Times New Roman","Songti SC",serif;
+  font-size:10.5pt; line-height:1.78; color:#2A2A28; }
+
+/* ── 封面 ── */
+.cover { height:247mm; display:flex; flex-direction:column; justify-content:center;
+  align-items:center; text-align:center; break-after:page; }
+.cover .kicker { font-size:11pt; letter-spacing:.32em; color:#B4831F; margin-bottom:9mm; }
+.cover h1 { font-size:27pt; color:#1E4B3E; margin:0 0 4mm; letter-spacing:.05em;
+  font-weight:600; line-height:1.35; }
+.cover .rule { width:52mm; height:2.6pt; background:#C97B3D; margin:0 0 6mm; }
+.cover .sub { font-size:14pt; color:#5A5A55; margin-bottom:16mm; letter-spacing:.14em; }
+.cover .meta { font-size:10pt; color:#7A756B; line-height:2.1; }
+.cover .meta b { color:#1E4B3E; }
+.cover .foot { margin-top:20mm; font-size:9pt; color:#9A927F; letter-spacing:.1em; }
+
+/* ── 目录 ── */
+.toc { break-after:page; }
+.toc h2 { font-size:17pt; color:#1E4B3E; margin:0 0 2mm; letter-spacing:.08em; }
+.toc .tocrule { height:2pt; background:#1E4B3E; margin-bottom:6mm; }
+.toc ol { list-style:none; padding:0; margin:0; }
+.toc > ol > li { margin-bottom:4.4mm; }
+.toc .ch { display:flex; align-items:baseline; font-size:12.5pt; color:#1E4B3E;
+  font-weight:600; }
+.toc .ch .dots { flex:1; border-bottom:1px dotted #C9CFC6; margin:0 2mm 0 2mm;
+  transform:translateY(-2px); }
+.toc .ch .pg { color:#C97B3D; font-variant-numeric:tabular-nums; }
+.toc .secs { margin:1.4mm 0 0 6mm; font-size:9.6pt; color:#6B6353; line-height:1.85; }
+.toc .secs span { white-space:nowrap; margin-right:5mm; }
+.toc .secs b { color:#8A6414; font-weight:600; }
+
+/* ── 正文 ── */
+.chapter { break-before:page; }
+.chapter > h2 { font-size:16pt; color:#1E4B3E; margin:0 0 1.5mm; letter-spacing:.04em;
+  break-after:avoid; }
+.chapter > .chrule { height:2pt; background:#1E4B3E; margin:0 0 5mm; }
+h3 { font-size:12pt; color:#1E4B3E; margin:6.5mm 0 2.2mm; padding-left:3mm;
+  border-left:3.4pt solid #C97B3D; break-after:avoid; }
+p { margin:0 0 2mm; text-align:justify; }
+b { color:#16382E; }
+sup, sub { font-size:.72em; line-height:0; }
+.star { color:#C97B3D; }
+.lead { font-size:9.6pt; color:#7A756B; margin:-1mm 0 3mm; padding-left:3mm;
+  border-left:2pt solid #E0D9C8; }
+
+ol, ul { margin:0 0 2.6mm; padding-left:8mm; }
+li { margin-bottom:1.1mm; text-align:justify; }
+
+figure.fig { margin:3mm 0 4mm; padding:2mm; background:#FFFFFF;
+  border:.7pt solid #D9D3C4; border-radius:2mm; break-inside:avoid; text-align:center; }
+figure.fig svg { display:block; width:100%; height:auto; }
+figure.fig img { display:block; width:100%; height:auto; }
+figure.fig figcaption { font-size:8.8pt; color:#7A756B; margin-top:1.6mm;
+  letter-spacing:.02em; }
+
+table { width:100%; border-collapse:collapse; font-size:9.2pt; margin:2.4mm 0 3.6mm;
+  break-inside:avoid; }
+thead { display:table-header-group; }
+th, td { border:.6pt solid #C9CFC6; padding:1.5mm 2.2mm; vertical-align:top;
+  line-height:1.6; }
+th { background:#EAF1EC; color:#1E4B3E; font-weight:600; }
+/* th 已 600 字重；嵌套 <b> 若再加重会触发 Chromium 合成加粗→Type3 字体 */
+th b, th strong { font-weight:600; }
+tbody tr:nth-child(even) td { background:#FCFBF7; }
+
+.box { margin:2.6mm 0 3.6mm; padding:2.4mm 3.4mm; border-radius:1.6mm;
+  break-inside:avoid; font-size:9.8pt; }
+.box .cap { font-weight:600; margin-bottom:1.2mm; font-size:10pt; }
+.box p:last-child, .box ol:last-child, .box ul:last-child, .box table:last-child
+  { margin-bottom:0; }
+.box.yicuo { background:#FBF1EF; border:.8pt solid #D9A79F; }
+.box.yicuo .cap { color:#A6403A; }
+.box.note { background:#EAF1EC; border:.8pt solid #A9C0B2; }
+.box.note .cap { color:#1E4B3E; }
+.box table { font-size:8.9pt; margin:1.6mm 0 1mm; }
+.box th { background:#FFFFFF; }
+.box.yicuo th { color:#A6403A; }
+
+/* 章首页：标题块 + 思维导图 */
+.chap-head { text-align:center; padding-top:6mm; margin-bottom:7mm; }
+.chap-head .kicker { font-size:9.5pt; color:#B4831F; letter-spacing:.3em;
+  margin-bottom:5mm; }
+.chap-head h1 { font-size:22pt; color:#1E4B3E; margin:0 0 3.5mm; font-weight:600;
+  letter-spacing:.05em; }
+.chap-head .rule { width:42mm; height:2.4pt; background:#C97B3D; margin:0 auto 4.5mm; }
+.chap-head .sub { font-size:10.5pt; color:#5A5A55; letter-spacing:.08em; }
+.chap-head .sub b { color:#1E4B3E; }
+.mm-title { text-align:center; font-size:10pt; color:#7A756B; letter-spacing:.22em;
+  margin:0 0 4mm; }
+.mm-wrap { text-align:center; }
+.mm-wrap svg { display:block; margin:0 auto; }
+.mm-page { break-after:page; }
+.content { break-before:page; }
+@media screen { .chap-head { padding-top:0; } }
+
+
+html,body{margin:0!important;padding:0!important;min-height:100%;overflow-x:hidden!important}
+body{display:block!important}
+.zy-point{max-width:980px;margin:0 auto;padding:30px clamp(16px,4vw,44px) 72px;box-sizing:border-box}
+.zy-point img,.zy-point svg,.zy-point table,.zy-point iframe{max-width:100%}
+.zy-point .shell,.zy-point .wrap,.zy-point .layout,.zy-point .page-shell{display:block!important;width:auto!important;max-width:none!important;margin:0!important;padding:0!important;background:none!important}
+.zy-point nav,.zy-point aside,.zy-point header,.zy-point footer,.zy-point script{display:none!important}

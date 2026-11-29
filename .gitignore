@@ -8,3 +8,5 @@ coverage/
 # Original single-file prototype kept locally; the maintained entry is index.html.
 知屿学习营地.html
 legacy/
+# Generated copy of the private knowledge pack; the source under knowledge-pack/ is tracked.
+dist/knowledge-pack/

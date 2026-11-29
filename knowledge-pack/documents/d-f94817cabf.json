@@ -1,0 +1,598 @@
+{
+  "id": "d-f94817cabf",
+  "source": "化学/必修二/重点知识速记.html",
+  "fileName": "重点知识速记.html",
+  "title": "重点知识速记",
+  "pageTitle": "必修二《化学与技术》重点知识速记",
+  "subject": "化学",
+  "folderPath": "必修二",
+  "sourceModified": 1795274719935.059,
+  "css": "styles/d-f94817cabf.css",
+  "points": [
+    {
+      "id": "p-ef7a23a36ed036",
+      "title": "5.1 硫及其化合物",
+      "level": 4,
+      "order": 0,
+      "file": "points/p-ef7a23a36ed036.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素",
+        "基础知识"
+      ],
+      "excerpt": "5.1 硫及其化合物 硫单质：俗称硫黄，淡黄色固体，难溶于水，易溶于 CSX2\\ce{CS2}CSX2​（可用于洗去残留的硫）。自然界中既有游离态（火山喷口附近）也有化合态。 硫的化学性质——既有氧化性又有还原性： 表现反应硫的作用氧化性Fe+S→ΔFeS\\ce{Fe + S ->[\\Delta] FeS}Fe+SΔ​FeS氧化剂（把 Fe\\ce{Fe}Fe 氧化为 +2+2+2 价）2 Cu+S→ΔCuX2S\\ce{2Cu + S ->[\\Delta] Cu2S}2Cu+SΔ​CuX2​S氧化剂（把 Cu\\ce{"
+    },
+    {
+      "id": "p-a4a71ffdba28c5",
+      "title": "5.2 氮及其化合物",
+      "level": 4,
+      "order": 1,
+      "file": "points/p-a4a71ffdba28c5.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素",
+        "基础知识"
+      ],
+      "excerpt": "5.2 氮及其化合物 氮的固定：将大气中游离态的氮（NX2\\ce{N2}NX2​）转化为氮的化合物的过程。 类型实例自然固氮① 高能固氮（闪电）：NX2+OX2→放电2 NO\\ce{N2 + O2 ->[\\text{放电}] 2NO}NX2​+OX2​放电​2NO；② 生物固氮（根瘤菌）人工固氮工业合成氨：NX2+3 HX2⇌高温高压催化剂2 NHX3\\ce{N2 + 3H2 <=>[催化剂][高温高压] 2NH3}NX2​+3HX2​催化剂高温高压​2NHX3​ NO\\ce{NO}NO 与 NOX2\\ce{NO2"
+    },
+    {
+      "id": "p-2e945c433cca96",
+      "title": "5.3 无机非金属材料",
+      "level": 4,
+      "order": 2,
+      "file": "points/p-2e945c433cca96.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素",
+        "基础知识"
+      ],
+      "excerpt": "5.3 无机非金属材料 硅：灰黑色固体，是良好的半导体材料（芯片、太阳能电池）。 二氧化硅（SiOX2\\ce{SiO2}SiOX2​）： 性质反应不与水反应，也不与一般酸反应—与氢氟酸反应SiOX2+4 HF=SiFX4↑+2 HX2O\\ce{SiO2 + 4HF = SiF4 ^ + 2H2O}SiOX2​+4HF=SiFX4​↑+2HX2​O（HF 是唯一能与 SiOX2\\ce{SiO2}SiOX2​ 反应的酸）与碱反应SiOX2+2 NaOH=NaX2SiOX3+HX2O\\ce{SiO2 + 2NaOH = "
+    },
+    {
+      "id": "p-4f4d08425fcaef",
+      "title": "规律与结论速记",
+      "level": 3,
+      "order": 3,
+      "file": "points/p-4f4d08425fcaef.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素"
+      ],
+      "excerpt": "规律与结论速记 ① 硫的「价—类」二维图 HX2S(−2)→S(0)→SOX2(+4)→HX2SOX4(+6)\\ce{H2S}(-2) \\to \\ce{S}(0) \\to \\ce{SO2}(+4) \\to \\ce{H2SO4}(+6)HX2​S(−2)→S(0)→SOX2​(+4)→HX2​SOX4​(+6) 中间价态（000、+4+4+4）既有氧化性又有还原性；最低价（−2-2−2）只有还原性；最高价（+6+6+6）只有氧化性。 ② SOX2\\ce{SO2}SOX2​ 的「三不」 不能使石蕊褪色（只变红）；使溴水"
+    },
+    {
+      "id": "p-4b0e0b13f6bf06",
+      "title": "表 1 硫及其化合物速查",
+      "level": 4,
+      "order": 4,
+      "file": "points/p-4b0e0b13f6bf06.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素",
+        "速查表"
+      ],
+      "excerpt": "表 1 硫及其化合物速查 物质颜色状态关键性质S\\ce{S}S淡黄色固体既有氧化性又有还原性SOX2\\ce{SO2}SOX2​无色刺激性气体酸性氧化物、还原性、氧化性、漂白性SOX3\\ce{SO3}SOX3​无色固体（标况）酸性氧化物，与水剧烈反应HX2SOX4\\ce{H2SO4}HX2​SOX4​（浓）无色油状液体吸水性、脱水性、强氧化性HX2S\\ce{H2S}HX2​S无色臭鸡蛋气味气体强还原性"
+    },
+    {
+      "id": "p-91b4f4df6bc5c8",
+      "title": "表 2 SO2 与 Cl2 漂白对比",
+      "level": 4,
+      "order": 5,
+      "file": "points/p-91b4f4df6bc5c8.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素",
+        "速查表"
+      ],
+      "excerpt": "表 2 SO2 与 Cl2 漂白对比 项目SOX2\\ce{SO2}SOX2​ClX2\\ce{Cl2}ClX2​（HClO\\ce{HClO}HClO）原理化合漂白氧化漂白可逆性可逆不可逆品红加热后恢复红色不恢复使石蕊只变红先变红后褪色使溴水褪色因还原性因氧化性"
+    },
+    {
+      "id": "p-6cd444f0b628e6",
+      "title": "表 3 氮及其化合物速查",
+      "level": 4,
+      "order": 6,
+      "file": "points/p-6cd444f0b628e6.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素",
+        "速查表"
+      ],
+      "excerpt": "表 3 氮及其化合物速查 物质颜色关键性质NX2\\ce{N2}NX2​无色化学性质稳定NHX3\\ce{NH3}NHX3​无色刺激性气体极易溶于水、显碱性、有还原性NO\\ce{NO}NO无色易被氧化为 NOX2\\ce{NO2}NOX2​；排水法收集NOX2\\ce{NO2}NOX2​红棕色与水反应生成 HNOX3\\ce{HNO3}HNOX3​ 与 NO\\ce{NO}NOHNOX3\\ce{HNO3}HNOX3​（浓）无色（久置变黄）不稳定、强氧化性"
+    },
+    {
+      "id": "p-01cf1490963fa4",
+      "title": "表 4 氮氧化物溶于水速查",
+      "level": 4,
+      "order": 7,
+      "file": "points/p-01cf1490963fa4.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素",
+        "速查表"
+      ],
+      "excerpt": "表 4 氮氧化物溶于水速查 体系反应恰好反应的体积比NOX2\\ce{NO2}NOX2​ 单独3 NOX2+HX2O=2 HNOX3+NO\\ce{3NO2 + H2O = 2HNO3 + NO}3NOX2​+HX2​O=2HNOX3​+NO剩余 13\\dfrac{1}{3}31​ 体积 NO\\ce{NO}NONOX2+OX2\\ce{NO2 + O2}NOX2​+OX2​4 NOX2+OX2+2 HX2O=4 HNOX3\\ce{4NO2 + O2 + 2H2O = 4HNO3}4NOX2​+OX2​+2HX2​O=4H"
+    },
+    {
+      "id": "p-e545d215a5f4b6",
+      "title": "表 5 硅及其化合物速查",
+      "level": 4,
+      "order": 8,
+      "file": "points/p-e545d215a5f4b6.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素",
+        "速查表"
+      ],
+      "excerpt": "表 5 硅及其化合物速查 物质关键性质Si\\ce{Si}Si半导体材料（芯片、太阳能电池）SiOX2\\ce{SiO2}SiOX2​只与 HF\\ce{HF}HF 反应；与碱、碱性氧化物在高温下反应HX2SiOX3\\ce{H2SiO3}HX2​SiOX3​白色胶状沉淀，酸性弱于 HX2COX3\\ce{H2CO3}HX2​COX3​NaX2SiOX3\\ce{Na2SiO3}NaX2​SiOX3​水溶液俗称「水玻璃」，可作黏合剂、防火剂"
+    },
+    {
+      "id": "p-afbfe10d93c9c8",
+      "title": "表 6 重要反应方程式速查",
+      "level": 4,
+      "order": 9,
+      "file": "points/p-afbfe10d93c9c8.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素",
+        "速查表"
+      ],
+      "excerpt": "表 6 重要反应方程式速查 反应方程式硫与铁Fe+S→ΔFeS\\ce{Fe + S ->[\\Delta] FeS}Fe+SΔ​FeS硫燃烧S+OX2→点燃SOX2\\ce{S + O2 ->[\\text{点燃}] SO2}S+OX2​点燃​SOX2​SOX2\\ce{SO2}SOX2​ 催化氧化2 SOX2+OX2⇌ΔVX2OX52 SOX3\\ce{2SO2 + O2 <=>[V2O5][\\Delta] 2SO3}2SOX2​+OX2​VX2​OX5​Δ​2SOX3​SOX2\\ce{SO2}SOX2​ 与 HX2S\\c"
+    },
+    {
+      "id": "p-a177d9ac832c78",
+      "title": "表 7 考前 30 秒自查",
+      "level": 4,
+      "order": 10,
+      "file": "points/p-a177d9ac832c78.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素",
+        "速查表"
+      ],
+      "excerpt": "表 7 考前 30 秒自查 [ ] 硫与铁生成的是 FeS\\ce{FeS}FeS 还是 FeX2SX3\\ce{Fe2S3}FeX2​SX3​？（FeS\\ce{FeS}FeS）[ ] SOX2\\ce{SO2}SOX2​ 使石蕊褪色吗？（不，只变红）[ ] SOX2\\ce{SO2}SOX2​ 使溴水褪色是漂白性还是还原性？（还原性）[ ] 检验 SOX4X2−\\ce{SO4^2-}SOX4​X2− 前加稀盐酸酸化了吗？[ ] NO\\ce{NO}NO 和 NOX2\\ce{NO2}NOX2​ 的颜色记反了吗？（NO\\ce{"
+    },
+    {
+      "id": "p-53c9b51ccfdb9b",
+      "title": "原页对照（深圳真题补充）",
+      "level": 4,
+      "order": 11,
+      "file": "points/p-53c9b51ccfdb9b.html",
+      "headingPath": [
+        "01第5章 化工生产中的重要非金属元素",
+        "速查表"
+      ],
+      "excerpt": "原页对照（深圳真题补充） 以下为对应真题的学而思原页（深圳各校高一/高二期末），题目已重写在上方，原页供对照排版。"
+    },
+    {
+      "id": "p-8941174b7262e8",
+      "title": "6.1 化学能与热能",
+      "level": 4,
+      "order": 12,
+      "file": "points/p-8941174b7262e8.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "基础知识"
+      ],
+      "excerpt": "6.1 化学能与热能 化学反应中的能量变化通常表现为热量的变化，据此把反应分为两类： 类型定义能量关系ΔH\\D HΔH放热反应放出热量的反应反应物总能量 > 生成物总能量ΔH<0\\D H < 0ΔH<0吸热反应吸收热量的反应反应物总能量 < 生成物总能量ΔH>0\\D H > 0ΔH>0 常见的放热反应：所有燃烧反应、酸碱中和、金属与酸、铝热反应、大多数化合反应。 常见的吸热反应：大多数分解反应、C\\ce{C}C 与 HX2O(g)\\ce{H2O(g)}HX2​O(g) 或 COX2\\ce{CO2}COX2​ 反应、"
+    },
+    {
+      "id": "p-ea4d6aaff16253",
+      "title": "6.2 化学能与电能",
+      "level": 4,
+      "order": 13,
+      "file": "points/p-ea4d6aaff16253.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "基础知识"
+      ],
+      "excerpt": "6.2 化学能与电能 化学能转化为电能的两条途径： 途径过程特点间接（火力发电）化学能 →\\to→ 热能 →\\to→ 机械能 →\\to→ 电能多次转化、利用率低；化石燃料不可再生且污染环境直接（原电池）化学能 →\\to→ 电能效率高、污染小 原电池：把化学能直接转化为电能的装置。 构成条件（缺一不可）： 能自发进行的氧化还原反应；两个活动性不同的电极（金属或石墨）；电解质溶液（或熔融电解质）；形成闭合回路。 以铜锌原电池（Zn\\ce{Zn}Zn | 稀硫酸 | Cu\\ce{Cu}Cu）为例： 项目负极（Zn\\ce{"
+    },
+    {
+      "id": "p-4ec7b8131d2a07",
+      "title": "6.3 化学反应的速率",
+      "level": 4,
+      "order": 14,
+      "file": "points/p-4ec7b8131d2a07.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "基础知识"
+      ],
+      "excerpt": "6.3 化学反应的速率 定义：用单位时间内浓度的改变量表示，衡量化学反应进行的快慢。 v=ΔcΔtv = \\frac{\\D c}{\\D t}v=ΔtΔc​ 单位：mol⋅L−1⋅s−1\\text{mol}\\cdot\\text{L}^{-1}\\cdot\\text{s}^{-1}mol⋅L−1⋅s−1 或 mol⋅L−1⋅min−1\\text{mol}\\cdot\\text{L}^{-1}\\cdot\\text{min}^{-1}mol⋅L−1⋅min−1。 三条要点： Δc\\D cΔc 取绝对值，故 vvv 恒为正值；固"
+    },
+    {
+      "id": "p-478f79bbe09068",
+      "title": "6.4 化学反应的限度与调控",
+      "level": 4,
+      "order": 15,
+      "file": "points/p-478f79bbe09068.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "基础知识"
+      ],
+      "excerpt": "6.4 化学反应的限度与调控 可逆反应：在同一条件下，既能向正反应方向进行、同时又能向逆反应方向进行的反应。 书写时用「⇌\\rightleftharpoons⇌」代替「===」，如 NX2+3 HX2⇌2 NHX3\\ce{N2 + 3H2 <=> 2NH3}NX2​+3HX2​​2NHX3​。 化学平衡状态：在一定条件下，可逆反应进行到正反应速率与逆反应速率相等、反应物与生成物的浓度不再变化的状态。 五大特征： 字含义逆只有可逆反应才能达到平衡等v(正)=v(逆)v(\\text{正}) = v(\\text{逆})v"
+    },
+    {
+      "id": "p-f45338aa7d2aa3",
+      "title": "做题技巧（分步操作）",
+      "level": 4,
+      "order": 16,
+      "file": "points/p-f45338aa7d2aa3.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "规律与结论速记"
+      ],
+      "excerpt": "做题技巧（分步操作） 技巧 1 · 原电池正负极与电子/离子流向判断：三步 第一步 · 定负极：较活泼的金属（或通入燃料气的一极）失电子被氧化，作负极。第二步 · 定电子流向：电子从负极经导线流向正极（电子不下水）。第三步 · 定离子流向：溶液中阳离子移向正极、阴离子移向负极（正正负负）。 口诀：「负失氧、正得还；电子走导线，离子走溶液」。"
+    },
+    {
+      "id": "p-8367c7ff958b28",
+      "title": "表 1 吸放热反应速查",
+      "level": 4,
+      "order": 17,
+      "file": "points/p-8367c7ff958b28.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "速查表"
+      ],
+      "excerpt": "表 1 吸放热反应速查 类型ΔH\\D HΔH能量关系常见实例放热ΔH<0\\D H < 0ΔH<0反应物 >>> 生成物燃烧、中和、金属与酸、铝热吸热ΔH>0\\D H > 0ΔH>0反应物 <<< 生成物多数分解、C\\ce{C}C 还原、盐类水解"
+    },
+    {
+      "id": "p-8effda35a208b3",
+      "title": "表 2 原电池速查",
+      "level": 4,
+      "order": 18,
+      "file": "points/p-8effda35a208b3.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "速查表"
+      ],
+      "excerpt": "表 2 原电池速查 项目负极正极电极材料较活泼金属较不活泼金属 / 石墨反应类型氧化反应还原反应电子流出流入离子阴离子移向阳离子移向现象溶解、质量减轻有气泡或析出金属 构成条件：自发氧还 + 两个活动性不同的电极 + 电解质溶液 + 闭合回路。"
+    },
+    {
+      "id": "p-263f16d8cab14b",
+      "title": "表 3 常见化学电源速查",
+      "level": 4,
+      "order": 19,
+      "file": "points/p-263f16d8cab14b.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "速查表"
+      ],
+      "excerpt": "表 3 常见化学电源速查 电源负极正极电解质锌锰干电池Zn\\ce{Zn}Zn石墨NHX4Cl\\ce{NH4Cl}NHX4​Cl碱性锌锰电池Zn\\ce{Zn}ZnMnOX2\\ce{MnO2}MnOX2​KOH\\ce{KOH}KOH银锌纽扣电池Zn\\ce{Zn}ZnAgX2O\\ce{Ag2O}AgX2​OKOH\\ce{KOH}KOH铅蓄电池Pb\\ce{Pb}PbPbOX2\\ce{PbO2}PbOX2​HX2SOX4\\ce{H2SO4}HX2​SOX4​氢氧燃料电池HX2\\ce{H2}HX2​OX2\\ce{O2}OX2​"
+    },
+    {
+      "id": "p-14ef5fc9175190",
+      "title": "表 4 化学反应速率速查",
+      "level": 4,
+      "order": 20,
+      "file": "points/p-14ef5fc9175190.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "速查表"
+      ],
+      "excerpt": "表 4 化学反应速率速查 项目内容定义式v=Δc/Δtv = \\D c/\\D tv=Δc/Δt（Δc\\D cΔc 取绝对值）单位mol⋅L−1⋅s−1\\text{mol}\\cdot\\text{L}^{-1}\\cdot\\text{s}^{-1}mol⋅L−1⋅s−1 / mol⋅L−1⋅min−1\\text{mol}\\cdot\\text{L}^{-1}\\cdot\\text{min}^{-1}mol⋅L−1⋅min−1速率比v(A):v(B):v(C):v(D)=m:n:p:qv(\\ce{A}):v(\\ce{B}):v"
+    },
+    {
+      "id": "p-8188acad1695cf",
+      "title": "表 5 影响速率的因素速查",
+      "level": 4,
+      "order": 21,
+      "file": "points/p-8188acad1695cf.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "速查表"
+      ],
+      "excerpt": "表 5 影响速率的因素速查 因素变化速率温度升高↑浓度增大↑压强压缩体积↑催化剂正催化剂↑表面积块 → 粉↑固体用量增多不变"
+    },
+    {
+      "id": "p-9edbb66dd445a9",
+      "title": "表 6 化学平衡速查",
+      "level": 4,
+      "order": 22,
+      "file": "points/p-9edbb66dd445a9.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "速查表"
+      ],
+      "excerpt": "表 6 化学平衡速查 项目内容研究对象可逆反应判断依据v(正)=v(逆)≠0v(\\text{正}) = v(\\text{逆}) \\ne 0v(正)=v(逆)=0；各组分浓度不变五大特征逆、等、动、定、变判断口诀变量不变，才达平衡转化率反应物转化为生成物的最大比例"
+    },
+    {
+      "id": "p-68e8d9b3da3715",
+      "title": "表 7 合成氨条件速查",
+      "level": 4,
+      "order": 23,
+      "file": "points/p-68e8d9b3da3715.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "速查表"
+      ],
+      "excerpt": "表 7 合成氨条件速查 条件实际选择原因温度约 500 ∘C500\\ ^\\circ\\text{C}500 ∘C兼顾速率与平衡压强20∼50 MPa20\\sim50\\ \\text{MPa}20∼50 MPa兼顾转化率与设备要求催化剂铁触媒加快达到平衡"
+    },
+    {
+      "id": "p-0b644bb930005e",
+      "title": "表 8 考前 30 秒自查",
+      "level": 4,
+      "order": 24,
+      "file": "points/p-0b644bb930005e.html",
+      "headingPath": [
+        "02第6章 化学反应与能量",
+        "速查表"
+      ],
+      "excerpt": "表 8 考前 30 秒自查 [ ] 吸放热与反应条件的关系理清了吗？（无关）[ ] 断键吸热、成键放热，记牢了吗？[ ] 原电池的四个构成条件都说全了吗？[ ] 电子流向、电流方向、离子流向都说对了吗？[ ] 燃料电池中，通燃料的是负极吗？（是）[ ] 速率比较时，除以计量数了吗？单位统一了吗？[ ] 恒温恒容充无关气体，速率变吗？（不变）[ ] 平衡的五大特征（逆等动定变）背下来了吗？[ ] 判断平衡用的是「变量」吗？[ ] 合成氨的三个实际条件（500 ℃、20~50 MPa、铁触媒）记住了吗？"
+    },
+    {
+      "id": "p-c515f501c12568",
+      "title": "7.1 认识有机化合物",
+      "level": 4,
+      "order": 25,
+      "file": "points/p-c515f501c12568.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "基础知识"
+      ],
+      "excerpt": "7.1 认识有机化合物 有机化合物：含碳的化合物（CO\\ce{CO}CO、COX2\\ce{CO2}COX2​、碳酸盐等除外）。 有机物的共同特点： 多数难溶于水、易溶于有机溶剂；熔点低、易燃烧；反应速率较慢，常伴有副反应。 碳原子的成键特点：最外层 4 个电子，能形成 4 个共价键，且碳原子之间可以形成单键、双键、三键或碳链、碳环——这正是有机物种类繁多的原因。 四个关键概念： 概念定义官能团决定有机物特性的原子或原子团同系物结构相似、分子组成上相差一个或若干个 CHX2\\ce{CH2}CHX2​ 原子团的化合物同"
+    },
+    {
+      "id": "p-cbf32b5b685c10",
+      "title": "7.2 乙烯与有机高分子材料",
+      "level": 4,
+      "order": 26,
+      "file": "points/p-cbf32b5b685c10.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "基础知识"
+      ],
+      "excerpt": "7.2 乙烯与有机高分子材料 乙烯（CHX2=CHX2\\ce{CH2=CH2}CHX2​=CHX2​）的结构特点：含碳碳双键（C=C\\ce{C=C}C=C，官能团），666 个原子共平面，键角约 120∘120^\\circ120∘，双键不能旋转。 化学性质： 反应方程式现象氧化（燃烧）CX2HX4+3 OX2→点燃2 COX2+2 HX2O\\ce{C2H4 + 3O2 ->[\\text{点燃}] 2CO2 + 2H2O}CX2​HX4​+3OX2​点燃​2COX2​+2HX2​O火焰明亮、有黑烟加成（与溴）CHX2"
+    },
+    {
+      "id": "p-bf35f638004e89",
+      "title": "7.3 乙醇与乙酸",
+      "level": 4,
+      "order": 27,
+      "file": "points/p-bf35f638004e89.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "基础知识"
+      ],
+      "excerpt": "7.3 乙醇与乙酸 乙醇（CHX3CHX2OH\\ce{CH3CH2OH}CHX3​CHX2​OH）： 官能团：羟基（−OH\\ce{-OH}−OH）；物理性质：无色有特殊香味的液体，密度比水小，能与水以任意比互溶。 四个化学性质： 反应方程式断键位置① 与钠2 CHX3CHX2OH+2 Na→2 CHX3CHX2ONa+HX2↑\\ce{2CH3CH2OH + 2Na -> 2CH3CH2ONa + H2 ^}2CHX3​CHX2​OH+2Na​2CHX3​CHX2​ONa+HX2​↑断 O−H\\ce{O-H}O−H②"
+    },
+    {
+      "id": "p-374c9920966e39",
+      "title": "7.4 基本营养物质",
+      "level": 4,
+      "order": 28,
+      "file": "points/p-374c9920966e39.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "基础知识"
+      ],
+      "excerpt": "7.4 基本营养物质 糖类：多羟基醛或多羟基酮，以及能水解生成它们的化合物（又称碳水化合物）。 类别代表物分子式关键性质单糖葡萄糖CX6HX12OX6\\ce{C6H12O6}CX6​HX12​OX6​不能水解；含 −CHO\\ce{-CHO}−CHO，能发生银镜反应单糖果糖CX6HX12OX6\\ce{C6H12O6}CX6​HX12​OX6​与葡萄糖互为同分异构体二糖蔗糖CX12HX22OX11\\ce{C12H22O11}CX12​HX22​OX11​水解生成葡萄糖 + 果糖二糖麦芽糖CX12HX22OX11\\ce{"
+    },
+    {
+      "id": "p-f82e9957440a0f",
+      "title": "规律与结论速记",
+      "level": 3,
+      "order": 29,
+      "file": "points/p-f82e9957440a0f.html",
+      "headingPath": [
+        "03第7章 有机化合物"
+      ],
+      "excerpt": "规律与结论速记 ① 五个代表物一览 物质官能团特征反应现象甲烷无取代（光照）与 ClX2\\ce{Cl2}ClX2​ 光照生成混合物乙烯C=C\\ce{C=C}C=C加成使溴水褪色苯无（特殊）取代、加成溴水不褪色（萃取）乙醇−OH\\ce{-OH}−OH与钠、催化氧化与钠反应放 HX2\\ce{H2}HX2​乙酸−COOH\\ce{-COOH}−COOH酯化与乙醇生成有果香味的酯 ② 取代 vs 加成 取代反应加成反应特点分步、产物为混合物只上不下、产物唯一实例CHX4+ClX2\\ce{CH4 + Cl2}CHX4​+ClX"
+    },
+    {
+      "id": "p-177fca74785b17",
+      "title": "表 1 五个代表物速查",
+      "level": 4,
+      "order": 30,
+      "file": "points/p-177fca74785b17.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "速查表"
+      ],
+      "excerpt": "表 1 五个代表物速查 物质分子式官能团特征反应关键现象甲烷CHX4\\ce{CH4}CHX4​无光照取代与 ClX2\\ce{Cl2}ClX2​ 生成混合物乙烯CX2HX4\\ce{C2H4}CX2​HX4​C=C\\ce{C=C}C=C加成使溴水褪色苯CX6HX6\\ce{C6H6}CX6​HX6​无取代、加成溴水不褪色乙醇CX2HX6O\\ce{C2H6O}CX2​HX6​O−OH\\ce{-OH}−OH与钠、氧化、酯化与钠缓慢放气乙酸CX2HX4OX2\\ce{C2H4O2}CX2​HX4​OX2​−COOH\\ce{-CO"
+    },
+    {
+      "id": "p-6efc7e405b4f15",
+      "title": "表 2 反应类型速查",
+      "level": 4,
+      "order": 31,
+      "file": "points/p-6efc7e405b4f15.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "速查表"
+      ],
+      "excerpt": "表 2 反应类型速查 类型特点实例取代分步、产物为混合物CHX4+ClX2→光照CHX3Cl+HCl\\ce{CH4 + Cl2 ->[\\text{光照}] CH3Cl + HCl}CHX4​+ClX2​光照​CHX3​Cl+HCl加成只上不下、产物唯一CHX2=CHX2+BrX2→CHX2BrCHX2Br\\ce{CH2=CH2 + Br2 -> CH2BrCH2Br}CHX2​=CHX2​+BrX2​​CHX2​BrCHX2​Br加聚单体互相加成形成高分子nCHX2=CHX2→[CHX2−CHX2]Xnn\\ce{C"
+    },
+    {
+      "id": "p-1f8841b6328f35",
+      "title": "表 3 褪色反应速查",
+      "level": 4,
+      "order": 32,
+      "file": "points/p-1f8841b6328f35.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "速查表"
+      ],
+      "excerpt": "表 3 褪色反应速查 试剂乙烯苯甲烷SOX2\\ce{SO2}SOX2​溴水褪色（加成）不褪色（萃取）不褪色褪色（还原）酸性 KMnOX4\\ce{KMnO4}KMnOX4​褪色（氧化）不褪色不褪色褪色（还原）"
+    },
+    {
+      "id": "p-d3112d8e98b114",
+      "title": "表 4 烷烃速查",
+      "level": 4,
+      "order": 33,
+      "file": "points/p-d3112d8e98b114.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "速查表"
+      ],
+      "excerpt": "表 4 烷烃速查 项目内容通式CXnHX2n+2\\ce{C_nH_{2n+2}}CXn​HX2n+2​​结构特点碳碳单键，其余为 C−H\\ce{C-H}C−H 键物理性质递变随碳数增多：熔沸点升高、密度增大化学性质稳定；能燃烧；光照下可被卤素取代"
+    },
+    {
+      "id": "p-56f30e1786e1f3",
+      "title": "表 5 糖类速查",
+      "level": 4,
+      "order": 34,
+      "file": "points/p-56f30e1786e1f3.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "速查表"
+      ],
+      "excerpt": "表 5 糖类速查 类别代表物分子式水解产物单糖葡萄糖CX6HX12OX6\\ce{C6H12O6}CX6​HX12​OX6​不水解单糖果糖CX6HX12OX6\\ce{C6H12O6}CX6​HX12​OX6​不水解二糖蔗糖CX12HX22OX11\\ce{C12H22O11}CX12​HX22​OX11​葡萄糖 + 果糖二糖麦芽糖CX12HX22OX11\\ce{C12H22O11}CX12​HX22​OX11​葡萄糖多糖淀粉(CX6HX10OX5)Xn\\ce{(C6H10O5)_n}(CX6​HX10​OX5​)Xn​"
+    },
+    {
+      "id": "p-e732b4fa4f5b1d",
+      "title": "表 6 蛋白质与油脂速查",
+      "level": 4,
+      "order": 35,
+      "file": "points/p-e732b4fa4f5b1d.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "速查表"
+      ],
+      "excerpt": "表 6 蛋白质与油脂速查 项目内容蛋白质组成C\\ce{C}C、H\\ce{H}H、O\\ce{O}O、N\\ce{N}N（部分含 S\\ce{S}S）蛋白质官能团−NHX2\\ce{-NH2}−NHX2​、−COOH\\ce{-COOH}−COOH灼烧现象烧焦羽毛气味与浓硝酸显黄色变性条件加热、重金属盐、强酸碱（不可逆）盐析条件饱和 (NHX4)X2SOX4\\ce{(NH4)2SO4}(NHX4​)X2​SOX4​（可逆）油脂组成高级脂肪酸的甘油酯油与脂油含较多不饱和键（液态）；脂含较多饱和键（固态）皂化反应油脂在碱性条件下水"
+    },
+    {
+      "id": "p-e29f131faf231b",
+      "title": "表 7 重要方程式速查",
+      "level": 4,
+      "order": 36,
+      "file": "points/p-e29f131faf231b.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "速查表"
+      ],
+      "excerpt": "表 7 重要方程式速查 反应方程式甲烷燃烧CHX4+2 OX2→点燃COX2+2 HX2O\\ce{CH4 + 2O2 ->[\\text{点燃}] CO2 + 2H2O}CHX4​+2OX2​点燃​COX2​+2HX2​O甲烷取代CHX4+ClX2→光照CHX3Cl+HCl\\ce{CH4 + Cl2 ->[\\text{光照}] CH3Cl + HCl}CHX4​+ClX2​光照​CHX3​Cl+HCl乙烯燃烧CX2HX4+3 OX2→点燃2 COX2+2 HX2O\\ce{C2H4 + 3O2 ->[\\text{点燃}"
+    },
+    {
+      "id": "p-9ca67bbbda9995",
+      "title": "表 8 考前 30 秒自查",
+      "level": 4,
+      "order": 37,
+      "file": "points/p-9ca67bbbda9995.html",
+      "headingPath": [
+        "03第7章 有机化合物",
+        "速查表"
+      ],
+      "excerpt": "表 8 考前 30 秒自查 [ ] 官能团找对了吗？（C=C\\ce{C=C}C=C、−OH\\ce{-OH}−OH、−COOH\\ce{-COOH}−COOH）[ ] 取代反应是「分步、混合物」；加成是「唯一」——记住了吗？[ ] 甲烷、苯都不能使 KMnOX4\\ce{KMnO4}KMnOX4​ 褪色，记住了吗？[ ] 乙烯使 KMnOX4\\ce{KMnO4}KMnOX4​ 褪色是氧化不是加成，对吧？[ ] 同分异构体的书写口诀用上了吗？[ ] 酯化实验：先乙醇、再浓硫酸、后乙酸，导管不插入液面——都对吗？[ ] 蔗糖"
+    },
+    {
+      "id": "p-e41a6bde17593a",
+      "title": "8.1 自然资源的开发利用",
+      "level": 4,
+      "order": 38,
+      "file": "points/p-e41a6bde17593a.html",
+      "headingPath": [
+        "04第8章 化学与可持续发展",
+        "基础知识"
+      ],
+      "excerpt": "8.1 自然资源的开发利用 金属在自然界的存在：除金、铂等极少数金属以游离态存在外，绝大多数金属以化合态存在于矿物中。 金属冶炼的本质： MXn++neX−→M(把金属阳离子还原为金属单质)\\ce{M^n+ + ne- -> M}\\qquad(\\text{把金属阳离子还原为金属单质})MXn++neX−​M(把金属阳离子还原为金属单质) 冶炼方法由金属的活动性决定——越活泼的金属越难被还原： 方法适用范围典型反应热分解法不活泼金属（Hg\\ce{Hg}Hg、Ag\\ce{Ag}Ag）2 HgO→Δ2 Hg+OX2↑\\c"
+    },
+    {
+      "id": "p-32157bf0a19f7f",
+      "title": "8.2 化学品的合理使用",
+      "level": 4,
+      "order": 39,
+      "file": "points/p-32157bf0a19f7f.html",
+      "headingPath": [
+        "04第8章 化学与可持续发展",
+        "基础知识"
+      ],
+      "excerpt": "8.2 化学品的合理使用 化肥与农药： 化肥：氮肥、磷肥、钾肥、复合肥（含两种以上营养元素）；农药：杀虫剂、杀菌剂、除草剂；原则：合理施用，避免过量与滥用（过量会导致土壤污染、水体富营养化）。 食品添加剂： 类别作用实例着色剂改善外观胭脂红、柠檬黄调味剂改善口感食盐、味精（谷氨酸钠）防腐剂延长保质期亚硝酸钠、苯甲酸钠增味剂增加鲜味肌苷酸二钠 易错：亚硝酸钠是「双面」添加剂NaNOX2\\ce{NaNO2}NaNOX2​ 既是防腐剂又是发色剂（使肉制品呈现鲜红色），在国家标准规定范围内使用是安全的。 但过量使用会中毒（"
+    },
+    {
+      "id": "p-222301cfaab621",
+      "title": "8.3 环境保护与绿色化学",
+      "level": 4,
+      "order": 40,
+      "file": "points/p-222301cfaab621.html",
+      "headingPath": [
+        "04第8章 化学与可持续发展",
+        "基础知识"
+      ],
+      "excerpt": "8.3 环境保护与绿色化学 主要的环境问题： 问题主要来源大气污染SOX2\\ce{SO2}SOX2​、NOX2\\ce{NO2}NOX2​、粉尘水体污染工业废水、农药化肥土壤污染重金属、过量化肥温室效应COX2\\ce{CO2}COX2​ 等温室气体臭氧层破坏氟氯代烷（氟利昂） 酸雨： 成因：SOX2\\ce{SO2}SOX2​ 与 NOX2\\ce{NO2}NOX2​ 溶于雨水生成酸；判据：pH<5.6\\text{pH} < 5.6pH<5.6 的降水； SOX2+HX2O=HX2SOX3,2 HX2SOX3+OX2=2"
+    },
+    {
+      "id": "p-68250a0e758d12",
+      "title": "规律与结论速记",
+      "level": 3,
+      "order": 41,
+      "file": "points/p-68250a0e758d12.html",
+      "headingPath": [
+        "04第8章 化学与可持续发展"
+      ],
+      "excerpt": "规律与结论速记 ① 金属冶炼「三段论」 活泼性方法举例不活泼热分解法Hg\\ce{Hg}Hg、Ag\\ce{Ag}Ag中等活泼热还原法Fe\\ce{Fe}Fe、Cu\\ce{Cu}Cu很活泼电解法Na\\ce{Na}Na、Mg\\ce{Mg}Mg、Al\\ce{Al}Al ② 金属冶炼的本质 MXn++neX−→M(还原)\\ce{M^n+ + ne- -> M}\\qquad(\\text{还原})MXn++neX−​M(还原) ③ 海水利用的「四资源」 食盐（晒盐）、碘（海带）、溴（空气吹出 + SOX2\\ce{SO2}SOX2​"
+    },
+    {
+      "id": "p-806dd21ccc9719",
+      "title": "表 1 金属冶炼速查",
+      "level": 4,
+      "order": 42,
+      "file": "points/p-806dd21ccc9719.html",
+      "headingPath": [
+        "04第8章 化学与可持续发展",
+        "速查表"
+      ],
+      "excerpt": "表 1 金属冶炼速查 方法适用金属典型反应热分解法Hg\\ce{Hg}Hg、Ag\\ce{Ag}Ag2 HgO→Δ2 Hg+OX2↑\\ce{2HgO ->[\\Delta] 2Hg + O2 ^}2HgOΔ​2Hg+OX2​↑热还原法Fe\\ce{Fe}Fe、Cu\\ce{Cu}Cu、Zn\\ce{Zn}Zn、W\\ce{W}WFeX2OX3+3 CO→Δ2 Fe+3 COX2\\ce{Fe2O3 + 3CO ->[\\Delta] 2Fe + 3CO2}FeX2​OX3​+3COΔ​2Fe+3COX2​电解法K\\ce{K}K、Ca"
+    },
+    {
+      "id": "p-0865f97b533886",
+      "title": "表 2 海水资源利用速查",
+      "level": 4,
+      "order": 43,
+      "file": "points/p-0865f97b533886.html",
+      "headingPath": [
+        "04第8章 化学与可持续发展",
+        "速查表"
+      ],
+      "excerpt": "表 2 海水资源利用速查 资源方法 / 关键反应食盐海水晒盐碘海带灼烧 → ClX2\\ce{Cl2}ClX2​ 氧化 → CClX4\\ce{CCl4}CClX4​ 萃取溴酸化 → ClX2\\ce{Cl2}ClX2​ 氧化 → 空气吹出 → SOX2\\ce{SO2}SOX2​ 吸收 → 再氧化镁、钾从海水或卤水中提取淡水蒸馏法、电渗析法、离子交换法"
+    },
+    {
+      "id": "p-a2de48c777fb13",
+      "title": "表 3 化石燃料利用速查",
+      "level": 4,
+      "order": 44,
+      "file": "points/p-a2de48c777fb13.html",
+      "headingPath": [
+        "04第8章 化学与可持续发展",
+        "速查表"
+      ],
+      "excerpt": "表 3 化石燃料利用速查 原料加工方式变化类型产物煤干馏化学焦炭、煤焦油、焦炉气煤气化化学水煤气（CO+HX2\\ce{CO + H2}CO+HX2​）煤液化化学液体燃料石油分馏物理汽油、煤油、柴油石油裂化化学提高汽油产量石油裂解化学乙烯、丙烯"
+    },
+    {
+      "id": "p-c74040c9ea1130",
+      "title": "表 4 化学品合理使用速查",
+      "level": 4,
+      "order": 45,
+      "file": "points/p-c74040c9ea1130.html",
+      "headingPath": [
+        "04第8章 化学与可持续发展",
+        "速查表"
+      ],
+      "excerpt": "表 4 化学品合理使用速查 类别关键要点化肥农药合理施用，避免过量与滥用食品添加剂在规定范围内使用是安全的亚硝酸钠既作防腐剂又作发色剂，过量中毒处方药凭医生处方购买非处方药（OTC）可自购，但仍应遵医嘱抗生素不可滥用（会导致耐药性）"
+    },
+    {
+      "id": "p-7c6f441f0cc648",
+      "title": "表 5 环境问题速查",
+      "level": 4,
+      "order": 46,
+      "file": "points/p-7c6f441f0cc648.html",
+      "headingPath": [
+        "04第8章 化学与可持续发展",
+        "速查表"
+      ],
+      "excerpt": "表 5 环境问题速查 问题主要污染物酸雨SOX2\\ce{SO2}SOX2​、NOX2\\ce{NO2}NOX2​（pH<5.6\\text{pH} < 5.6pH<5.6）光化学烟雾NOX2\\ce{NO2}NOX2​ + 碳氢化合物（紫外线）温室效应COX2\\ce{CO2}COX2​臭氧层破坏氟氯代烷水体富营养化含氮、磷的废水"
+    },
+    {
+      "id": "p-225384426274ea",
+      "title": "表 6 绿色化学速查",
+      "level": 4,
+      "order": 47,
+      "file": "points/p-225384426274ea.html",
+      "headingPath": [
+        "04第8章 化学与可持续发展",
+        "速查表"
+      ],
+      "excerpt": "表 6 绿色化学速查 项目内容核心从源头减少或消除污染关键指标原子利用率原子利用率目标产物的质量反应物总质量×100%\\dfrac{\\text{目标产物的质量}}{\\text{反应物总质量}} \\times 100\\%反应物总质量目标产物的质量​×100%最高的情况化合反应（可达 100%100\\%100%）与末端治理的区别源头治理 vs 先污染后治理"
+    },
+    {
+      "id": "p-6264325696bf7f",
+      "title": "表 7 考前 30 秒自查",
+      "level": 4,
+      "order": 48,
+      "file": "points/p-6264325696bf7f.html",
+      "headingPath": [
+        "04第8章 化学与可持续发展",
+        "速查表"
+      ],
+      "excerpt": "表 7 考前 30 秒自查 [ ] 金属冶炼的本质是还原，记住了吗？[ ] 活泼金属只能电解，且必须电解熔融态吗？[ ] 铝的电解原料是 AlX2OX3\\ce{Al2O3}AlX2​OX3​（不是 AlClX3\\ce{AlCl3}AlClX3​）吗？[ ] 石油分馏是物理变化，裂化、裂解是化学变化——分清了吗？[ ] 煤的干馏是化学变化，记住了吗？[ ] 酸雨的判据是 pH<5.6\\text{pH} < 5.6pH<5.6（不是 <7< 7<7）吗？[ ] 酸雨的两大成因（SOX2\\ce{SO2}SOX2​ 与 N"
+    }
+  ]
+}

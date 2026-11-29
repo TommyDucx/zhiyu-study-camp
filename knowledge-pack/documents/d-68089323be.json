@@ -1,0 +1,877 @@
+{
+  "id": "d-68089323be",
+  "source": "数学/立体几何与空间向量/立体几何与空间向量知识点整理.html",
+  "fileName": "立体几何与空间向量知识点整理.html",
+  "title": "立体几何与空间向量知识点整理",
+  "pageTitle": "立体几何与空间向量 · 知识点整理",
+  "subject": "数学",
+  "folderPath": "立体几何与空间向量",
+  "sourceModified": 1794682198647.2988,
+  "css": "styles/d-68089323be.css",
+  "points": [
+    {
+      "id": "p-e9093e7b913251",
+      "title": "1. 空间向量的概念与线性运算",
+      "level": 4,
+      "order": 0,
+      "file": "points/p-e9093e7b913251.html",
+      "headingPath": [
+        "一、空间向量",
+        "（一）基础知识"
+      ],
+      "excerpt": "1. 空间向量的概念与线性运算 定义： 空间中既有大小又有方向的量叫做空间向量。空间向量可以用有向线段表示，向量的大小叫做向量的模。 线性运算： 与平面向量完全类似，空间向量也满足加法交换律、结合律与数乘的分配律： a⃗+b⃗=b⃗+a⃗,(a⃗+b⃗)+c⃗=a⃗+(b⃗+c⃗),λ(a⃗+b⃗)=λa⃗+λb⃗\\vec{a} + \\vec{b} = \\vec{b} + \\vec{a}, \\qquad (\\vec{a} + \\vec{b}) + \\vec{c} = \\vec{a} + (\\vec{b} + \\ve"
+    },
+    {
+      "id": "p-2c0061b7c29550",
+      "title": "2. 空间向量的数量积",
+      "level": 4,
+      "order": 1,
+      "file": "points/p-2c0061b7c29550.html",
+      "headingPath": [
+        "一、空间向量",
+        "（一）基础知识"
+      ],
+      "excerpt": "2. 空间向量的数量积 定义： 已知两个非零向量 a⃗\\vec{a}a、b⃗\\vec{b}b，它们的夹角为 θ=⟨a⃗,b⃗⟩∈[0°,180°]\\theta = \\langle\\vec{a}, \\vec{b}\\rangle \\in [0°, 180°]θ=⟨a,b⟩∈[0°,180°]： a⃗⋅b⃗=∣a⃗∣∣b⃗∣cos⁡θ\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\thetaa⋅b=∣a∣∣b∣cosθ 运算律： a⃗⋅b⃗=b⃗⋅a⃗\\vec{a}\\cdot"
+    },
+    {
+      "id": "p-f270d661fe63e3",
+      "title": "3. 空间直角坐标系与坐标运算",
+      "level": 4,
+      "order": 2,
+      "file": "points/p-f270d661fe63e3.html",
+      "headingPath": [
+        "一、空间向量",
+        "（一）基础知识"
+      ],
+      "excerpt": "3. 空间直角坐标系与坐标运算 建立空间直角坐标系 O-xyzO\\text{-}xyzO-xyz 后，空间中任意点 PPP 与向量 OP→\\overrightarrow{OP}OP 都可用坐标表示。 设 a⃗=(x1,y1,z1)\\vec{a} = (x_1, y_1, z_1)a=(x1​,y1​,z1​)，b⃗=(x2,y2,z2)\\vec{b} = (x_2, y_2, z_2)b=(x2​,y2​,z2​)，则： 运算 坐标表示 加法 a⃗+b⃗=(x1+x2, y1+y2, z1+z2)\\vec{a} +"
+    },
+    {
+      "id": "p-14ecbfe5a31e36",
+      "title": "4. 方向向量与法向量",
+      "level": 4,
+      "order": 3,
+      "file": "points/p-14ecbfe5a31e36.html",
+      "headingPath": [
+        "一、空间向量",
+        "（一）基础知识"
+      ],
+      "excerpt": "4. 方向向量与法向量 直线的方向向量： 与直线平行（共线）的向量。直线 lll 上任意两点确定的向量都是 lll 的方向向量。 平面的法向量： 与平面垂直的向量。求平面 α\\alphaα 的法向量的方法：在 α\\alphaα 内取两个不共线的向量 u⃗=(a1,b1,c1)\\vec{u} = (a_1, b_1, c_1)u=(a1​,b1​,c1​)、v⃗=(a2,b2,c2)\\vec{v} = (a_2, b_2, c_2)v=(a2​,b2​,c2​)，设 n⃗=(x,y,z)\\vec{n} = (x, y"
+    },
+    {
+      "id": "p-e3025e7a26eb7c",
+      "title": "结论1：共线向量定理的唯一性",
+      "level": 4,
+      "order": 4,
+      "file": "points/p-e3025e7a26eb7c.html",
+      "headingPath": [
+        "一、空间向量",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论1：共线向量定理的唯一性 对非零向量 a⃗\\vec{a}a 与向量 b⃗\\vec{b}b，若 b⃗=λa⃗\\vec{b} = \\lambda\\vec{a}b=λa，则这样的实数 λ\\lambdaλ 是唯一的。 证明： 设 b⃗=λ1a⃗\\vec{b} = \\lambda_1\\vec{a}b=λ1​a 且 b⃗=λ2a⃗\\vec{b} = \\lambda_2\\vec{a}b=λ2​a，两式相减： (λ1−λ2)a⃗=0⃗(\\lambda_1 - \\lambda_2)\\vec{a} = \\vec{0}(λ1​−λ2"
+    },
+    {
+      "id": "p-76622f98fa7c27",
+      "title": "结论2：共面向量定理",
+      "level": 4,
+      "order": 5,
+      "file": "points/p-76622f98fa7c27.html",
+      "headingPath": [
+        "一、空间向量",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论2：共面向量定理 若 a⃗\\vec{a}a、b⃗\\vec{b}b 不共线，则 p⃗\\vec{p}p​ 与 a⃗\\vec{a}a、b⃗\\vec{b}b 共面 ⇔\\Leftrightarrow⇔ 存在唯一的有序实数对 (x,y)(x, y)(x,y)，使 p⃗=xa⃗+yb⃗\\vec{p} = x\\vec{a} + y\\vec{b}p​=xa+yb。 证明： （1）充分性。 若 p⃗=xa⃗+yb⃗\\vec{p} = x\\vec{a} + y\\vec{b}p​=xa+yb，把 a⃗\\vec{a}a、b⃗\\vec{b"
+    },
+    {
+      "id": "p-72a4ace4439410",
+      "title": "结论3：用向量判定平行与垂直",
+      "level": 4,
+      "order": 6,
+      "file": "points/p-72a4ace4439410.html",
+      "headingPath": [
+        "一、空间向量",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论3：用向量判定平行与垂直 设直线 l1l_1l1​、l2l_2l2​ 的方向向量分别为 u⃗\\vec{u}u、v⃗\\vec{v}v，平面 α\\alphaα、β\\betaβ 的法向量分别为 n⃗1\\vec{n}_1n1​、n⃗2\\vec{n}_2n2​： 位置关系 向量条件 l1∥l2l_1 \\parallel l_2l1​∥l2​ u⃗∥v⃗\\vec{u} \\parallel \\vec{v}u∥v（存在 λ\\lambdaλ 使 u⃗=λv⃗\\vec{u} = \\lambda\\vec{v}u=λv） l1⊥l2l"
+    },
+    {
+      "id": "p-a8156df8315286",
+      "title": "结论4：异面直线所成角的向量公式",
+      "level": 4,
+      "order": 7,
+      "file": "points/p-a8156df8315286.html",
+      "headingPath": [
+        "一、空间向量",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论4：异面直线所成角的向量公式 设异面直线 l1l_1l1​、l2l_2l2​ 的方向向量分别为 u⃗\\vec{u}u、v⃗\\vec{v}v，则 l1l_1l1​ 与 l2l_2l2​ 所成的角 θ\\thetaθ（0°<θ≤90°0° < \\theta \\leq 90°0°<θ≤90°）满足： cos⁡θ=∣u⃗⋅v⃗∣∣u⃗∣∣v⃗∣\\cos\\theta = \\dfrac{|\\vec{u}\\cdot\\vec{v}|}{|\\vec{u}||\\vec{v}|}cosθ=∣u∣∣v∣∣u⋅v∣​ 证明： （1）平移不"
+    },
+    {
+      "id": "p-0ae6c53260cec9",
+      "title": "结论5：直线与平面所成角的向量公式",
+      "level": 4,
+      "order": 8,
+      "file": "points/p-0ae6c53260cec9.html",
+      "headingPath": [
+        "一、空间向量",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论5：直线与平面所成角的向量公式 设直线 lll 的方向向量为 s⃗\\vec{s}s，平面 α\\alphaα 的法向量为 n⃗\\vec{n}n，直线 lll 与平面 α\\alphaα 所成的角为 θ\\thetaθ（0°≤θ≤90°0° \\leq \\theta \\leq 90°0°≤θ≤90°），则： sin⁡θ=∣s⃗⋅n⃗∣∣s⃗∣∣n⃗∣\\sin\\theta = \\dfrac{|\\vec{s}\\cdot\\vec{n}|}{|\\vec{s}||\\vec{n}|}sinθ=∣s∣∣n∣∣s⋅n∣​ 证明： 设 s"
+    },
+    {
+      "id": "p-13c34d60fc52cb",
+      "title": "结论6：二面角的向量求法",
+      "level": 4,
+      "order": 9,
+      "file": "points/p-13c34d60fc52cb.html",
+      "headingPath": [
+        "一、空间向量",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论6：二面角的向量求法 设二面角 α-l-β\\alpha\\text{-}l\\text{-}\\betaα-l-β 的两个半平面 α\\alphaα、β\\betaβ 的法向量分别为 n⃗1\\vec{n}_1n1​、n⃗2\\vec{n}_2n2​，二面角的平面角为 θ\\thetaθ，则： ∣cos⁡θ∣=∣n⃗1⋅n⃗2∣∣n⃗1∣∣n⃗2∣|\\cos\\theta| = \\dfrac{|\\vec{n}_1\\cdot\\vec{n}_2|}{|\\vec{n}_1||\\vec{n}_2|}∣cosθ∣=∣n1​∣∣n2​∣∣n"
+    },
+    {
+      "id": "p-d0f83c8554f0c4",
+      "title": "结论7：点到平面的距离公式",
+      "level": 4,
+      "order": 10,
+      "file": "points/p-d0f83c8554f0c4.html",
+      "headingPath": [
+        "一、空间向量",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论7：点到平面的距离公式 设平面 α\\alphaα 的法向量为 n⃗\\vec{n}n，AAA 是平面 α\\alphaα 内一点，PPP 是平面外一点，则点 PPP 到平面 α\\alphaα 的距离为： d=∣AP→⋅n⃗∣∣n⃗∣d = \\dfrac{|\\overrightarrow{AP}\\cdot\\vec{n}|}{|\\vec{n}|}d=∣n∣∣AP⋅n∣​ 证明： 设 P′P'P′ 是 PPP 在平面 α\\alphaα 内的投影（垂足），则 d=∣PP′∣d = |PP'|d=∣PP′∣，且 PP′→⊥α"
+    },
+    {
+      "id": "p-a292d393befef6",
+      "title": "结论8：异面直线的距离公式",
+      "level": 4,
+      "order": 11,
+      "file": "points/p-a292d393befef6.html",
+      "headingPath": [
+        "一、空间向量",
+        "（二）二级结论及证明"
+      ],
+      "excerpt": "结论8：异面直线的距离公式 设异面直线 l1l_1l1​、l2l_2l2​ 的方向向量分别为 u⃗\\vec{u}u、v⃗\\vec{v}v，n⃗\\vec{n}n 是与 u⃗\\vec{u}u、v⃗\\vec{v}v 都垂直的向量（即 n⃗⋅u⃗=0\\vec{n}\\cdot\\vec{u} = 0n⋅u=0 且 n⃗⋅v⃗=0\\vec{n}\\cdot\\vec{v} = 0n⋅v=0）。若 A∈l1A \\in l_1A∈l1​，B∈l2B \\in l_2B∈l2​，则 l1l_1l1​ 与 l2l_2l2​ 的距离为： d=∣"
+    },
+    {
+      "id": "p-82c5013adaec22",
+      "title": "基本事实 1（直线在平面内）",
+      "level": 4,
+      "order": 12,
+      "file": "points/p-82c5013adaec22.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（一）基本事实（公理）"
+      ],
+      "excerpt": "基本事实 1（直线在平面内） 如果一条直线上的两点在一个平面内，那么这条直线在此平面内。 符号语言： A∈lA \\in lA∈l，B∈lB \\in lB∈l，A∈αA \\in \\alphaA∈α，B∈αB \\in \\alphaB∈α ⟹\\Longrightarrow⟹ l⊂αl \\subset \\alphal⊂α。 作用： 判断直线是否在平面内——只需检验直线上的两个点，而不必检验所有点； 说明平面是\"平\"的：直线只要有两个点\"贴\"在平面上，整条直线就都在平面上； 是后续定理证明中\"由点共面推出线共面\"的常用转换工"
+    },
+    {
+      "id": "p-35a4d4ccaef2a5",
+      "title": "基本事实 2（三点定面）",
+      "level": 4,
+      "order": 13,
+      "file": "points/p-35a4d4ccaef2a5.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（一）基本事实（公理）"
+      ],
+      "excerpt": "基本事实 2（三点定面） 过不在一条直线上的三点，有且只有一个平面。 符号语言： AAA、BBB、CCC 三点不共线 ⟹\\Longrightarrow⟹ 存在唯一的平面 α\\alphaα，使 A,B,C∈αA, B, C \\in \\alphaA,B,C∈α。 理解\"有且只有一个\"： \"有\"（存在性）： 不共线的三个点确实可以被某个平面\"盖住\"； \"只有\"（唯一性）： 这样的平面不会有两个。 注意： 若三点共线，则经过它们的平面有无数个（以这条直线为轴可以\"转\"出无穷多个平面）。 作用： ① 确定平面的基本依据（三条"
+    },
+    {
+      "id": "p-59920bf0d17e5f",
+      "title": "基本事实 3（两平面相交）",
+      "level": 4,
+      "order": 14,
+      "file": "points/p-59920bf0d17e5f.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（一）基本事实（公理）"
+      ],
+      "excerpt": "基本事实 3（两平面相交） 如果两个不重合的平面有一个公共点，那么它们有且只有一条过该点的公共直线。 符号语言： P∈αP \\in \\alphaP∈α，P∈βP \\in \\betaP∈β，α≠β\\alpha \\neq \\betaα=β ⟹\\Longrightarrow⟹ α∩β=l\\alpha \\cap \\beta = lα∩β=l 且 P∈lP \\in lP∈l。 作用： 判定两平面相交：只要有一个公共点，就有无穷多个公共点，且它们恰好构成一条直线； 证明\"多点共线\"的利器——先说明这些点都是某两个平面的公共点"
+    },
+    {
+      "id": "p-6a22e5cf2ae11f",
+      "title": "基本事实 4（平行线的传递性）",
+      "level": 4,
+      "order": 15,
+      "file": "points/p-6a22e5cf2ae11f.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（一）基本事实（公理）"
+      ],
+      "excerpt": "基本事实 4（平行线的传递性） 平行于同一条直线的两条直线互相平行。 符号语言： a∥ba \\parallel ba∥b，b∥cb \\parallel cb∥c ⟹\\Longrightarrow⟹ a∥ca \\parallel ca∥c。 作用： 这是空间中判断两直线平行最基本的依据。 特别提醒： 空间中没有\"同位角相等\"这类工具（两条直线不一定共面），所以判断空间两直线平行只能依靠：① 基本事实 4；② 中位线、平行四边形等平面几何结论（前提是两直线共面）；③ 线面平行、面面平行的性质定理。"
+    },
+    {
+      "id": "p-760d6d59a5770c",
+      "title": "推论 1：经过一条直线和这条直线外一点，有且只有一个平面",
+      "level": 4,
+      "order": 16,
+      "file": "points/p-760d6d59a5770c.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（二）确定平面的三个推论（含证明）"
+      ],
+      "excerpt": "推论 1：经过一条直线和这条直线外一点，有且只有一个平面 证明： 设直线 lll 和点 PPP，且 P∉lP \\notin lP∈/l。 存在性： 在 lll 上任取两点 AAA、BBB，则 AAA、BBB、PPP 三点不共线（若共线，则 PPP 在直线 ABABAB 上，即 P∈lP \\in lP∈l，与 P∉lP \\notin lP∈/l 矛盾）。由基本事实 2，过 AAA、BBB、PPP 有且只有一个平面 α\\alphaα。 又因为 A∈αA \\in \\alphaA∈α、B∈αB \\in \\alphaB∈α，"
+    },
+    {
+      "id": "p-11c2749bc72efd",
+      "title": "推论 2：经过两条相交直线，有且只有一个平面",
+      "level": 4,
+      "order": 17,
+      "file": "points/p-11c2749bc72efd.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（二）确定平面的三个推论（含证明）"
+      ],
+      "excerpt": "推论 2：经过两条相交直线，有且只有一个平面 证明： 设直线 mmm、nnn 相交于点 QQQ，且 m≠nm \\neq nm=n。 存在性： 在 mmm 上取异于 QQQ 的点 AAA，在 nnn 上取异于 QQQ 的点 BBB。 则 QQQ、AAA、BBB 三点不共线：若 QQQ、AAA、BBB 三点共线，则 AAA、BBB 都在过 QQQ 的这条直线上，于是 mmm（过 QQQ、AAA）与 nnn（过 QQQ、BBB）都是这条直线，即 m=nm = nm=n，与 m≠nm \\neq nm=n 矛盾。 由基本"
+    },
+    {
+      "id": "p-ada648c58b3dc3",
+      "title": "推论 3：经过两条平行直线，有且只有一个平面",
+      "level": 4,
+      "order": 18,
+      "file": "points/p-ada648c58b3dc3.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（二）确定平面的三个推论（含证明）"
+      ],
+      "excerpt": "推论 3：经过两条平行直线，有且只有一个平面 证明： 设直线 a∥ba \\parallel ba∥b。 存在性： 由两直线平行的定义，aaa、bbb 是共面直线，即存在平面 α\\alphaα 同时经过 aaa 与 bbb。 唯一性： 在 aaa 上取两点 AAA、BBB，在 bbb 上取一点 CCC。 则 AAA、BBB、CCC 三点不共线：若三点共线，则 C∈C \\inC∈ 直线 AB=aAB = aAB=a，即 C∈a∩bC \\in a \\cap bC∈a∩b，与 a∥ba \\parallel ba∥b（无公共"
+    },
+    {
+      "id": "p-a65ca738bd643e",
+      "title": "（三）等角定理（含证明）",
+      "level": 3,
+      "order": 19,
+      "file": "points/p-a65ca738bd643e.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系"
+      ],
+      "excerpt": "（三）等角定理（含证明） 定理： 如果空间中两个角的两条边分别对应平行，那么这两个角相等或互补。 符号语言： AB∥A′B′AB \\parallel A'B'AB∥A′B′，AC∥A′C′AC \\parallel A'C'AC∥A′C′ ⟹\\Longrightarrow⟹ ∠BAC=∠B′A′C′\\angle BAC = \\angle B'A'C'∠BAC=∠B′A′C′ 或 ∠BAC+∠B′A′C′=180°\\angle BAC + \\angle B'A'C' = 180°∠BAC+∠B′A′C′=180°。 证"
+    },
+    {
+      "id": "p-31a2f3434d087c",
+      "title": "1. 空间几何体的结构特征",
+      "level": 4,
+      "order": 20,
+      "file": "points/p-31a2f3434d087c.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（四）空间几何体的结构与表面积、体积"
+      ],
+      "excerpt": "1. 空间几何体的结构特征 棱柱： 有两个面互相平行，其余各面都是四边形，并且每相邻两个四边形的公共边都互相平行。侧棱垂直于底面的棱柱叫直棱柱，底面是正多边形的直棱柱叫正棱柱。 棱锥： 有一个面是多边形，其余各面是有一个公共顶点的三角形。底面是正多边形、且顶点在底面的投影是底面中心的棱锥叫正棱锥。 棱台： 用一个平行于棱锥底面的平面去截棱锥，底面与截面之间的部分。 球： 半圆以它的直径所在直线为旋转轴旋转一周形成的曲面所围成的几何体。"
+    },
+    {
+      "id": "p-aededeeb5bf3f0",
+      "title": "2. 表面积与体积公式",
+      "level": 4,
+      "order": 21,
+      "file": "points/p-aededeeb5bf3f0.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（四）空间几何体的结构与表面积、体积"
+      ],
+      "excerpt": "2. 表面积与体积公式 几何体 表面积 体积 圆柱（底面半径 rrr，高 hhh） S=2πr2+2πrhS = 2\\pi r^2 + 2\\pi rhS=2πr2+2πrh V=πr2hV = \\pi r^2 hV=πr2h 圆锥（底面半径 rrr，高 hhh，母线 lll） S=πr2+πrlS = \\pi r^2 + \\pi rlS=πr2+πrl V=13πr2hV = \\dfrac{1}{3}\\pi r^2 hV=31​πr2h 圆台（上下底半径 r1r_1r1​、r2r_2r2​） S=π(r12+r22"
+    },
+    {
+      "id": "p-8337badba8e02a",
+      "title": "1. 直线与平面平行的判定定理",
+      "level": 4,
+      "order": 22,
+      "file": "points/p-8337badba8e02a.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（五）平行关系的判定与性质（含证明）"
+      ],
+      "excerpt": "1. 直线与平面平行的判定定理 定理： 平面外一条直线与此平面内的一条直线平行，则该直线与此平面平行。 符号语言： a⊄αa \\not\\subset \\alphaa⊂α，b⊂αb \\subset \\alphab⊂α，a∥ba \\parallel ba∥b ⟹\\Longrightarrow⟹ a∥αa \\parallel \\alphaa∥α。 证明（反证法）： 因为 a∥ba \\parallel ba∥b，所以直线 aaa、bbb 确定一个平面，设为 β\\betaβ（推论 3）。 于是 b⊂αb \\subset "
+    },
+    {
+      "id": "p-a550c63200714d",
+      "title": "2. 直线与平面平行的性质定理",
+      "level": 4,
+      "order": 23,
+      "file": "points/p-a550c63200714d.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（五）平行关系的判定与性质（含证明）"
+      ],
+      "excerpt": "2. 直线与平面平行的性质定理 定理： 一条直线与一个平面平行，如果过该直线的平面与此平面相交，那么该直线与交线平行。 符号语言： a∥αa \\parallel \\alphaa∥α，a⊂βa \\subset \\betaa⊂β，α∩β=b\\alpha \\cap \\beta = bα∩β=b ⟹\\Longrightarrow⟹ a∥ba \\parallel ba∥b。 证明： 因为 a∥αa \\parallel \\alphaa∥α，所以直线 aaa 与平面 α\\alphaα 没有公共点。 又 b⊂αb \\subset "
+    },
+    {
+      "id": "p-c7fab6c70670ad",
+      "title": "3. 平面与平面平行的判定定理",
+      "level": 4,
+      "order": 24,
+      "file": "points/p-c7fab6c70670ad.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（五）平行关系的判定与性质（含证明）"
+      ],
+      "excerpt": "3. 平面与平面平行的判定定理 定理： 一个平面内的两条相交直线与另一个平面平行，则这两个平面平行。 符号语言： m⊂αm \\subset \\alpham⊂α，n⊂αn \\subset \\alphan⊂α，m∩n=Qm \\cap n = Qm∩n=Q，m∥βm \\parallel \\betam∥β，n∥βn \\parallel \\betan∥β ⟹\\Longrightarrow⟹ α∥β\\alpha \\parallel \\betaα∥β。 证明（反证法）： 假设 α\\alphaα 与 β\\betaβ 不平行，即它们"
+    },
+    {
+      "id": "p-e2e113819998cb",
+      "title": "4. 平面与平面平行的性质定理",
+      "level": 4,
+      "order": 25,
+      "file": "points/p-e2e113819998cb.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（五）平行关系的判定与性质（含证明）"
+      ],
+      "excerpt": "4. 平面与平面平行的性质定理 定理： 两个平行平面同时与第三个平面相交，那么它们的交线平行。 符号语言： α∥β\\alpha \\parallel \\betaα∥β，γ∩α=a\\gamma \\cap \\alpha = aγ∩α=a，γ∩β=b\\gamma \\cap \\beta = bγ∩β=b ⟹\\Longrightarrow⟹ a∥ba \\parallel ba∥b。 证明： 因为 α∥β\\alpha \\parallel \\betaα∥β，所以 α\\alphaα 与 β\\betaβ 没有公共点。 若 aaa 与 "
+    },
+    {
+      "id": "p-e6293d777b93a3",
+      "title": "5. 平行关系的两个重要推论",
+      "level": 4,
+      "order": 26,
+      "file": "points/p-e6293d777b93a3.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（五）平行关系的判定与性质（含证明）"
+      ],
+      "excerpt": "5. 平行关系的两个重要推论 推论 A（夹在两平行平面间的平行线段相等）： 若 α∥β\\alpha \\parallel \\betaα∥β，AAA、B∈αB \\in \\alphaB∈α，A′A'A′、B′∈βB' \\in \\betaB′∈β，且 AA′∥BB′AA' \\parallel BB'AA′∥BB′，则 ∣AA′∣=∣BB′∣|AA'| = |BB'|∣AA′∣=∣BB′∣。 证明： AA′AA'AA′ 与 BB′BB'BB′ 互相平行，故它们确定一个平面 γ\\gammaγ（推论 3）。此时 γ∩α=AB\\g"
+    },
+    {
+      "id": "p-492c584a6c4ffc",
+      "title": "1. 直线与平面垂直的定义",
+      "level": 4,
+      "order": 27,
+      "file": "points/p-492c584a6c4ffc.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（六）垂直关系的判定与性质（含证明）"
+      ],
+      "excerpt": "1. 直线与平面垂直的定义 如果直线 lll 与平面 α\\alphaα 内的任意一条直线都垂直，就说直线 lll 与平面 α\\alphaα 互相垂直，记作 l⊥αl \\perp \\alphal⊥α。 注意： 定义中\"任意一条\"是关键——它使\"线面垂直\"成为一条非常强的性质：一旦证明了 l⊥αl \\perp \\alphal⊥α，就可以直接说 lll 垂直于 α\\alphaα 内的所有直线。这是证明题中最常用的\"垂直转化\"。"
+    },
+    {
+      "id": "p-fe36a474224947",
+      "title": "2. 直线与平面垂直的判定定理",
+      "level": 4,
+      "order": 28,
+      "file": "points/p-fe36a474224947.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（六）垂直关系的判定与性质（含证明）"
+      ],
+      "excerpt": "2. 直线与平面垂直的判定定理 定理： 如果一条直线与平面内的两条相交直线都垂直，那么这条直线与此平面垂直。 符号语言： m⊂αm \\subset \\alpham⊂α，n⊂αn \\subset \\alphan⊂α，m∩n=Am \\cap n = Am∩n=A，l⊥ml \\perp ml⊥m，l⊥nl \\perp nl⊥n ⟹\\Longrightarrow⟹ l⊥αl \\perp \\alphal⊥α。 证明（几何法，即课本的\"对称构造法\"）： 设 m∩n=Am \\cap n = Am∩n=A。把直线 lll 平移到经"
+    },
+    {
+      "id": "p-9ad2289e31824f",
+      "title": "3. 直线与平面垂直的性质定理",
+      "level": 4,
+      "order": 29,
+      "file": "points/p-9ad2289e31824f.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（六）垂直关系的判定与性质（含证明）"
+      ],
+      "excerpt": "3. 直线与平面垂直的性质定理 定理： 垂直于同一个平面的两条直线平行。 符号语言： a⊥αa \\perp \\alphaa⊥α，b⊥αb \\perp \\alphab⊥α ⟹\\Longrightarrow⟹ a∥ba \\parallel ba∥b。 证明（向量法）： 设直线 aaa 的方向向量为 u⃗\\vec{u}u，直线 bbb 的方向向量为 v⃗\\vec{v}v（u⃗≠0⃗\\vec{u} \\neq \\vec{0}u=0，v⃗≠0⃗\\vec{v} \\neq \\vec{0}v=0）。 因为 a⊥αa \\perp "
+    },
+    {
+      "id": "p-bbe9fa3408b18b",
+      "title": "4. 平面与平面垂直的判定定理",
+      "level": 4,
+      "order": 30,
+      "file": "points/p-bbe9fa3408b18b.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（六）垂直关系的判定与性质（含证明）"
+      ],
+      "excerpt": "4. 平面与平面垂直的判定定理 定理： 一个平面过另一个平面的一条垂线，则这两个平面垂直。 符号语言： a⊥βa \\perp \\betaa⊥β，a⊂αa \\subset \\alphaa⊂α ⟹\\Longrightarrow⟹ α⊥β\\alpha \\perp \\betaα⊥β。 证明： 设 a⊥βa \\perp \\betaa⊥β。因为 a⊥βa \\perp \\betaa⊥β，所以 aaa 与 β\\betaβ 相交，设交点为 OOO。又 a⊂αa \\subset \\alphaa⊂α，所以 O∈αO \\in \\alpha"
+    },
+    {
+      "id": "p-853cbabe9529b4",
+      "title": "5. 平面与平面垂直的性质定理",
+      "level": 4,
+      "order": 31,
+      "file": "points/p-853cbabe9529b4.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（六）垂直关系的判定与性质（含证明）"
+      ],
+      "excerpt": "5. 平面与平面垂直的性质定理 定理： 两个平面垂直，如果一个平面内有一条直线垂直于这两个平面的交线，那么这条直线与另一个平面垂直。 符号语言： α⊥β\\alpha \\perp \\betaα⊥β，α∩β=l\\alpha \\cap \\beta = lα∩β=l，a⊂αa \\subset \\alphaa⊂α，a⊥la \\perp la⊥l ⟹\\Longrightarrow⟹ a⊥βa \\perp \\betaa⊥β。 证明： 设 a∩l=Oa \\cap l = Oa∩l=O。在平面 β\\betaβ 内过点 OOO 作直线"
+    },
+    {
+      "id": "p-bc5ebc157fa8ed",
+      "title": "6. 垂直关系常用结论汇总",
+      "level": 4,
+      "order": 32,
+      "file": "points/p-bc5ebc157fa8ed.html",
+      "headingPath": [
+        "二、立体几何的公理与定理体系",
+        "（六）垂直关系的判定与性质（含证明）"
+      ],
+      "excerpt": "6. 垂直关系常用结论汇总 结论 内容 主要用途 线面垂直的定义 l⊥αl \\perp \\alphal⊥α ⇒\\Rightarrow⇒ lll 垂直于 α\\alphaα 内的所有直线 由线面垂直得线线垂直 线面垂直的判定 lll 垂直于 α\\alphaα 内两条相交直线 ⇒\\Rightarrow⇒ l⊥αl \\perp \\alphal⊥α 由线线垂直得线面垂直 线面垂直的性质 a⊥αa \\perp \\alphaa⊥α，b⊥αb \\perp \\alphab⊥α ⇒\\Rightarrow⇒ a∥ba \\parallel"
+    },
+    {
+      "id": "p-1183977f78fb4a",
+      "title": "结论9：三垂线定理",
+      "level": 4,
+      "order": 33,
+      "file": "points/p-1183977f78fb4a.html",
+      "headingPath": [
+        "三、立体几何的二级结论及证明"
+      ],
+      "excerpt": "结论9：三垂线定理 若 PO⊥PO \\perpPO⊥ 平面 α\\alphaα，垂足为 OOO；直线 l⊂αl \\subset \\alphal⊂α，A∈lA \\in lA∈l，且 l⊥OAl \\perp OAl⊥OA；PAPAPA 是平面 α\\alphaα 的一条斜线，则： l⊥PAl \\perp PAl⊥PA 证明： 因为 PO⊥PO \\perpPO⊥ 平面 α\\alphaα，而 l⊂αl \\subset \\alphal⊂α，所以： PO⊥lPO \\perp lPO⊥l 又已知 l⊥OAl \\perp OAl⊥OA"
+    },
+    {
+      "id": "p-37d95aea51ad67",
+      "title": "结论10：直线与平面垂直的判定定理",
+      "level": 4,
+      "order": 34,
+      "file": "points/p-37d95aea51ad67.html",
+      "headingPath": [
+        "三、立体几何的二级结论及证明"
+      ],
+      "excerpt": "结论10：直线与平面垂直的判定定理 如果一条直线 lll 与平面 α\\alphaα 内的两条相交直线 mmm、nnn 都垂直，那么 l⊥αl \\perp \\alphal⊥α。 证明（向量法）： 设 mmm、nnn 相交于点 AAA，方向向量分别为 u⃗\\vec{u}u、v⃗\\vec{v}v，lll 的方向向量为 w⃗\\vec{w}w。由已知： w⃗⋅u⃗=0,w⃗⋅v⃗=0\\vec{w}\\cdot\\vec{u} = 0, \\qquad \\vec{w}\\cdot\\vec{v} = 0w⋅u=0,w⋅v=0 设 ggg"
+    },
+    {
+      "id": "p-4d243cd80ddc64",
+      "title": "结论11：面积射影定理",
+      "level": 4,
+      "order": 35,
+      "file": "points/p-4d243cd80ddc64.html",
+      "headingPath": [
+        "三、立体几何的二级结论及证明"
+      ],
+      "excerpt": "结论11：面积射影定理 平面 α\\alphaα 内的一个平面图形（面积为 SSS），它在平面 β\\betaβ 上的正投影的面积为 S′S'S′，两个平面所成的二面角为 θ\\thetaθ，则： S′=Scos⁡θS' = S\\cos\\thetaS′=Scosθ 证明（以三角形为例）： （1）简化情形。 先考虑三角形的一条边平行于两平面的交线的情形。设 △ABC\\triangle ABC△ABC 在平面 α\\alphaα 内，BC∥lBC \\parallel lBC∥l（lll 为 α\\alphaα、β\\betaβ 的"
+    },
+    {
+      "id": "p-ee8126639f49cd",
+      "title": "结论12：长方体的外接球",
+      "level": 4,
+      "order": 36,
+      "file": "points/p-ee8126639f49cd.html",
+      "headingPath": [
+        "三、立体几何的二级结论及证明"
+      ],
+      "excerpt": "结论12：长方体的外接球 长方体的三条棱长分别为 aaa、bbb、ccc，则它的外接球（过全部 8 个顶点的球）的直径为： 2R=a2+b2+c22R = \\sqrt{a^2 + b^2 + c^2}2R=a2+b2+c2​ 证明： （1）长方体的中心到 8 个顶点的距离都相等。 设长方体为 ABCD-A1B1C1D1ABCD\\text{-}A_1B_1C_1D_1ABCD-A1​B1​C1​D1​，中心为 OOO（即体对角线的交点）。 任取长方体的一条对角线，例如 AC1AC_1AC1​，其两个端点 AAA 与 "
+    },
+    {
+      "id": "p-22b9c9c3f17868",
+      "title": "结论13：正四面体的高、外接球与内切球",
+      "level": 4,
+      "order": 37,
+      "file": "points/p-22b9c9c3f17868.html",
+      "headingPath": [
+        "三、立体几何的二级结论及证明"
+      ],
+      "excerpt": "结论13：正四面体的高、外接球与内切球 棱长为 aaa 的正四面体，其高、外接球半径、内切球半径分别为： h=63a,R=64a,r=612ah = \\dfrac{\\sqrt{6}}{3}a, \\qquad R = \\dfrac{\\sqrt{6}}{4}a, \\qquad r = \\dfrac{\\sqrt{6}}{12}ah=36​​a,R=46​​a,r=126​​a 且 R:r=3:1R : r = 3 : 1R:r=3:1，R+r=hR + r = hR+r=h。 证明： （1）求高 hhh。 设正四面体 P"
+    },
+    {
+      "id": "p-80b30b5371b8c7",
+      "title": "结论14：等体积法求点到平面的距离",
+      "level": 4,
+      "order": 38,
+      "file": "points/p-80b30b5371b8c7.html",
+      "headingPath": [
+        "三、立体几何的二级结论及证明"
+      ],
+      "excerpt": "结论14：等体积法求点到平面的距离 在三棱锥 P-ABCP\\text{-}ABCP-ABC 中，点 PPP 到平面 ABCABCABC 的距离为： d=3VP-ABCS△ABCd = \\dfrac{3V_{P\\text{-}ABC}}{S_{\\triangle ABC}}d=S△ABC​3VP-ABC​​ 更一般地，同一个三棱锥换不同顶点作\"顶点\"时体积不变，由此可建立等式求解未知距离。 证明： 由棱锥的体积公式，以 △ABC\\triangle ABC△ABC 为底、PPP 为顶点时： VP-ABC=13S△ABC"
+    },
+    {
+      "id": "p-80ea0fe09370be",
+      "title": "速查表：五种\"空间量\"的求法选择",
+      "level": 3,
+      "order": 39,
+      "file": "points/p-80ea0fe09370be.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "速查表：五种\"空间量\"的求法选择 求解对象 取值范围 几何解法 向量解法 异面直线所成角 (0°,90°](0°, 90°](0°,90°] 平移法（找平行线）、补形法 cos⁡θ=∣u⃗⋅v⃗∣∣u⃗∣∣v⃗∣\\cos\\theta = \\dfrac{\\lvert\\vec{u}\\cdot\\vec{v}\\rvert}{\\lvert\\vec{u}\\rvert\\lvert\\vec{v}\\rvert}cosθ=∣u∣∣v∣∣u⋅v∣​ 直线与平面所成角 [0°,90°][0°, 90°][0°,90°] 定义法（作垂线找射"
+    },
+    {
+      "id": "p-9809208e3ab237",
+      "title": "解法 1：平移法（定义法）——\"一作、二证、三算\"",
+      "level": 4,
+      "order": 40,
+      "file": "points/p-9809208e3ab237.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型一：异面直线所成的角（线线角）"
+      ],
+      "excerpt": "解法 1：平移法（定义法）——\"一作、二证、三算\" 步骤： ① 找（或作）一条直线，把两条异面直线平移到相交；② 证明所作的角（或其补角）就是异面直线所成的角；③ 解三角形求出该角。 平移的常用技巧： 利用三角形的中位线（中位线平行于第三边）； 利用平行四边形（对边平行且相等）； 利用正方体（长方体）的平行棱、平行对角线； 利用已知的平行关系\"接力\"平移。 经典例题： 正方体 ABCD-A1B1C1D1ABCD\\text{-}A_1B_1C_1D_1ABCD-A1​B1​C1​D1​ 中，求异面直线 A1BA_1B"
+    },
+    {
+      "id": "p-9c776501cae4ed",
+      "title": "解法 2：向量法（坐标法）",
+      "level": 4,
+      "order": 41,
+      "file": "points/p-9c776501cae4ed.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型一：异面直线所成的角（线线角）"
+      ],
+      "excerpt": "解法 2：向量法（坐标法） 步骤： ① 建立空间直角坐标系（选两两垂直的三条直线为轴）；② 写出两条直线的方向向量 u⃗\\vec{u}u、v⃗\\vec{v}v；③ 用公式： cos⁡θ=∣u⃗⋅v⃗∣∣u⃗∣∣v⃗∣\\cos\\theta = \\dfrac{\\lvert\\vec{u}\\cdot\\vec{v}\\rvert}{\\lvert\\vec{u}\\rvert\\lvert\\vec{v}\\rvert}cosθ=∣u∣∣v∣∣u⋅v∣​ 注意： 公式中必须带绝对值——因为方向向量可以取反向，而所成的角规定为锐角或直角。"
+    },
+    {
+      "id": "p-09df600424847c",
+      "title": "解法 3：补形法",
+      "level": 4,
+      "order": 42,
+      "file": "points/p-09df600424847c.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型一：异面直线所成的角（线线角）"
+      ],
+      "excerpt": "解法 3：补形法 把不规则图形补成正方体或长方体（或把某些面延展），使两条异面直线成为某个三角形的两条边（或可以方便地建系），再用平移法或向量法求解。 典型场景： 三棱锥的棱都是面对角线时，可把它补成正方体（如正四面体补成正方体，棱长关系一目了然）。"
+    },
+    {
+      "id": "p-56069c08d38b17",
+      "title": "解法 1：定义法（作—证—连—算）",
+      "level": 4,
+      "order": 43,
+      "file": "points/p-56069c08d38b17.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型二：直线与平面所成的角（线面角）"
+      ],
+      "excerpt": "解法 1：定义法（作—证—连—算） 步骤： ① 作：过斜线上一点（通常取端点）向平面作垂线；② 证：证明这条垂线垂直于平面（用线面垂直的判定定理）；③ 连：连接垂足与斜足得到射影，射影与斜线所成的角即为线面角；④ 算：在直角三角形中求解。 关键： 找准\"垂足\"是难点。常见情形：正棱锥的顶点在底面中心的正上方；直棱柱的侧棱垂直于底面。"
+    },
+    {
+      "id": "p-b18c77b2f3e0db",
+      "title": "解法 2：等体积法（先求距离，再算角）",
+      "level": 4,
+      "order": 44,
+      "file": "points/p-b18c77b2f3e0db.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型二：直线与平面所成的角（线面角）"
+      ],
+      "excerpt": "解法 2：等体积法（先求距离，再算角） 适用情形： 当\"作垂线\"不方便（垂足位置难以确定或难以证明）时使用。 步骤： ① 用等体积法求出斜线上某点到平面的距离 ddd；② 在直角三角形中求角： sin⁡θ=d斜线段长\\sin\\theta = \\dfrac{d}{\\text{斜线段长}}sinθ=斜线段长d​ 经典例题： 三棱锥 P-ABCP\\text{-}ABCP-ABC 中，PA⊥PA \\perpPA⊥ 平面 ABCABCABC，AB⊥BCAB \\perp BCAB⊥BC，PA=AB=BC=2PA = AB = "
+    },
+    {
+      "id": "p-35c38c583a3a06",
+      "title": "解法 3：向量法",
+      "level": 4,
+      "order": 45,
+      "file": "points/p-35c38c583a3a06.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型二：直线与平面所成的角（线面角）"
+      ],
+      "excerpt": "解法 3：向量法 sin⁡θ=∣s⃗⋅n⃗∣∣s⃗∣∣n⃗∣\\sin\\theta = \\dfrac{\\lvert\\vec{s}\\cdot\\vec{n}\\rvert}{\\lvert\\vec{s}\\rvert\\lvert\\vec{n}\\rvert}sinθ=∣s∣∣n∣∣s⋅n∣​ 其中 s⃗\\vec{s}s 是直线的方向向量，n⃗\\vec{n}n 是平面的法向量。 记忆要点： 线面角公式用 sin⁡\\sinsin，异面直线角、二面角公式用 cos⁡\\coscos。原因是线面角的\"参照物\"是法向量（与平面成 90°90"
+    },
+    {
+      "id": "p-166329731a0c5c",
+      "title": "解法 4：最小角定理（三余弦定理）",
+      "level": 4,
+      "order": 46,
+      "file": "points/p-166329731a0c5c.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型二：直线与平面所成的角（线面角）"
+      ],
+      "excerpt": "解法 4：最小角定理（三余弦定理） 设 PAPAPA 是平面 α\\alphaα 的斜线，OOO 是 PPP 在 α\\alphaα 内的投影，AAA 在 α\\alphaα 内，直线 lll 过点 AAA。记 θ1=∠PAO\\theta_1 = \\angle PAOθ1​=∠PAO（线面角），θ2=∠OAl\\theta_2 = \\angle OAlθ2​=∠OAl，θ=∠PAl\\theta = \\angle PAlθ=∠PAl，则： cos⁡θ=cos⁡θ1⋅cos⁡θ2\\cos\\theta = \\cos\\theta_"
+    },
+    {
+      "id": "p-6915a6e82bc767",
+      "title": "解法 1：定义法（直接构造平面角）",
+      "level": 4,
+      "order": 47,
+      "file": "points/p-6915a6e82bc767.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型三：二面角（六种解法）★"
+      ],
+      "excerpt": "解法 1：定义法（直接构造平面角） 步骤： ① 在棱 lll 上取一点 OOO；② 分别在两个半平面内作 OA⊥lOA \\perp lOA⊥l、OB⊥lOB \\perp lOB⊥l；③ 则 ∠AOB\\angle AOB∠AOB（或其补角）就是二面角的平面角；④ 在 △AOB\\triangle AOB△AOB 中用余弦定理或解直角三角形求角。 优点： 概念直接、易于理解。 缺点： 在复杂的图形中，\"在平面内作垂线\"这一步往往较难操作（需要先在平面内找到垂线）。"
+    },
+    {
+      "id": "p-22c14bf6831a12",
+      "title": "解法 2：三垂线法",
+      "level": 4,
+      "order": 48,
+      "file": "points/p-22c14bf6831a12.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型三：二面角（六种解法）★"
+      ],
+      "excerpt": "解法 2：三垂线法 步骤： ① 从半平面 α\\alphaα 内一点 PPP 向另一半平面 β\\betaβ 作垂线，垂足为 OOO；② 过 OOO 作棱 lll 的垂线，垂足为 HHH；③ 连接 PHPHPH。由三垂线定理，PH⊥lPH \\perp lPH⊥l，于是 ∠PHO\\angle PHO∠PHO 就是二面角的平面角；④ 在 Rt△PHO\\mathrm{Rt}\\triangle PHORt△PHO 中求解。 适用情形： 容易从一个半平面内找到（或作出）另一个半平面的垂线时——尤其常见于\"平面与平面垂直\"的背景下"
+    },
+    {
+      "id": "p-5bdf9cfd7efa71",
+      "title": "解法 3：垂面法",
+      "level": 4,
+      "order": 49,
+      "file": "points/p-5bdf9cfd7efa71.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型三：二面角（六种解法）★"
+      ],
+      "excerpt": "解法 3：垂面法 步骤： ① 作（或找出）与棱 lll 垂直的平面 γ\\gammaγ；② γ\\gammaγ 与两个半平面分别交于 PAPAPA、PBPBPB；③ 则 ∠APB\\angle APB∠APB 就是二面角的平面角。 适用情形： 图形中天然存在（或容易作出）与棱垂直的平面，例如： 圆锥、圆柱的轴截面； 正棱锥中，通过顶点和底面一条棱的中点的截面； 折叠问题中的\"垂直于折痕的截面\"。"
+    },
+    {
+      "id": "p-f1532a730f128a",
+      "title": "解法 4：面积射影法",
+      "level": 4,
+      "order": 50,
+      "file": "points/p-f1532a730f128a.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型三：二面角（六种解法）★"
+      ],
+      "excerpt": "解法 4：面积射影法 公式： cos⁡θ=S′S\\cos\\theta = \\dfrac{S'}{S}cosθ=SS′​ 其中 SSS 是平面图形（一个半平面内）的面积，S′S'S′ 是它在另一半平面上的正投影面积，θ\\thetaθ 是两平面所成的二面角。 适用情形： \"无棱\"或\"棱不易作出\"，但图形在平面上的投影面积容易计算时。最典型的设问是\"求某截面与底面所成的二面角\"——此时投影通常就是底面上的一个易求图形。 注意： 用此公式只能得到 cos⁡θ\\cos\\thetacosθ 的值；θ\\thetaθ 是锐角还是钝"
+    },
+    {
+      "id": "p-565839257a4a65",
+      "title": "解法 5：向量法（法向量法）",
+      "level": 4,
+      "order": 51,
+      "file": "points/p-565839257a4a65.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型三：二面角（六种解法）★"
+      ],
+      "excerpt": "解法 5：向量法（法向量法） 步骤： ① 建立空间直角坐标系；② 分别求出两个半平面所在平面的法向量 n⃗1\\vec{n}_1n1​、n⃗2\\vec{n}_2n2​；③ 计算： ∣cos⁡θ∣=∣n⃗1⋅n⃗2∣∣n⃗1∣∣n⃗2∣\\lvert\\cos\\theta\\rvert = \\dfrac{\\lvert\\vec{n}_1\\cdot\\vec{n}_2\\rvert}{\\lvert\\vec{n}_1\\rvert\\lvert\\vec{n}_2\\rvert}∣cosθ∣=∣n1​∣∣n2​∣∣n1​⋅n2​∣​ ④ 结合"
+    },
+    {
+      "id": "p-870aa97bdabac2",
+      "title": "解法 6：无棱二面角——延展平面找棱",
+      "level": 4,
+      "order": 52,
+      "file": "points/p-870aa97bdabac2.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型三：二面角（六种解法）★"
+      ],
+      "excerpt": "解法 6：无棱二面角——延展平面找棱 问题特征： 两个半平面的交线在图中没有画出（截面与底面、两个截面之间等），无法直接使用前几种方法。 步骤： ① 延展两个平面，用基本事实 3 找出它们公共点的痕迹，从而确定交线（棱）；② 再对交线使用上述任一方法（定义法、三垂线法）。 延展平面的常用手法： 延长平面内的两条直线，使它们相交（交点就是两个平面的公共点）； 利用\"两个平面若有一个公共点，则公共点的集合是一条直线\"； 在正方体中，常通过延长截面图形的边与底面棱相交来找痕迹。"
+    },
+    {
+      "id": "p-b517283863af86",
+      "title": "二面角六种解法的选择口诀",
+      "level": 4,
+      "order": 53,
+      "file": "points/p-b517283863af86.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型三：二面角（六种解法）★"
+      ],
+      "excerpt": "二面角六种解法的选择口诀 图形特征 首选方法 有明确的垂直关系（如已知面面垂直） 三垂线法（用面面垂直性质作垂线） 图形规则，易建系（正方体、长方体、直棱柱） 向量法 求\"截面与底面所成的角\"，投影面积好算 面积射影法 存在与棱垂直的截面（轴截面、正棱锥的性质截面） 垂面法 交线没有画出 先延展找棱，再用定义法／三垂线法 结构简单、能直接作双垂线 定义法 强基视角（二面角的一道通用公式） 若题目在一个顶点处给出了三个面角（或容易求出三个面角），可跳过所有辅助线，直接用三面角余弦定理（专题1）： cos⁡α=cos⁡"
+    },
+    {
+      "id": "p-453ff23274de18",
+      "title": "空间距离的转化关系",
+      "level": 4,
+      "order": 54,
+      "file": "points/p-453ff23274de18.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型四：空间中的距离问题"
+      ],
+      "excerpt": "空间距离的转化关系 异面直线的距离 → 转化为直线与平面的距离：过其中一条直线作平面，使它与另一条直线平行（利用线面平行判定），则两异面直线的距离等于直线到平面的距离； 直线与平面的距离 → 转化为点到平面的距离：取直线上任意一点（常取端点），求它到平面的距离； 两平行平面的距离 → 转化为点到平面的距离：取一个平面内任意一点，求它到另一个平面的距离。 结论：空间中的距离问题，最终都化归为\"点到平面的距离\"。"
+    },
+    {
+      "id": "p-58509b9361500f",
+      "title": "求点到平面距离的三种方法",
+      "level": 4,
+      "order": 55,
+      "file": "points/p-58509b9361500f.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型四：空间中的距离问题"
+      ],
+      "excerpt": "求点到平面距离的三种方法 方法 1：等体积法（几何法） 把\"求距离\"转化为\"算体积\"：在三棱锥 P-ABCP\\text{-}ABCP-ABC 中， d=3VP-ABCS△ABCd = \\dfrac{3V_{P\\text{-}ABC}}{S_{\\triangle ABC}}d=S△ABC​3VP-ABC​​ 其中 VP-ABCV_{P\\text{-}ABC}VP-ABC​ 可通过\"换底\"用容易计算的一组来求（VP-ABC=VA-PBC=VB-PAC=VC-PABV_{P\\text{-}ABC} = V_{A\\text"
+    },
+    {
+      "id": "p-e4834ca3cf96ab",
+      "title": "异面直线的距离",
+      "level": 4,
+      "order": 56,
+      "file": "points/p-e4834ca3cf96ab.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型四：空间中的距离问题"
+      ],
+      "excerpt": "异面直线的距离 定义： 两条异面直线的公垂线段的长度，叫做这两条异面直线的距离。 求法： 几何法： 作出（并证明）公垂线段，再计算其长度； 向量法： 求出与两条直线方向都垂直的向量 n⃗\\vec{n}n，则 d=∣AB→⋅n⃗∣∣n⃗∣d = \\dfrac{\\lvert\\overrightarrow{AB}\\cdot\\vec{n}\\rvert}{\\lvert\\vec{n}\\rvert}d=∣n∣∣AB⋅n∣​（AAA、BBB 分别在两条直线上）； 转化法： 先转化为线面距、再转化为点面距。"
+    },
+    {
+      "id": "p-e2443f0c55e578",
+      "title": "平行关系的\"思路链\"",
+      "level": 4,
+      "order": 57,
+      "file": "points/p-e2443f0c55e578.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型五：平行与垂直的证明（思路链）"
+      ],
+      "excerpt": "平行关系的\"思路链\" 线线平行 ⟺ 线面平行 ⟺ 面面平行\\text{线线平行} \\;\\Longleftrightarrow\\; \\text{线面平行} \\;\\Longleftrightarrow\\; \\text{面面平行}线线平行⟺线面平行⟺面面平行 证线线平行（空间）的常用手段： 基本事实 4（平行传递性）； 三角形的中位线（构造中点）； 平行四边形的对边； 线面平行的性质定理（过直线作平面求交线）； 面面平行的性质定理（两个平行平面被第三个平面所截，交线平行）。 证线面平行： 用判定定理——在平面内找一条与已"
+    },
+    {
+      "id": "p-856c900a3bfade",
+      "title": "垂直关系的\"思路链\"",
+      "level": 4,
+      "order": 58,
+      "file": "points/p-856c900a3bfade.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型五：平行与垂直的证明（思路链）"
+      ],
+      "excerpt": "垂直关系的\"思路链\" 线线垂直 ⟺ 线面垂直 ⟺ 面面垂直\\text{线线垂直} \\;\\Longleftrightarrow\\; \\text{线面垂直} \\;\\Longleftrightarrow\\; \\text{面面垂直}线线垂直⟺线面垂直⟺面面垂直 证线线垂直的常用手段： 线面垂直的定义（l⊥αl \\perp \\alphal⊥α ⇒\\Rightarrow⇒ lll 垂直于 α\\alphaα 内所有直线）——最常用； 三垂线定理（PO⊥αPO \\perp \\alphaPO⊥α，l⊥OAl \\perp OAl⊥OA"
+    },
+    {
+      "id": "p-c63ac47af56cca",
+      "title": "常用辅助线做法一览",
+      "level": 4,
+      "order": 59,
+      "file": "points/p-c63ac47af56cca.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳",
+        "题型五：平行与垂直的证明（思路链）"
+      ],
+      "excerpt": "常用辅助线做法一览 目标 辅助线做法 造平行线 取中点连成中位线；作平行四边形；延长线找交点 造垂线 利用等腰三角形\"三线合一\"；利用菱形／正方形对角线互相垂直；利用已知的面面垂直作交线的垂线 找二面角的棱 延长两个平面内的直线使相交；利用基本事实 3 造坐标系 找三条两两垂直的直线；把图形补成长方体 强基视角（用行列式与拓扑计数） ① 混合积一行判共面／求体积：四点 AAA、BBB、CCC、DDD 共面 ⟺AB→⋅(AC→×AD→)=0\\Longleftrightarrow \\overrightarrow{AB}"
+    },
+    {
+      "id": "p-2a5169f57f03a9",
+      "title": "题型六：存在性问题（参数化设点）",
+      "level": 3,
+      "order": 60,
+      "file": "points/p-2a5169f57f03a9.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型六：存在性问题（参数化设点） 典型设问： \"在棱 CC1CC_1CC1​ 上是否存在一点 EEE，使得……？若存在，求出 CECECE 的长；若不存在，说明理由。\" 解题步骤： 设参数：设 CE=tCE = tCE=t（或设 CE→=λCC1→\\overrightarrow{CE} = \\lambda\\overrightarrow{CC_1}CE=λCC1​​），把点 EEE 的坐标用 ttt（或 λ\\lambdaλ）表示； 转化条件：把题目条件（平行、垂直、二面角为某值、线面角为某值、距离为某值）转化为关于 "
+    },
+    {
+      "id": "p-0fd228bf7188d7",
+      "title": "题型七：折叠问题",
+      "level": 3,
+      "order": 61,
+      "file": "points/p-0fd228bf7188d7.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型七：折叠问题 本质： 把一个平面图形沿某条直线（折痕）折起，形成空间图形（出现二面角）。 三条基本原则： 折痕同侧的\"不变量\"：折痕同侧的线段长度、角度、相对位置关系都不变； 折痕上的\"不变量\"：位于折痕上的线段长度不变； 折痕两侧的\"变量\"：原来在同一平面内的图形被分开，\"垂直关系\"往往会改变，需要重新判断。 解题策略： 几何法： 关键是找出折叠后各点的位置——通常在两个半平面内分别作折痕的垂线，它们所成的角就是二面角的平面角； 坐标法（推荐）： 把折叠后的图形放入坐标系，用一个参数（如二面角 θ\\theta"
+    },
+    {
+      "id": "p-461ae5ad085a8f",
+      "title": "题型八：外接球问题",
+      "level": 3,
+      "order": 62,
+      "file": "points/p-461ae5ad085a8f.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "题型八：外接球问题 解题总原则： 球心到所有顶点的距离相等，所以球心必在\"到某几个顶点距离相等\"的点的集合（垂直平分面／垂直平分线）上。实际操作中，找球心的常用方法： 找底面外接圆圆心（作底面外心的垂线，球心在该直线上）； 找一条棱的垂直平分面； 结合\"球心到底面外心的距离 ddd\"与\"底面外接圆半径 rrr\"：R2=r2+d2R^2 = r^2 + d^2R2=r2+d2。 三种常见模型： 模型 1：长方体（正方体）的外接球 2R=a2+b2+c2(正方体棱长 a 时：R=32a)2R = \\sqrt{a^2 +"
+    },
+    {
+      "id": "p-4b6b8dca636fed",
+      "title": "方法选择速查",
+      "level": 3,
+      "order": 63,
+      "file": "points/p-4b6b8dca636fed.html",
+      "headingPath": [
+        "四、经典题型与解题方法归纳"
+      ],
+      "excerpt": "方法选择速查 遇到什么 想到什么 求异面直线所成角 平移法（中位线／平行四边形）或向量法 求线面角 定义法（作垂线找射影）；不好作时用等体积法求距离再算角；或向量法 求二面角 三垂线法／定义法（有垂直关系时）、面积射影法（求截面与底面夹角）、向量法（图形规则时）、延展找棱（交线不明显时） 求点到平面的距离 等体积法（几何法）、向量法 证线面平行 在平面内\"找\"平行线（中位线、平行四边形） 证面面平行 找两条相交直线的平行关系 证线面垂直 找平面内两条相交直线的垂线；或用面面垂直的性质 证面面垂直 在一个平面内找另一"
+    },
+    {
+      "id": "p-6967b174622bc9",
+      "title": "专题 1：三面角与空间余弦定理 ★",
+      "level": 3,
+      "order": 64,
+      "file": "points/p-6967b174622bc9.html",
+      "headingPath": [
+        "五、强基竞赛专题"
+      ],
+      "excerpt": "专题 1：三面角与空间余弦定理 ★ 三面角： 由不共面的三条射线（连同它们的公共端点）组成的图形，记作三面角 O-ABCO\\text{-}ABCO-ABC。三条射线叫棱，相邻两棱间的角叫面角。 设三面角 O-ABCO\\text{-}ABCO-ABC 的三个面角与一个二面角为： α=∠BOC,β=∠COA,γ=∠AOB,A=沿棱 OA 的二面角\\alpha = \\angle BOC, \\qquad \\beta = \\angle COA, \\qquad \\gamma = \\angle AOB, \\qquad A = \\"
+    },
+    {
+      "id": "p-51b91135902297",
+      "title": "专题 2：混合积与四面体体积 ★",
+      "level": 3,
+      "order": 65,
+      "file": "points/p-51b91135902297.html",
+      "headingPath": [
+        "五、强基竞赛专题"
+      ],
+      "excerpt": "专题 2：混合积与四面体体积 ★ 混合积： 对三个向量 a⃗\\vec{a}a、b⃗\\vec{b}b、c⃗\\vec{c}c，定义 [a⃗,b⃗,c⃗]=a⃗⋅(b⃗×c⃗)[\\vec{a}, \\vec{b}, \\vec{c}] = \\vec{a}\\cdot(\\vec{b}\\times\\vec{c})[a,b,c]=a⋅(b×c) 坐标形式（行列式）： 若 a⃗=(a1,a2,a3)\\vec{a} = (a_1, a_2, a_3)a=(a1​,a2​,a3​)、b⃗=(b1,b2,b3)\\vec{b} = (b_1,"
+    },
+    {
+      "id": "p-5d6523679efbd1",
+      "title": "专题 3：空间距离的向量统一公式 ★",
+      "level": 3,
+      "order": 66,
+      "file": "points/p-5d6523679efbd1.html",
+      "headingPath": [
+        "五、强基竞赛专题"
+      ],
+      "excerpt": "专题 3：空间距离的向量统一公式 ★ 教材只给了\"点到平面\"的距离公式（d=∣AP→⋅n⃗∣∣n⃗∣d = \\dfrac{\\lvert\\overrightarrow{AP}\\cdot\\vec{n}\\rvert}{\\lvert\\vec{n}\\rvert}d=∣n∣∣AP⋅n∣​）。竞赛中还常用另外两条： （1）点到直线的距离 设点 PPP 与直线 ABABAB（AAA 为直线上一点，AB→\\overrightarrow{AB}AB 为方向向量）： d=∣AP→×AB→∣∣AB→∣\\boxed{d = \\dfrac{\\"
+    },
+    {
+      "id": "p-68c9c322a71d36",
+      "title": "专题 4：欧拉公式与正多面体",
+      "level": 3,
+      "order": 67,
+      "file": "points/p-68c9c322a71d36.html",
+      "headingPath": [
+        "五、强基竞赛专题"
+      ],
+      "excerpt": "专题 4：欧拉公式与正多面体 欧拉公式： 对任意凸多面体，设顶点数为 VVV、棱数为 EEE、面数为 FFF，则 V−E+F=2\\boxed{V - E + F = 2}V−E+F=2​ 欧拉公式的一个用处（求棱数）： 若多面体的每个面都是 mmm 边形、每个顶点都连接 nnn 条棱，则可列方程组： {V−E+F=2nV=2E(每条棱有两个端点)mF=2E(每条棱属于两个面)\\begin{cases} V - E + F = 2 \\\\ nV = 2E \\quad (\\text{每条棱有两个端点}) \\\\ mF = "
+    },
+    {
+      "id": "p-6f77091e5d63dc",
+      "title": "专题 5：球面距离与球面几何初步",
+      "level": 3,
+      "order": 68,
+      "file": "points/p-6f77091e5d63dc.html",
+      "headingPath": [
+        "五、强基竞赛专题"
+      ],
+      "excerpt": "专题 5：球面距离与球面几何初步 球面距离： 球面上两点 AAA、BBB 之间的最短路径长叫做球面距离。它等于过 AAA、BBB、球心 OOO 的大圆上劣弧 ABABAB 的长： d球面=Rθ\\boxed{d_{\\text{球面}} = R\\theta}d球面​=Rθ​ 其中 RRR 是球的半径、θ\\thetaθ 是球心角（用弧度制）。 为什么是大圆？ 过 AAA、BBB 的平面与球面的交线是一个圆（\"小圆\"或\"大圆\"）。平面过球心时得到的就是大圆，它是半径最大的圆；而过同两点的圆弧长度随半径增大而减小，所以大圆给"
+    },
+    {
+      "id": "p-5986a9aaff1c04",
+      "title": "专题 6：立体几何中的最值——展开法与对称法 ★",
+      "level": 3,
+      "order": 69,
+      "file": "points/p-5986a9aaff1c04.html",
+      "headingPath": [
+        "五、强基竞赛专题"
+      ],
+      "excerpt": "专题 6：立体几何中的最值——展开法与对称法 ★ （1）展开法（化曲面为平面） 核心思想： 求\"沿几何体表面从 AAA 到 BBB 的最短路径\"时，把路径所经过的面展开到同一平面，则最短路径就是展开图中的直线段。 例： 棱长为 aaa 的正方体 ABCD-A1B1C1D1ABCD\\text{-}A_1B_1C_1D_1ABCD-A1​B1​C1​D1​ 中，一只蚂蚁沿表面从 AAA 爬到 C1C_1C1​，求最短路程。 解： 蚂蚁的路径必经过两个面（AAA 与 C1C_1C1​ 不在同一个面上）。把面 ABCDAB"
+    },
+    {
+      "id": "p-4b3d2064e42c18",
+      "title": "专题 7：强基视角下的经典题型——一题多解",
+      "level": 3,
+      "order": 70,
+      "file": "points/p-4b3d2064e42c18.html",
+      "headingPath": [
+        "五、强基竞赛专题"
+      ],
+      "excerpt": "专题 7：强基视角下的经典题型——一题多解 例： 在棱长为 222 的正方体 ABCD-A1B1C1D1ABCD\\text{-}A_1B_1C_1D_1ABCD-A1​B1​C1​D1​ 中，EEE 是 CC1CC_1CC1​ 的中点，求直线 AEAEAE 与平面 ABC1D1ABC_1D_1ABC1​D1​ 所成角的正弦值。 解法 1（向量法——通法） 以 AAA 为原点、ABABAB、ADADAD、AA1AA_1AA1​ 为坐标轴建系： A(0,0,0),E(2,2,1),B(2,0,0),C1(2,2,2),"
+    },
+    {
+      "id": "p-c4f20e6b66690d",
+      "title": "方法选择速查（强基）",
+      "level": 3,
+      "order": 71,
+      "file": "points/p-c4f20e6b66690d.html",
+      "headingPath": [
+        "五、强基竞赛专题"
+      ],
+      "excerpt": "方法选择速查（强基） 题目特征 首选竞赛方法 顶点处涉及三个面角与二面角 三面角余弦定理（一步算出，不作辅助线） 已知坐标求四面体体积、判断四点共面 混合积 / 行列式 点到直线、异面直线的距离 叉乘 / 混合积公式 多面体的顶点、棱、面计数 欧拉公式 V−E+F=2V - E + F = 2V−E+F=2 正多面体的存在性与分类 欧拉公式 + 面角条件 球面上两点的最短路径 大圆 + 球心角 d=Rθd = R\\thetad=Rθ 球面三角形（边、角关系） 球面余弦定理（与三面角公式一致） 表面上两点的最短路径 "
+    },
+    {
+      "id": "p-e60ad1df33c137",
+      "title": "强基避坑清单",
+      "level": 3,
+      "order": 72,
+      "file": "points/p-e60ad1df33c137.html",
+      "headingPath": [
+        "五、强基竞赛专题"
+      ],
+      "excerpt": "强基避坑清单 三面角公式中角度的对应关系——α\\alphaα、β\\betaβ、γ\\gammaγ 是面角，AAA 是二面角；用之前先把\"哪条棱、哪个角\"标清楚； 混合积求体积要除以 6（不是除以 3），且必须取自变量的绝对值； 异面直线距离公式中向量顺序——分子的三个向量要首尾相接（AC→⋅(AB→×CD→)\\overrightarrow{AC}\\cdot(\\overrightarrow{AB}\\times\\overrightarrow{CD})AC⋅(AB×CD)）； 展开法要注意\"哪些面需要展开\"——沿最短路径经"
+    },
+    {
+      "id": "p-e723bd05bcf9fe",
+      "title": "附录：常用结论速查",
+      "level": 2,
+      "order": 73,
+      "file": "points/p-e723bd05bcf9fe.html",
+      "headingPath": [],
+      "excerpt": "附录：常用结论速查 空间向量部分： 共面：p⃗=xa⃗+yb⃗ (a⃗,b⃗ 不共线);数量积：a⃗⋅b⃗=x1x2+y1y2+z1z2\\text{共面：} \\vec{p} = x\\vec{a} + y\\vec{b} \\ (\\vec{a},\\vec{b} \\text{ 不共线}); \\qquad \\text{数量积：} \\vec{a}\\cdot\\vec{b} = x_1x_2 + y_1y_2 + z_1z_2共面：p​=xa+yb (a,b 不共线);数量积：a⋅b=x1​x2​+y1​y2​+z1​z2​ 异面"
+    }
+  ]
+}

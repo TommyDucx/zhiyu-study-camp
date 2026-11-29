@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>题型 2｜DNA 碱基计算</title>
+<link rel="stylesheet" href="../styles/d-ccc3dfa419.css">
+</head>
+<body>
+<main class="zy-point">
+<h3 id="s4-2">题型 2｜DNA 碱基计算</h3>
+<p><strong>通法：</strong> 先写「A = T、G = C」，再判断题目给的是「A+T 型」还是「A+G 型」。</p>
+<div class="box liti"><div class="cap">例题</div><p>某双链 DNA 分子中，A 占全部碱基的 30%，则 G 占全部碱基的比例是（　）</p>
+<p>A. 20%　B. 30%　C. 40%　D. 70%</p></div>
+<details class="ans"><summary>查看解析</summary><div><p><strong>答案：A</strong></p>
+<p><strong>第一步</strong>：A = T，所以 <strong>T = 30%</strong>； <strong>第二步</strong>：A + T = 60%； <strong>第三步</strong>：G + C = 1 − 60% = 40%； <strong>第四步</strong>：G = C，所以 <strong>G = 40% ÷ 2 = 20%</strong>。</p>
+<p><strong>关键公式</strong>：<strong>A + G = T + C = 50%</strong>（嘌呤 = 嘧啶 = 一半）。 所以已知 A，直接 G = 50% − A = 50% − 30% = <strong>20%</strong>。</p></div></details>
+<div class="box liti"><div class="cap">例题</div><p>某 DNA 分子的一条链中 (A + G) / (T + C) = 0.4，则其互补链中该比值和整个 DNA 分子中该比值分别是（　）</p>
+<p>A. 0.4、0.4　B. 2.5、1　C. 0.4、1　D. 2.5、0.4</p></div>
+<details class="ans"><summary>查看解析</summary><div><p><strong>答案：B</strong></p>
+<p><strong>「A + G」型比值：两条链互为倒数，双链中恒等于 1。</strong></p>
+<ul><li>互补链中：(A<sub>2</sub>+G<sub>2</sub>)/(T<sub>2</sub>+C<sub>2</sub>) = 1/0.4 = <strong>2.5</strong></li><li>整个分子中：因为 A + G = T + C（嘌呤 = 嘧啶），所以比值 = <strong>1</strong></li></ul>
+<p><strong>记忆</strong>：<strong>「A + G」型 → 倒数；「A + T」型 → 相同。</strong></p></div></details>
+
+</main>
+</body>
+</html>

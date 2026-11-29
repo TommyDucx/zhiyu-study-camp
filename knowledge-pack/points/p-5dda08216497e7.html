@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.2 方程推导（完整）</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 1.2 方程推导（完整）
+
+取 $A(-a,0)$、$B(a,0)$（即 $\lvert AB\rvert=2a$），设 $P(x,y)$。由 $\lvert PA\rvert^2=\lambda^2\lvert PB\rvert^2$：
+
+$$(x+a)^2+y^2=\lambda^2\left[(x-a)^2+y^2\right]$$
+
+展开并整理：
+
+$$(1-\lambda^2)(x^2+y^2)+2a(1+\lambda^2)x+a^2(1-\lambda^2)=0$$
+
+两边除以 $1-\lambda^2$（$\lambda\neq1$）：
+
+$$x^2+y^2+\dfrac{2a(1+\lambda^2)}{1-\lambda^2}x+a^2=0$$
+
+配方：
+
+$$\left(x+\dfrac{a(1+\lambda^2)}{1-\lambda^2}\right)^2+y^2=\dfrac{4a^2\lambda^2}{(1-\lambda^2)^2}$$
+
+所以**圆心**为 $\left(-\dfrac{a(1+\lambda^2)}{1-\lambda^2},0\right)$，**半径**为 $\dfrac{2a\lambda}{\lvert 1-\lambda^2\rvert}$。
+
+> **注意**：圆心恒在直线 $AB$ 上，且不在线段 $AB$ 的内部（当 $\lambda>1$ 时圆心在 $B$ 的外侧，$\lambda<1$ 时在 $A$ 的外侧）。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

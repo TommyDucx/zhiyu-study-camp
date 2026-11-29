@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>题型 3｜DNA 复制的计算</title>
+<link rel="stylesheet" href="../styles/d-4622d0cad4.css">
+</head>
+<body>
+<main class="zy-point">
+<h4>题型 3｜DNA 复制的计算</h4>
+<p><strong>通法：</strong> 记住两个数 —— <strong>总数 2ⁿ</strong>、<strong>含亲代链的 2 个</strong> —— 再套公式。</p>
+<div class="box liti"><div class="cap">例题</div><p>某 DNA 分子含有 1000 个碱基对，其中腺嘌呤 300 个。该 DNA 分子连续复制 3 次，共需要消耗游离的胞嘧啶脱氧核苷酸（　）</p>
+<p>A. 700 个　B. 1400 个　C. 4900 个　D. 5600 个</p></div>
+<details class="ans"><summary>查看解析</summary><div><p><strong>答案：C</strong></p>
+<p><strong>第一步，求单个 DNA 中 C 的数目：</strong></p>
+<ul><li>碱基总数 = 1000 × 2 = <strong>2000</strong> 个</li><li>A = T = 300，所以 A + T = 600</li><li>G + C = 2000 − 600 = 1400</li><li><strong>C = 1400 ÷ 2 = 700 个</strong></li></ul>
+<p><strong>第二步，套复制公式：</strong></p>
+<p>复制 3 次 → 需要消耗 = <strong>(2<sup>3</sup> − 1) × 700 = 7 × 700 = 4900 个</strong></p>
+<p><strong>关键</strong>：是 <strong>(2ⁿ − 1)</strong> 不是 2ⁿ——因为原有的那个 DNA 不需要消耗原料来合成。</p></div></details>
+<div class="box liti"><div class="cap">例题</div><p>将一个用 <sup>1</sup><sup>5</sup>N 标记的 DNA 分子（双链）转移到含 <sup>1</sup><sup>4</sup>N 的培养液中复制 4 次。则含 <sup>1</sup><sup>5</sup>N 的 DNA 分子占总数的比例是（　）</p>
+<p>A. 1/16　B. 1/8　C. 1/4　D. 1/2</p></div>
+<details class="ans"><summary>查看解析</summary><div><p><strong>答案：B</strong></p>
+<ul><li>复制 4 次 → DNA 总数 = <strong>2<sup>4</sup> = 16 个</strong></li><li><strong>含 <sup>1</sup><sup>5</sup>N（亲代链）的 DNA 永远是 2 个</strong>（半保留复制）</li></ul>
+<p>所以比例 = <strong>2/16 = 1/8</strong>。</p>
+<p><strong>关键</strong>：无论复制几次，含亲代链的 DNA 都是 <strong>2 个</strong>。所以比例 = 2/2ⁿ。</p></div></details>
+
+</main>
+</body>
+</html>

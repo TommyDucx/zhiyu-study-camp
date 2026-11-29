@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10.2 椭圆的证明（完整）</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 10.2 椭圆的证明（完整）
+
+**定理：** 椭圆在 $P(x_0,y_0)$ 处的切线平分 $\angle F_1PF_2$ 的外角。
+
+**证明：** 切线方程 $\dfrac{x_0x}{a^2}+\dfrac{y_0y}{b^2}=1$。令 $y=0$ 得切线与 $x$ 轴的交点
+
+$$T\left(\dfrac{a^2}{x_0},0\right)$$
+
+（注意 $\left\lvert\dfrac{a^2}{x_0}\right\rvert\geq a>c$，故 $T$ 在 $F_1F_2$ 线段之外。）
+
+计算距离：
+
+$$\lvert TF_1\rvert=\left\lvert\dfrac{a^2}{x_0}+c\right\rvert=\dfrac{a^2+cx_0}{\lvert x_0\rvert},\qquad \lvert TF_2\rvert=\left\lvert\dfrac{a^2}{x_0}-c\right\rvert=\dfrac{a^2-cx_0}{\lvert x_0\rvert}$$
+
+$$\Longrightarrow\quad\dfrac{\lvert TF_1\rvert}{\lvert TF_2\rvert}=\dfrac{a^2+cx_0}{a^2-cx_0}$$
+
+而由焦半径公式
+
+$$\dfrac{\lvert PF_1\rvert}{\lvert PF_2\rvert}=\dfrac{a+ex_0}{a-ex_0}=\dfrac{a^2+cx_0}{a^2-cx_0}$$
+
+（分子分母同乘 $a$。）两式相等：
+
+$$\dfrac{\lvert TF_1\rvert}{\lvert TF_2\rvert}=\dfrac{\lvert PF_1\rvert}{\lvert PF_2\rvert}$$
+
+由**角平分线定理的逆定理**，$PT$ 平分 $\angle F_1PF_2$；又 $T$ 在线段 $F_1F_2$ 之外，故为**外角平分线**。
+
+而 $PT$ 就是切线，所以切线平分外角。证毕。
+
+> **推论：** 法线（过 $P$ 且垂直于切线的直线）平分**内角** $\angle F_1PF_2$。这是"反射定律"（入射角 = 反射角）的直接体现。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

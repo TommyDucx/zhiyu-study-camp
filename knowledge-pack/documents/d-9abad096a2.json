@@ -1,0 +1,264 @@
+{
+  "id": "d-9abad096a2",
+  "source": "化学/必修一/03-第3章-铁-金属材料/第3章-铁-金属材料-知识点整理.html",
+  "fileName": "第3章-铁-金属材料-知识点整理.html",
+  "title": "第3章 · 铁 · 金属材料",
+  "pageTitle": "第3章 铁 金属材料",
+  "subject": "化学",
+  "folderPath": "必修一/03-第3章-铁-金属材料",
+  "sourceModified": 1795274717195.8066,
+  "css": "styles/d-9abad096a2.css",
+  "points": [
+    {
+      "id": "p-a6b1505a7f0501",
+      "title": "3.1 铁的存在与性质",
+      "level": 3,
+      "order": 0,
+      "file": "points/p-a6b1505a7f0501.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.1 铁的存在与性质 存在形式：铁在自然界中主要以化合态存在（磁铁矿 FeX3OX4\\ce{Fe3O4}FeX3​OX4​、赤铁矿 FeX2OX3\\ce{Fe2O3}FeX2​OX3​、黄铁矿 FeSX2\\ce{FeS2}FeSX2​），游离态的铁仅见于陨石。 铁与不同氧化剂的产物： 氧化剂产物方程式弱氧化剂（HX+\\ce{H+}HX+、CuX2+\\ce{Cu^2+}CuX2+、S\\ce{S}S、IX2\\ce{I2}IX2​）FeX2+\\ce{Fe^2+}FeX2+Fe+2 HX+=FeX2++HX2↑\\ce{F"
+    },
+    {
+      "id": "p-3988013e4fcbed",
+      "title": "3.2 铁三角：Fe\\ce{Fe}Fe、FeX2+\\ce{Fe^2+}FeX2+、FeX3+\\ce{Fe^3+}FeX3+ 的转化",
+      "level": 3,
+      "order": 1,
+      "file": "points/p-3988013e4fcbed.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.2 铁三角：Fe\\ce{Fe}Fe、FeX2+\\ce{Fe^2+}FeX2+、FeX3+\\ce{Fe^3+}FeX3+ 的转化 图 1 铁三角：Fe、Fe2+、Fe3+ 的相互转化FeFe2+Fe3+弱氧化剂S、I2、H+、Cu2+强氧化剂Cl2、HNO3、浓 H2SO4失 e−，加氧化剂（Cl2、O2、H2O2）得 e−，加还原剂（Fe、Cu、I−、S2−）2Fe3+ + Fe = 3Fe2+ 2Fe3+ + Cu = 2Fe2+ + Cu2+ 2Fe2+ + Cl2 = 2Fe3+ + 2Cl−记忆：Fe3"
+    },
+    {
+      "id": "p-f07f5e5406cb83",
+      "title": "3.3 铁的氧化物",
+      "level": 3,
+      "order": 2,
+      "file": "points/p-f07f5e5406cb83.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.3 铁的氧化物 图 2 铁的三种氧化物项目FeOFe2O3Fe3O4俗名—铁红磁性氧化铁颜色黑色红棕色黑色铁元素价态+2+3+2 和 +3铁原子个数比——n(Fe2+):n(Fe3+)=与盐酸反应FeO+2H+=Fe2++H2OFe2O3+6H+=2Fe3++Fe3O4+8H+=Fe2++2是否碱性氧化物是是不是Fe3O4 可写成 FeO·Fe2O3，故与盐酸反应既得 Fe2+ 又得 Fe3+图 2 铁的三种氧化物 项目FeO\\ce{FeO}FeOFeX2OX3\\ce{Fe2O3}FeX2​OX3​FeX3OX"
+    },
+    {
+      "id": "p-b9250653acec88",
+      "title": "3.4 Fe(OH)X2\\ce{Fe(OH)2}Fe(OH)X2​ 与 Fe(OH)X3\\ce{Fe(OH)3}Fe(OH)X3​",
+      "level": 3,
+      "order": 3,
+      "file": "points/p-b9250653acec88.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.4 Fe(OH)X2\\ce{Fe(OH)2}Fe(OH)X2​ 与 Fe(OH)X3\\ce{Fe(OH)3}Fe(OH)X3​ 图 3 Fe(OH)2 的制备（必须防氧化）难点：Fe(OH)2 极易被 O2 氧化 —— 4Fe(OH)2 + O2 + 2H2O = 4Fe(OH)3现象：白色 → 灰绿 → 红褐白色灰绿色红褐色4Fe(OH)2 + O2 + 2H2O = 4Fe(OH)3（白色沉淀迅速变灰绿，最终变红褐）防止氧化的关键：隔绝空气四条防氧化措施① 用新制的 FeSO4 溶液（含 Fe2+② 将胶头"
+    },
+    {
+      "id": "p-806ff322740a35",
+      "title": "3.5 FeX2+\\ce{Fe^2+}FeX2+ 与 FeX3+\\ce{Fe^3+}FeX3+ 的检验",
+      "level": 3,
+      "order": 4,
+      "file": "points/p-806ff322740a35.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.5 FeX2+\\ce{Fe^2+}FeX2+ 与 FeX3+\\ce{Fe^3+}FeX3+ 的检验 图 4 Fe2+ 与 Fe3+ 的检验Fe3+ 的检验① 加 KSCN 溶液 → 溶液变血红色 Fe3+ + 3SCN− = Fe(SCN)② 加 NaOH 溶液 → 红褐色沉淀 Fe3+ + 3OH− = Fe(OH)3↓③ 观察法（浓度大时）→ 溶液显黄色最灵敏的方法：加 KSCN（血红色）Fe2+ 的检验① 加 KSCN 无变化，再加氯水变血红 → Fe2+② 加 NaOH → 白色沉淀迅速变灰绿再变红褐③"
+    },
+    {
+      "id": "p-5f6e5bd9e6e937",
+      "title": "3.6 铝及其化合物",
+      "level": 3,
+      "order": 5,
+      "file": "points/p-5f6e5bd9e6e937.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.6 铝及其化合物 图 5 铝的性质与钝化物理性质· 银白色、有金属光泽的轻金属· 密度 2.7 g·cm−3（约为铁的· 具有良好的导电性、导热性和延展性化学性质：与酸、碱都反应与盐酸：2Al + 6HCl = 2AlCl与 NaOH：2Al + 2NaOH + 2（铝是「两性金属」）钝化：常温下铝与浓硫酸、浓硝酸反应，表面生成致密的氧化膜而钝化应用：可用铝制容器盛放浓硫酸、浓硝酸（但不能盛放稀酸）铝热反应：2Al + Fe2O3 —高温→ Al2O3 + 2Fe现象：剧烈反应、放出大量热、发出耀眼白光、生成熔"
+    },
+    {
+      "id": "p-2f58f247ab6af3",
+      "title": "3.7 合金与金属材料",
+      "level": 3,
+      "order": 6,
+      "file": "points/p-2f58f247ab6af3.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.7 合金与金属材料 图 7 合金与金属材料合金：由两种或两种以上的金属（或金属与非金属）熔合成的具有金属特性的物质性质特点：硬度一般比成分金属大，熔点一般比成分金属低合金主要成分特性与用途生铁Fe + 2%~4.3% C硬而脆，可铸不可锻钢Fe + 0.03%~2% C硬而韧，可铸可锻不锈钢Fe + Cr + Ni耐腐蚀，用于厨具、医疗器械铝合金Al + Cu + Mg + Si密度小、强度大，用于飞机、门窗青铜Cu + Sn耐磨，用于机器零件钛合金Ti + Al + V强度大、耐腐蚀，用于航空图 7 合金与金"
+    },
+    {
+      "id": "p-a5371e6deadf81",
+      "title": "3.8 铝热反应",
+      "level": 3,
+      "order": 7,
+      "file": "points/p-a5371e6deadf81.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.8 铝热反应 图 8 铝热反应2Al + Fe2O3 —高温→ Al2O3 + 2Fe装置与操作① 纸漏斗中装入 Fe2O3 与铝粉的② 上面加少量氯酸钾，插一根镁条③ 点燃镁条引发反应④ 反应放热使产物呈熔融态，铁水落下现象与用途① 剧烈反应、放出大量热② 发出耀眼白光③ 生成熔融的铁，冷却后是铁珠④ 用途：野外焊接钢轨 冶炼高熔点金属（如 Cr、Mn）图 8 铝热反应 2 Al+FeX2OX3→高温AlX2OX3+2 Fe\\ce{2Al + Fe2O3 ->[\\text{高温}] Al2O3 + 2Fe}2"
+    },
+    {
+      "id": "p-325f2a257f650a",
+      "title": "3.9 物质的量在化学方程式计算中的应用",
+      "level": 3,
+      "order": 8,
+      "file": "points/p-325f2a257f650a.html",
+      "headingPath": [
+        "01一、基础知识"
+      ],
+      "excerpt": "3.9 物质的量在化学方程式计算中的应用 图 9 物质的量在化学方程式计算中的应用化学方程式中各物质的化学计量数之比 = 物质的量之比2Na + 2H2O = 2NaOH + H2↑2 mol 2 mol 2 mol 1 mol① 写出正确的化学方程式并配平② 在相关物质下方标出物质的量（或质量、体积）③ 未知量设为 x，上下单位一致、左右成比例④ 列比例式求解核心：方程式的计量数就是物质的量之比，不必先换成质量再算图 9 物质的量在化学方程式计算中的应用 核心：化学方程式中各物质的化学计量数之比 = 物质的量之比"
+    },
+    {
+      "id": "p-b444b3cfb61c67",
+      "title": "02二、规律与结论速记",
+      "level": 2,
+      "order": 9,
+      "file": "points/p-b444b3cfb61c67.html",
+      "headingPath": [],
+      "excerpt": "02二、规律与结论速记 ① 铁的两个价态：看氧化剂「强弱」 氧化剂产物HX+\\ce{H+}HX+、CuX2+\\ce{Cu^2+}CuX2+、S\\ce{S}S、IX2\\ce{I2}IX2​（弱）FeX2+\\ce{Fe^2+}FeX2+ClX2\\ce{Cl2}ClX2​、HNOX3\\ce{HNO3}HNOX3​、浓 HX2SOX4\\ce{H2SO4}HX2​SOX4​（强）FeX3+\\ce{Fe^3+}FeX3+ ② FeX3+\\ce{Fe^3+}FeX3+ 的「四个还原剂」 铁、铜、碘离子、硫离子 —— 遇 FeX3"
+    },
+    {
+      "id": "p-12e9ecf739c744",
+      "title": "易错自测",
+      "level": 3,
+      "order": 10,
+      "file": "points/p-12e9ecf739c744.html",
+      "headingPath": [
+        "03三、易错易混清单"
+      ],
+      "excerpt": "易错自测 判断正误，并说明理由。 铁与稀盐酸反应生成 FeClX3\\ce{FeCl3}FeClX3​ 和 HX2\\ce{H2}HX2​。铁在氯气中燃烧生成 FeClX3\\ce{FeCl3}FeClX3​。常温下，铁与浓硫酸不反应，是因为铁与浓硫酸不发生任何变化。FeX3OX4\\ce{Fe3O4}FeX3​OX4​ 是一种碱性氧化物。FeX3OX4\\ce{Fe3O4}FeX3​OX4​ 与稀盐酸反应时，FeX3OX4\\ce{Fe3O4}FeX3​OX4​ 既作氧化剂又作还原剂。向 FeSOX4\\ce{FeSO4}Fe"
+    },
+    {
+      "id": "p-85c00eaa95de14",
+      "title": "题型 1 铁三角的转化判断",
+      "level": 3,
+      "order": 11,
+      "file": "points/p-85c00eaa95de14.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 1 铁三角的转化判断 通法：先看氧化剂强弱定产物价态，再看是否过量判断最终剩余离子。"
+    },
+    {
+      "id": "p-d7b72b6b372047",
+      "title": "题型 2 FeX2+\\ce{Fe^2+}FeX2+、FeX3+\\ce{Fe^3+}FeX3+ 的检验与实验设计",
+      "level": 3,
+      "order": 12,
+      "file": "points/p-d7b72b6b372047.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 2 FeX2+\\ce{Fe^2+}FeX2+、FeX3+\\ce{Fe^3+}FeX3+ 的检验与实验设计 通法：抓住「KSCN\\ce{KSCN}KSCN 只对 FeX3+\\ce{Fe^3+}FeX3+ 显色」这一特性，设计「先排除、后证明」的两步法。"
+    },
+    {
+      "id": "p-f49112d95fe9ae",
+      "title": "题型 3 氢氧化物的沉淀与转化",
+      "level": 3,
+      "order": 13,
+      "file": "points/p-f49112d95fe9ae.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 3 氢氧化物的沉淀与转化 通法：注意「少量/过量」对产物的影响；涉及两性氢氧化物时，强碱过量会溶解。"
+    },
+    {
+      "id": "p-c1306901384936",
+      "title": "题型 4 物质的量在方程式计算中的应用",
+      "level": 3,
+      "order": 14,
+      "file": "points/p-c1306901384936.html",
+      "headingPath": [
+        "04四、常见题型与解法"
+      ],
+      "excerpt": "题型 4 物质的量在方程式计算中的应用 通法：写出方程式 → 标出计量数对应的物质的量 → 列比例。"
+    },
+    {
+      "id": "p-14aec8365db383",
+      "title": "表 1 铁三角速查",
+      "level": 3,
+      "order": 15,
+      "file": "points/p-14aec8365db383.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 1 铁三角速查 转化加入的试剂方程式Fe→FeX2+\\ce{Fe -> Fe^2+}Fe​FeX2+弱氧化剂（HX+\\ce{H+}HX+、CuX2+\\ce{Cu^2+}CuX2+、S\\ce{S}S、IX2\\ce{I2}IX2​）Fe+2 HX+=FeX2++HX2↑\\ce{Fe + 2H+ = Fe^2+ + H2 ^}Fe+2HX+=FeX2++HX2​↑Fe→FeX3+\\ce{Fe -> Fe^3+}Fe​FeX3+强氧化剂（ClX2\\ce{Cl2}ClX2​、HNOX3\\ce{HNO3}HNOX3​）2 "
+    },
+    {
+      "id": "p-3b5734e059eb8a",
+      "title": "表 2 铁的氧化物速查",
+      "level": 3,
+      "order": 16,
+      "file": "points/p-3b5734e059eb8a.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 2 铁的氧化物速查 项目FeO\\ce{FeO}FeOFeX2OX3\\ce{Fe2O3}FeX2​OX3​FeX3OX4\\ce{Fe3O4}FeX3​OX4​颜色黑红棕黑俗名—铁红磁性氧化铁价态+2+2+2+3+3+3+2+2+2、+3+3+3"
+    },
+    {
+      "id": "p-97b371bad3378c",
+      "title": "表 3 铁的氢氧化物速查",
+      "level": 3,
+      "order": 17,
+      "file": "points/p-97b371bad3378c.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 3 铁的氢氧化物速查 项目Fe(OH)X2\\ce{Fe(OH)2}Fe(OH)X2​Fe(OH)X3\\ce{Fe(OH)3}Fe(OH)X3​颜色白色红褐色制备FeX2++2 OHX−=Fe(OH)X2↓\\ce{Fe^2+ + 2OH- = Fe(OH)2 v}FeX2++2OHX−=Fe(OH)X2​↓FeX3++3 OHX−=Fe(OH)X3↓\\ce{Fe^3+ + 3OH- = Fe(OH)3 v}FeX3++3OHX−=Fe(OH)X3​↓稳定性易被氧化较稳定氧化反应4Fe(OH)X2+OX2+2 HX"
+    },
+    {
+      "id": "p-38b14cb7592928",
+      "title": "表 4 铁离子检验速查",
+      "level": 3,
+      "order": 18,
+      "file": "points/p-38b14cb7592928.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 4 铁离子检验速查 离子试剂现象FeX3+\\ce{Fe^3+}FeX3+KSCN\\ce{KSCN}KSCN 溶液血红色FeX3+\\ce{Fe^3+}FeX3+NaOH\\ce{NaOH}NaOH 溶液红褐色沉淀FeX2+\\ce{Fe^2+}FeX2+KSCN\\ce{KSCN}KSCN 不变红 → 加氯水变红血红色FeX2+\\ce{Fe^2+}FeX2+NaOH\\ce{NaOH}NaOH 溶液白 → 灰绿 → 红褐FeX2+\\ce{Fe^2+}FeX2+酸性 KMnOX4\\ce{KMnO4}KMnOX4​紫红色褪去"
+    },
+    {
+      "id": "p-fc7c92306d017f",
+      "title": "表 5 铝的两性速查",
+      "level": 3,
+      "order": 19,
+      "file": "points/p-fc7c92306d017f.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 5 铝的两性速查 物质与强酸与强碱Al\\ce{Al}Al2 Al+6 HX+=2 AlX3++3 HX2↑\\ce{2Al + 6H+ = 2Al^3+ + 3H2 ^}2Al+6HX+=2AlX3++3HX2​↑2 Al+2 OHX−+2 HX2O=2 AlOX2X−+3 HX2↑\\ce{2Al + 2OH- + 2H2O = 2AlO2- + 3H2 ^}2Al+2OHX−+2HX2​O=2AlOX2​X−+3HX2​↑AlX2OX3\\ce{Al2O3}AlX2​OX3​AlX2OX3+6 HX+=2 AlX"
+    },
+    {
+      "id": "p-0da232533ba340",
+      "title": "表 6 合金速查",
+      "level": 3,
+      "order": 20,
+      "file": "points/p-0da232533ba340.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 6 合金速查 合金成分特性生铁Fe\\ce{Fe}Fe + 2%∼4.3%2\\%\\sim4.3\\%2%∼4.3% C\\ce{C}C硬而脆钢Fe\\ce{Fe}Fe + 0.03%∼2%0.03\\%\\sim2\\%0.03%∼2% C\\ce{C}C硬而韧不锈钢Fe\\ce{Fe}Fe + Cr\\ce{Cr}Cr + Ni\\ce{Ni}Ni耐腐蚀铝合金Al\\ce{Al}Al + Cu\\ce{Cu}Cu + Mg\\ce{Mg}Mg + Si\\ce{Si}Si轻、强度大青铜Cu\\ce{Cu}Cu + Sn\\ce{Sn}Sn耐磨"
+    },
+    {
+      "id": "p-7d774577f30cad",
+      "title": "表 7 重要反应方程式速查",
+      "level": 3,
+      "order": 21,
+      "file": "points/p-7d774577f30cad.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 7 重要反应方程式速查 反应方程式铁与盐酸Fe+2 HCl=FeClX2+HX2↑\\ce{Fe + 2HCl = FeCl2 + H2 ^}Fe+2HCl=FeClX2​+HX2​↑铁与氯气2 Fe+3 ClX2→点燃2 FeClX3\\ce{2Fe + 3Cl2 ->[\\text{点燃}] 2FeCl3}2Fe+3ClX2​点燃​2FeClX3​FeX3+\\ce{Fe^3+}FeX3+ 与铁2 FeX3++Fe=3 FeX2+\\ce{2Fe^3+ + Fe = 3Fe^2+}2FeX3++Fe=3FeX2+Fe"
+    },
+    {
+      "id": "p-715ca814a0e824",
+      "title": "表 8 考前 30 秒自查",
+      "level": 3,
+      "order": 22,
+      "file": "points/p-715ca814a0e824.html",
+      "headingPath": [
+        "05五、本章速查表"
+      ],
+      "excerpt": "表 8 考前 30 秒自查 [ ] 铁与酸（盐酸/稀硫酸）生成的是 FeX2+\\ce{Fe^2+}FeX2+ 还是 FeX3+\\ce{Fe^3+}FeX3+？（FeX2+\\ce{Fe^2+}FeX2+）[ ] 铁与 ClX2\\ce{Cl2}ClX2​、HNOX3\\ce{HNO3}HNOX3​ 生成的是 FeX3+\\ce{Fe^3+}FeX3+ 吗？（是）[ ] Fe(OH)X2\\ce{Fe(OH)2}Fe(OH)X2​ 的变色现象写全「白 → 灰绿 → 红褐」了吗？[ ] 检验 FeX2+\\ce{Fe^2+}FeX"
+    }
+  ]
+}

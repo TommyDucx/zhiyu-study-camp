@@ -6,7 +6,7 @@
 
 ## 背景
 
-原型中的 `openCard`、`claimChest`、`redeem` 等 DOM 事件函数直接修改三套状态：卡片进度、每日委托、奖励账本；同时负责弹出 toast、刷新整个页面。奖励是否重复、宝箱是否可开、连续天数是否跨月，都只能通过浏览器手工验证。
+原型中的 `openCard`、`claimChest`、`redeem` 等 DOM 事件函数直接修改三套状态：内容进度、每日委托、奖励账本；同时负责弹出 toast、刷新整个页面。奖励是否重复、宝箱是否可开、连续天数是否跨月，都只能通过浏览器手工验证。
 
 这类逻辑最容易在迭代中产生“刷新后多领一次”“改状态刷日常”的静默错误，也正是应该通过**接口**测试的部分。
 
@@ -15,14 +15,14 @@
 将领域行为收敛到一个 `Learning Engine` **模块**，通过小接口提供：
 
 - `openDocument`
-- `completeDocument`
+- `masterPoint`
 - `checkIn`
 - `openChest`
 - `redeem`
 - `snapshot`
 - `normalize` / `reconcile`
 
-`openDocument` 永不发奖励；只有阅读器确认“从顶部滚动到底部”后才调用 `completeDocument`。领域模块不接触 DOM 或存储，变更操作返回 `effects`，由 UI 转成反馈。奖励幂等性通过内部 `awarded` 账本实现，不暴露给调用方。
+`openDocument` 永不发奖励；只有用户主动掌握一个知识点后才调用 `masterPoint`。滚动位置只是阅读器反馈，不进入学习引擎。领域模块不接触 DOM 或存储，变更操作返回 `effects`，由 UI 转成反馈。奖励幂等性通过内部 `awarded` 账本和 `points[pointId]` 共同实现，不暴露给调用方。
 
 ## 后果
 

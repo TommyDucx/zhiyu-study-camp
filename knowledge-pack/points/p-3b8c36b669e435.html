@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>题型 4｜多对基因的自由组合计算</title>
+<link rel="stylesheet" href="../styles/d-db16b1caf4.css">
+</head>
+<body>
+<main class="zy-point">
+<h3 id="s4-4">题型 4｜多对基因的自由组合计算</h3>
+<p><strong>通法：</strong> 把多对基因<strong>逐对拆开</strong>分别计算，再<strong>相乘</strong>（乘法原理）。</p>
+<div class="box liti"><div class="cap">例题</div><p>基因型为 AaBbCc（三对基因独立遗传）的个体自交，后代中基因型为 AABbcc 的个体占（　）</p>
+<p>A. 1/32　B. 1/16　C. 1/64　D. 1/8</p></div>
+<details class="ans"><summary>查看解析</summary><div><p><strong>答案：A</strong></p>
+<p><strong>逐对拆开计算：</strong></p>
+<ul><li>AA 的概率 = 1/4</li><li>Bb 的概率 = <strong>1/2</strong>（Aa × Aa → AA : Aa : aa = 1:2:1，Aa 占 1/2）</li><li>cc 的概率 = 1/4</li></ul>
+<p><strong>相乘</strong>：1/4 × 1/2 × 1/4 = <strong>1/32</strong></p>
+<p><strong>关键</strong>：多对基因独立遗传时，基因型概率 = 各对概率的乘积。</p></div></details>
+<div class="box liti"><div class="cap">例题</div><p>基因型为 AaBb 的个体（两对基因独立遗传）与 aabb 个体杂交，后代表现型比例为（　）</p>
+<p>A. 9 : 3 : 3 : 1 B. 1 : 1 : 1 : 1 C. 3 : 1 D. 1 : 1</p></div>
+<details class="ans"><summary>查看解析</summary><div><p><strong>答案：B</strong></p>
+<p>逐对分析：</p>
+<ul><li>Aa × aa → Aa : aa = 1 : 1（2 种表现型）</li><li>Bb × bb → Bb : bb = 1 : 1（2 种表现型）</li></ul>
+<p>组合起来：2 × 2 = 4 种表现型，比例为 <strong>1 : 1 : 1 : 1</strong>。</p>
+<p><strong>关键</strong>：测交（与隐性纯合子杂交）后代的表现型种类 = 2ⁿ（n 为杂合基因对数）。</p></div></details>
+<hr>
+
+</main>
+</body>
+</html>

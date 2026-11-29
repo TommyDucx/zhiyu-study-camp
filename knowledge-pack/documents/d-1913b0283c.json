@@ -1,0 +1,913 @@
+{
+  "id": "d-1913b0283c",
+  "source": "化学/选择性必修一/重点知识速记.html",
+  "fileName": "重点知识速记.html",
+  "title": "重点知识速记",
+  "pageTitle": "选择性必修一《化学反应原理》重点知识速记",
+  "subject": "化学",
+  "folderPath": "选择性必修一",
+  "sourceModified": 1795274706670.403,
+  "css": "styles/d-1913b0283c.css",
+  "points": [
+    {
+      "id": "p-fd790a2730cd7b",
+      "title": "1.1 反应热与焓变",
+      "level": 4,
+      "order": 0,
+      "file": "points/p-fd790a2730cd7b.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "基础知识"
+      ],
+      "excerpt": "1.1 反应热与焓变 体系与环境：被研究的物质系统叫体系，体系之外与之相互作用的其余部分叫环境。化学反应中，体系向环境放热则环境温度升高，体系从环境吸热则环境温度降低。 反应热：在等温条件下，化学反应所释放或吸收的热量，符号 QQQ。 焓变：在等压条件下，反应的热效应等于焓变，符号 ΔH\\D HΔH，单位 kJ⋅mol−1\\kjkJ⋅mol−1。 中学阶段绝大多数反应在敞口容器（等压）中进行，因此反应热 ≈ 焓变，两者常混用。 概念符号适用条件单位反应热QQQ等温kJ\\kJkJ焓变ΔH\\D HΔH等压kJ⋅mol−"
+    },
+    {
+      "id": "p-27e7455846fc47",
+      "title": "1.2 从微观（键能）看能量变化",
+      "level": 4,
+      "order": 1,
+      "file": "points/p-27e7455846fc47.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "基础知识"
+      ],
+      "excerpt": "1.2 从微观（键能）看能量变化 化学反应的本质是旧键断裂、新键形成。 断键吸热：把化学键「拆开」必须从外界吸收能量，E断E_{\\text{断}}E断​ 恒为正；成键放热：原子结合成新键会向外界释放能量，E成E_{\\text{成}}E成​ 恒为正。 键能：在 25 ℃、101 kPa 下，断开 1 mol 气态分子中 1 mol 化学键所需吸收的能量（或形成 1 mol 该化学键所放出的能量），单位 kJ⋅mol−1\\kjkJ⋅mol−1。 ΔH=∑E(反应物键能)−∑E(生成物键能)\\D H = \\sum E(\\"
+    },
+    {
+      "id": "p-576e657d7ad8a5",
+      "title": "1.3 从宏观（物质能量）看能量变化",
+      "level": 4,
+      "order": 2,
+      "file": "points/p-576e657d7ad8a5.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "基础知识"
+      ],
+      "excerpt": "1.3 从宏观（物质能量）看能量变化 物质本身储存着化学能，反应前后物质总能量的变化即为反应热： ΔH=H(生成物)−H(反应物)=∑E(生成物)−∑E(反应物)\\D H = H(\\text{生成物}) - H(\\text{反应物}) = \\sum E(\\text{生成物}) - \\sum E(\\text{反应物})ΔH=H(生成物)−H(反应物)=∑E(生成物)−∑E(反应物) 注意：这里的 EEE 指物质所具有的能量，与上一节的键能含义完全不同，两个式子的减数与被减数恰好相反，这是本章最大的陷阱。 放热反应吸热"
+    },
+    {
+      "id": "p-dda069bc710f5d",
+      "title": "1.4 常见的吸热反应与放热反应",
+      "level": 4,
+      "order": 3,
+      "file": "points/p-dda069bc710f5d.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "基础知识"
+      ],
+      "excerpt": "1.4 常见的吸热反应与放热反应 易错：吸放热与「反应条件」无关「需要加热才能发生」不等于「吸热反应」。例如： 煤的燃烧需要先点燃，但它是放热反应；Ba(OH)X2 ⋅ 8 HX2O+2 NHX4Cl\\ce{Ba(OH)2.8H2O + 2NH4Cl}Ba(OH)X2​⋅8HX2​O+2NHX4​Cl 常温下即可发生，却是吸热反应；铝热反应需要镁条引燃，是放热反应。 结论：反应条件（加热、点燃、催化剂）与吸放热无必然联系。"
+    },
+    {
+      "id": "p-2a3b19124b9473",
+      "title": "1.5 热化学方程式",
+      "level": 4,
+      "order": 4,
+      "file": "points/p-2a3b19124b9473.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "基础知识"
+      ],
+      "excerpt": "1.5 热化学方程式 定义：表明反应所释放或吸收的热量的化学方程式，叫热化学方程式。 意义：既表示物质变化，又表示能量变化。 2HX2(g)+OX2(g)=2 HX2O(l)ΔH=−571.6 kJ⋅mol−12\\ce{H2(g) + O2(g) = 2H2O(l)} \\qquad \\D H = -571.6\\ \\kj2HX2​(g)+OX2​(g)=2HX2​O(l)ΔH=−571.6 kJ⋅mol−1 上式表示：25 ℃、101 kPa 时，2 mol 气态 HX2\\ce{H2}HX2​ 与 1 mol 气态 "
+    },
+    {
+      "id": "p-c0444f95745cc3",
+      "title": "1.6 燃烧热与中和热",
+      "level": 4,
+      "order": 5,
+      "file": "points/p-c0444f95745cc3.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "基础知识"
+      ],
+      "excerpt": "1.6 燃烧热与中和热 燃烧热：在 25 ℃、101 kPa 时，1 mol 纯物质完全燃烧生成指定产物时所放出的热量。 「指定产物」指元素完全燃烧后的稳定形态：C →COX2(g)\\ce{C \\to CO2(g)}C →COX2​(g)，H →HX2O(l)\\ce{H \\to H2O(l)}H →HX2​O(l)，S →SOX2(g)\\ce{S \\to SO2(g)}S →SOX2​(g)，N →NX2(g)\\ce{N \\to N2(g)}N →NX2​(g)。 中和热：在稀溶液中，强酸与强碱发生中和反应生成 1"
+    },
+    {
+      "id": "p-861d1a7f1f3d0d",
+      "title": "1.7 中和反应反应热的测定",
+      "level": 4,
+      "order": 6,
+      "file": "points/p-861d1a7f1f3d0d.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "基础知识"
+      ],
+      "excerpt": "1.7 中和反应反应热的测定 原理：Q=mcΔtQ = mc\\D tQ=mcΔt，其中 mmm 为溶液总质量，ccc 取 4.18 J⋅g−1⋅∘C−14.18\\ \\text{J}\\cdot\\text{g}^{-1}\\cdot{}^{\\circ}\\text{C}^{-1}4.18 J⋅g−1⋅∘C−1。 Q=mcΔt=4.18×m×(t2−t1) (J)Q = mc\\D t = 4.18 \\times m \\times (t_2 - t_1)\\ \\text{(J)}Q=mcΔt=4.18×m×(t2​−t1​) ("
+    },
+    {
+      "id": "p-a2a2300bb77861",
+      "title": "1.8 反应热的计算——盖斯定律",
+      "level": 4,
+      "order": 7,
+      "file": "points/p-a2a2300bb77861.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "基础知识"
+      ],
+      "excerpt": "1.8 反应热的计算——盖斯定律 盖斯定律：化学反应的反应热只取决于反应的始态和终态，而与反应的途径无关。 这意味着热化学方程式可以像代数方程一样相加减。 三种常用方法： 方法公式适用场景由物质能量ΔH=∑E(生成物)−∑E(反应物)\\D H = \\sum E(\\text{生成物}) - \\sum E(\\text{反应物})ΔH=∑E(生成物)−∑E(反应物)给出物质总能量由键能ΔH=∑E(反应物键)−∑E(生成物键)\\D H = \\sum E(\\text{反应物键}) - \\sum E(\\text{生成物键})Δ"
+    },
+    {
+      "id": "p-2f5c370a952d87",
+      "title": "做题技巧（分步操作）",
+      "level": 4,
+      "order": 8,
+      "file": "points/p-2f5c370a952d87.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "规律与结论速记"
+      ],
+      "excerpt": "做题技巧（分步操作） 技巧 1 · 热化学方程式正误判断：四查 判断一个热化学方程式写得对不对，按顺序查四项，任何一项不过就是错： 一查状态：各物质是否标注 (g)(g)(g)（气）、(l)(l)(l)（液）、(s)(s)(s)（固）、(aq)(aq)(aq)（溶液）。状态不同、焓变不同——HX2O(g)\\ce{H2O(g)}HX2​O(g) 与 HX2O(l)\\ce{H2O(l)}HX2​O(l) 的 ΔH\\D HΔH 并不相等。二查符号：放热 ΔH<0\\D H<0ΔH<0、吸热 ΔH>0\\D H>0ΔH>0，符"
+    },
+    {
+      "id": "p-ef69728dd474e3",
+      "title": "表 1 核心概念速查",
+      "level": 4,
+      "order": 9,
+      "file": "points/p-ef69728dd474e3.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "速查表"
+      ],
+      "excerpt": "表 1 核心概念速查 概念要点反应热 QQQ等温条件下交换的热量，单位 kJ焓变 ΔH\\D HΔH等压条件下的热效应，ΔH=H生−H反\\D H = H_{\\text{生}} - H_{\\text{反}}ΔH=H生​−H反​，单位 kJ⋅mol−1\\kjkJ⋅mol−1键能断开 1 mol 气态物质中 1 mol 化学键所吸收的能量活化能活化分子平均能量与反应物分子平均能量之差燃烧热1 mol 纯物质完全燃烧生成指定产物放出的热量中和热强酸强碱稀溶液生成 1 mol HX2O(l)\\ce{H2O(l)}HX2​O(l"
+    },
+    {
+      "id": "p-44b25ef9c84fb3",
+      "title": "表 2 判据速查",
+      "level": 4,
+      "order": 10,
+      "file": "points/p-44b25ef9c84fb3.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "速查表"
+      ],
+      "excerpt": "表 2 判据速查 判断对象判据吸热 / 放热ΔH>0\\D H>0ΔH>0 吸热，ΔH<0\\D H<0ΔH<0 放热由物质能量E生>E反E_{\\text{生}}>E_{\\text{反}}E生​>E反​ 吸热由键能E反键>E生键E_{\\text{反键}}>E_{\\text{生键}}E反键​>E生键​ 吸热稳定性能量越低越稳定；键能越大越稳定反应条件与吸放热无关"
+    },
+    {
+      "id": "p-e871cbf63ef221",
+      "title": "表 3 公式速查",
+      "level": 4,
+      "order": 11,
+      "file": "points/p-e871cbf63ef221.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "速查表"
+      ],
+      "excerpt": "表 3 公式速查 求 ΔH\\D HΔH公式物质能量ΔH=∑E生−∑E反\\D H = \\sum E_{\\text{生}} - \\sum E_{\\text{反}}ΔH=∑E生​−∑E反​键能ΔH=∑E反键−∑E生键\\D H = \\sum E_{\\text{反键}} - \\sum E_{\\text{生键}}ΔH=∑E反键​−∑E生键​盖斯定律目标式 === 已知式的线性组合，ΔH\\D HΔH 同步换算中和热测定Q=mcΔtQ = mc\\D tQ=mcΔt，ΔH=−mcΔtn(HX2O)\\D H = -\\dfrac{mc\\"
+    },
+    {
+      "id": "p-dc180c2d933f91",
+      "title": "表 4 常见热化学方程式速查（25 ℃、101 kPa）",
+      "level": 4,
+      "order": 12,
+      "file": "points/p-dc180c2d933f91.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "速查表"
+      ],
+      "excerpt": "表 4 常见热化学方程式速查（25 ℃、101 kPa） 反应热化学方程式ΔH\\D HΔH氢气燃烧（生成液态水）HX2(g)+12 OX2(g)=HX2O(l)\\ce{H2(g) + 1/2O2(g) = H2O(l)}HX2​(g)+21​OX2​(g)=HX2​O(l)−285.8 kJ⋅mol−1-285.8\\ \\kj−285.8 kJ⋅mol−1氢气燃烧（生成气态水）HX2(g)+12 OX2(g)=HX2O(g)\\ce{H2(g) + 1/2O2(g) = H2O(g)}HX2​(g)+21​OX2​(g"
+    },
+    {
+      "id": "p-909a6ce8b347da",
+      "title": "表 5 考前 30 秒自查",
+      "level": 4,
+      "order": 13,
+      "file": "points/p-909a6ce8b347da.html",
+      "headingPath": [
+        "01第1章 化学反应的热效应",
+        "速查表"
+      ],
+      "excerpt": "表 5 考前 30 秒自查 [ ] ΔH\\D HΔH 的「−-−」写了吗？单位 kJ⋅mol−1\\kjkJ⋅mol−1 写了吗？[ ] 状态标了吗？（HX2O\\ce{H2O}HX2​O 是 l 还是 g？）[ ] 用键能时，物质都是气态吗？[ ] 盖斯定律组合时，系数和方向都同步改了吗？[ ] 燃烧热是不是 1 mol 可燃物？中和热是不是 1 mol 水？[ ] 题目问的是「放热多少」还是「ΔH\\D HΔH 是多少」？（前者为正，后者为负）"
+    },
+    {
+      "id": "p-6f81b83361b4e3",
+      "title": "2.1 化学反应速率",
+      "level": 4,
+      "order": 14,
+      "file": "points/p-6f81b83361b4e3.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "基础知识"
+      ],
+      "excerpt": "2.1 化学反应速率 定义：用单位时间内浓度的改变量来表示，衡量化学反应进行的快慢。 v=ΔcΔtv = \\frac{\\D c}{\\D t}v=ΔtΔc​ 单位：mol⋅L−1\\molLmol⋅L−1 每秒（mol⋅L−1⋅s−1\\text{mol}\\cdot\\text{L}^{-1}\\cdot\\text{s}^{-1}mol⋅L−1⋅s−1）或每分钟（mol⋅L−1⋅min−1\\text{mol}\\cdot\\text{L}^{-1}\\cdot\\text{min}^{-1}mol⋅L−1⋅min−1）。 三条注意："
+    },
+    {
+      "id": "p-ce21c7de39d4da",
+      "title": "2.2 速率之比等于化学计量数之比",
+      "level": 4,
+      "order": 15,
+      "file": "points/p-ce21c7de39d4da.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "基础知识"
+      ],
+      "excerpt": "2.2 速率之比等于化学计量数之比 对 mA(g)+nB(g)⇌pC(g)+qD(g)m\\ce{A}(g) + n\\ce{B}(g) \\rightleftharpoons p\\ce{C}(g) + q\\ce{D}(g)mA(g)+nB(g)⇌pC(g)+qD(g)： v(A):v(B):v(C):v(D)=m:n:p:qv(\\ce{A}) : v(\\ce{B}) : v(\\ce{C}) : v(\\ce{D}) = m : n : p : qv(A):v(B):v(C):v(D)=m:n:p:q 即 v(A)m=v("
+    },
+    {
+      "id": "p-34e1b35005c9d1",
+      "title": "2.3 三段式",
+      "level": 4,
+      "order": 16,
+      "file": "points/p-34e1b35005c9d1.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "基础知识"
+      ],
+      "excerpt": "2.3 三段式 平衡相关计算的标准工具。以 A(g)+3 B(g)⇌2 C(g)\\ce{A(g) + 3B(g) <=> 2C(g)}A(g)+3B(g)​2C(g) 为例： —ABC起始aaabbb000转化xxx3x3x3x2x2x2x平衡a−xa-xa−xb−3xb-3xb−3x2x2x2x 核心约束：转化量之比必须等于计量数之比。 转化率：α=转化量起始量×100%\\alpha = \\dfrac{\\text{转化量}}{\\text{起始量}} \\times 100\\%α=起始量转化量​×100%。 思考：计"
+    },
+    {
+      "id": "p-fed6dfc67a2d79",
+      "title": "2.4 影响化学反应速率的因素",
+      "level": 4,
+      "order": 17,
+      "file": "points/p-fed6dfc67a2d79.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "基础知识"
+      ],
+      "excerpt": "2.4 影响化学反应速率的因素 ##### 2.4.1 内因（决定性因素） 反应物本身的性质是决定化学反应速率的主要因素。镁、锌、铁与等浓度稀盐酸反应的快慢差异，根源就在于金属活动性的不同。 ##### 2.4.2 温度 结论：其他条件不变时，升高温度，化学反应速率增大；降低温度，速率减小。 微观解释：温度升高 → 分子运动加快 → 活化分子百分数增大 → 有效碰撞次数增多 → 速率增大。 经验规律：温度每升高 10 ∘C10\\ ^\\circ\\text{C}10 ∘C，反应速率一般增大到原来的 2∼42\\sim42"
+    },
+    {
+      "id": "p-a4f7c6a3cfc76a",
+      "title": "2.5 可逆反应与化学平衡",
+      "level": 4,
+      "order": 18,
+      "file": "points/p-a4f7c6a3cfc76a.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "基础知识"
+      ],
+      "excerpt": "2.5 可逆反应与化学平衡 可逆反应：在同一条件下，既能向正反应方向进行，同时又能向逆反应方向进行的反应。 特点：反应不能完全转化为生成物，反应物与生成物同时存在。 极限分析（投 1 mol NX21\\ \\text{mol}\\ \\ce{N2}1 mol NX2​、3 mol HX23\\ \\text{mol}\\ \\ce{H2}3 mol HX2​ 于 NX2+3 HX2⇌2 NHX3\\ce{N2 + 3H2 <=> 2NH3}NX2​+3HX2​​2NHX3​）： 完全向右：n(NHX3)=2 moln(\\ce{NH"
+    },
+    {
+      "id": "p-aedeef19269927",
+      "title": "2.6 化学平衡状态的判定",
+      "level": 4,
+      "order": 19,
+      "file": "points/p-aedeef19269927.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "基础知识"
+      ],
+      "excerpt": "2.6 化学平衡状态的判定 ##### 尺子一：速率相等 必须同时满足方向相反与大小成比例： 方向相反：一个消耗、一个生成；或一个断键、一个成键；大小成比例：把不同物质的速率按计量数换算成同一物质后比较。 对 NX2(g)+3 HX2(g)⇌2 NHX3(g)\\ce{N2(g) + 3H2(g) <=> 2NH3(g)}NX2​(g)+3HX2​(g)​2NHX3​(g)： 表述是否平衡v(正,NX2)=v(逆,NX2)v(\\text{正},\\ce{N2}) = v(\\text{逆},\\ce{N2})v(正,NX2"
+    },
+    {
+      "id": "p-d80279112e0e5f",
+      "title": "2.7 化学平衡的移动与勒夏特列原理",
+      "level": 4,
+      "order": 20,
+      "file": "points/p-d80279112e0e5f.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "基础知识"
+      ],
+      "excerpt": "2.7 化学平衡的移动与勒夏特列原理 化学平衡的移动：当外界条件改变导致正、逆反应速率不再相等时，平衡将发生移动，包括旧平衡的破坏与新平衡的建立。 v(正)>v(逆)v(\\text{正}) > v(\\text{逆})v(正)>v(逆) → 平衡向正反应方向移动；v(正)<v(逆)v(\\text{正}) < v(\\text{逆})v(正)<v(逆) → 平衡向逆反应方向移动；两者同幅度变化仍相等 → 平衡不移动。 勒夏特列原理：如果只改变影响化学平衡的某一个因素（温度、压强、浓度），平衡就会向着能够减弱这种改变的方向"
+    },
+    {
+      "id": "p-80c9d128728618",
+      "title": "2.8 转化率",
+      "level": 4,
+      "order": 21,
+      "file": "points/p-80c9d128728618.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "基础知识"
+      ],
+      "excerpt": "2.8 转化率 平衡转化率=该反应物转化的量该反应物起始的量×100%\\text{平衡转化率} = \\frac{\\text{该反应物转化的量}}{\\text{该反应物起始的量}} \\times 100\\%平衡转化率=该反应物起始的量该反应物转化的量​×100% 规律： 温度或压强改变使平衡向正反应方向移动时，该反应物的转化率必然增大；只增加一种反应物的用量时，该反应物自身的转化率减小，而另一种反应物的转化率增大；对左右气体系数之和相等（Δn(g)=0\\D n(g) = 0Δn(g)=0）的反应，加压或减压不改变转化"
+    },
+    {
+      "id": "p-394f45f677c15e",
+      "title": "2.9 化学平衡图像",
+      "level": 4,
+      "order": 22,
+      "file": "points/p-394f45f677c15e.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "基础知识"
+      ],
+      "excerpt": "2.9 化学平衡图像 ##### 2.9.1 vvv-ttt 图像 判读要领：看 t1t_1t1​ 时刻两速率的突变幅度。 改变条件v(正)v(\\text{正})v(正)v(逆)v(\\text{逆})v(逆)平衡移动升高温度突增突增，更大向逆（放热）方向降低温度突减突减，更大向正（放热）方向增大反应物浓度突增瞬时不变向正反应方向减小生成物浓度瞬时不变突减向正反应方向增大压强突增突增，更大（气体系数大侧）向气体系数减小方向加催化剂突增同幅度突增不移动 区分「浓度」与「温度」的窍门浓度、压强的改变会使速率瞬间突变（有一"
+    },
+    {
+      "id": "p-c8899440c4f154",
+      "title": "2.10 化学平衡常数",
+      "level": 4,
+      "order": 23,
+      "file": "points/p-c8899440c4f154.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "基础知识"
+      ],
+      "excerpt": "2.10 化学平衡常数 定义：在一定温度下，当一个可逆反应达到化学平衡时，生成物浓度幂之积与反应物浓度幂之积的比值是一个常数，称该反应的化学平衡常数，用 KKK 表示。 对 mA(g)+nB(g)⇌pC(g)+qD(g)m\\ce{A}(g) + n\\ce{B}(g) \\rightleftharpoons p\\ce{C}(g) + q\\ce{D}(g)mA(g)+nB(g)⇌pC(g)+qD(g)： K=cp(C)⋅cq(D)cm(A)⋅cn(B)K = \\frac{c^p(\\ce{C})\\cdot c^q(\\ce{"
+    },
+    {
+      "id": "p-5fe2082ddb3f2a",
+      "title": "2.11 反应自发性（拓展）",
+      "level": 4,
+      "order": 24,
+      "file": "points/p-5fe2082ddb3f2a.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "基础知识"
+      ],
+      "excerpt": "2.11 反应自发性（拓展） 自发反应：在一定条件下，无需外界帮助、一经引发就能自动进行的反应。 熵：体系混乱度（或有序度）的量度，符号 SSS，单位 J⋅mol−1⋅K−1\\text{J}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}J⋅mol−1⋅K−1。 同一条件下不同物质的熵值不同；同一种物质：S(气)>S(液)>S(固)S(\\text{气}) > S(\\text{液}) > S(\\text{固})S(气)>S(液)>S(固)；物质的量越大，熵值越大；气体计量数增大的反应通常 "
+    },
+    {
+      "id": "p-51314f2f9ca68d",
+      "title": "做题技巧（分步操作）",
+      "level": 4,
+      "order": 25,
+      "file": "points/p-51314f2f9ca68d.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "规律与结论速记"
+      ],
+      "excerpt": "做题技巧（分步操作） 技巧 1 · 化学平衡移动方向判断：三步 第一步 · 找「变量」：先问「改变条件后，哪个量在过程中会变？」——浓度、压强、温度，还是催化剂。第二步 · 判「变不变」：若改变的是已经相等且不再变化的量（如加催化剂、恒容充惰性气体），平衡不移动；只有让某个「变量」真正改变的，才可能移动。第三步 · 定「方向」：用勒夏特列原理——平衡向「减弱这种改变」的方向移动。升温向吸热方向、加压向气体分子数减小的方向、增大反应物浓度向正反应方向。 注意：催化剂只改变速率、不移动平衡；恒温恒容充惰性气体，各组分浓"
+    },
+    {
+      "id": "p-50ca02dd99c36e",
+      "title": "表 1 速率速查",
+      "level": 4,
+      "order": 26,
+      "file": "points/p-50ca02dd99c36e.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "速查表"
+      ],
+      "excerpt": "表 1 速率速查 项目内容定义式v=Δc/Δtv = \\D c/\\D tv=Δc/Δt（Δc\\D cΔc 取绝对值）单位mol⋅L−1⋅s−1\\molL\\cdot\\text{s}^{-1}mol⋅L−1⋅s−1、mol⋅L−1⋅min−1\\molL\\cdot\\text{min}^{-1}mol⋅L−1⋅min−1速率比v(A):v(B):v(C):v(D)=m:n:p:qv(\\ce{A}):v(\\ce{B}):v(\\ce{C}):v(\\ce{D}) = m:n:p:qv(A):v(B):v(C):v(D)=m:n:"
+    },
+    {
+      "id": "p-7251ad4d3db387",
+      "title": "表 2 影响速率的因素",
+      "level": 4,
+      "order": 27,
+      "file": "points/p-7251ad4d3db387.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "速查表"
+      ],
+      "excerpt": "表 2 影响速率的因素 因素变化方向速率微观原因温度↑↑活化分子百分数增大浓度↑↑活化分子数增多压强压缩体积↑浓度增大催化剂加正催化剂↑降低活化能表面积块 → 粉↑接触面积增大固体用量↑不变表面积未变"
+    },
+    {
+      "id": "p-4b30147f7cefbf",
+      "title": "表 3 平衡移动速查",
+      "level": 4,
+      "order": 28,
+      "file": "points/p-4b30147f7cefbf.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "速查表"
+      ],
+      "excerpt": "表 3 平衡移动速查 改变移动方向KKK 变化升温吸热方向ΔH<0\\D H<0ΔH<0 时减小；ΔH>0\\D H>0ΔH>0 时增大降温放热方向与升温相反加压（压缩）气体系数减小方向不变减压气体系数增大方向不变增大反应物浓度正反应方向不变减小生成物浓度正反应方向不变加催化剂不移动不变加固体反应物不移动不变恒容充无关气体不移动不变恒压充无关气体相当于减压不变"
+    },
+    {
+      "id": "p-096c5f7ff7c47b",
+      "title": "表 4 平衡判定速查",
+      "level": 4,
+      "order": 29,
+      "file": "points/p-096c5f7ff7c47b.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "速查表"
+      ],
+      "excerpt": "表 4 平衡判定速查 类别判据备注速率方向相反 + 大小成比例（换算成同一物质）必须「一正一逆」含量任一物质的 nnn、ccc、质量分数、体积分数不变恒可判断密度 ρ\\rhoρ看 m气m_{\\text{气}}m气​ 是否随反应改变恒容全气体时不适用平均摩尔质量 MMM看 m气m_{\\text{气}}m气​ 与 n气n_{\\text{气}}n气​ 是否都改变Δn(g)=0\\D n(g)=0Δn(g)=0 时不适用压强 ppp看 Δn(g)\\D n(g)Δn(g) 是否为 0恒温恒容、Δn(g)=0\\D n(g)=0Δ"
+    },
+    {
+      "id": "p-c90c2919857432",
+      "title": "表 5 图像速查",
+      "level": 4,
+      "order": 30,
+      "file": "points/p-c90c2919857432.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "速查表"
+      ],
+      "excerpt": "表 5 图像速查 图像类型读图要领vvv-ttt看 t1t_1t1​ 处突变幅度；有突变是浓度/压强，无突变是温度ccc（nnn）-ttt变化量之比 = 计量数之比；斜率即速率含量-ttt先拐先平数值大恒温（恒压）线作等温线判 Δn(g)\\D n(g)Δn(g)，作等压线判 ΔH\\D HΔH速率-温度/压强由两曲线交点与相对位置判 KKK 的变化趋势"
+    },
+    {
+      "id": "p-61ef8aa83f19c9",
+      "title": "表 6 平衡常数速查",
+      "level": 4,
+      "order": 31,
+      "file": "points/p-61ef8aa83f19c9.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "速查表"
+      ],
+      "excerpt": "表 6 平衡常数速查 项目内容表达式K=cp(C)⋅cq(D)cm(A)⋅cn(B)K = \\dfrac{c^p(\\ce{C})\\cdot c^q(\\ce{D})}{c^m(\\ce{A})\\cdot c^n(\\ce{B})}K=cm(A)⋅cn(B)cp(C)⋅cq(D)​固体 / 纯液体以 1 代入，不写入表达式影响因素只受温度影响放热升温KKK 减小吸热升温KKK 增大KKK 的意义KKK 越大，正反应进行越彻底；K>105K>10^5K>105 可认为「完全」QcQ_cQc​ vs KKKQc<KQ_c<KQ"
+    },
+    {
+      "id": "p-00c6ef98b50d9d",
+      "title": "表 7 自发反应判据速查",
+      "level": 4,
+      "order": 32,
+      "file": "points/p-00c6ef98b50d9d.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "速查表"
+      ],
+      "excerpt": "表 7 自发反应判据速查 ΔH\\D HΔHΔS\\D SΔSΔG=ΔH−TΔS\\D G = \\D H - T\\D SΔG=ΔH−TΔS自发性<0< 0<0>0> 0>0恒 <0< 0<0任何温度自发>0> 0>0<0< 0<0恒 >0> 0>0任何温度都不自发<0< 0<0<0< 0<0低温 <0< 0<0低温自发>0> 0>0>0> 0>0高温 <0< 0<0高温自发"
+    },
+    {
+      "id": "p-1efdd141bf224f",
+      "title": "表 8 考前 30 秒自查",
+      "level": 4,
+      "order": 33,
+      "file": "points/p-1efdd141bf224f.html",
+      "headingPath": [
+        "02第2章 化学反应速率与化学平衡",
+        "速查表"
+      ],
+      "excerpt": "表 8 考前 30 秒自查 [ ] 比较速率时，除以计量数了吗？单位统一了吗？[ ] 三段式的转化量按计量数成比例了吗？[ ] 判断平衡用的是「变量」吗？（Δn(g)=0\\D n(g)=0Δn(g)=0 体系别用 MMM、ppp、ρ\\rhoρ）[ ] 速率判平衡时，「方向相反」了吗？[ ] 加压是指「压缩体积」还是「充入气体」？[ ] 加催化剂后，平衡移动了吗？（没有！）[ ] 算 KKK 用的是平衡浓度吗？固体写进去了吗？[ ] 图像里「先拐先平数值大」用上了吗？"
+    },
+    {
+      "id": "p-cbc0ef7413493b",
+      "title": "3.1 电解质与非电解质",
+      "level": 4,
+      "order": 34,
+      "file": "points/p-cbc0ef7413493b.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.1 电解质与非电解质 概念定义电解质在水溶液里或熔融状态下能够导电的化合物非电解质在水溶液里和熔融状态下都不能导电的化合物强电解质在水溶液中能完全电离的电解质弱电解质在水溶液中只有部分电离的电解质 分类速查： 强电解质：六大强酸（HCl\\ce{HCl}HCl、HBr\\ce{HBr}HBr、HI\\ce{HI}HI、HX2SOX4\\ce{H2SO4}HX2​SOX4​、HNOX3\\ce{HNO3}HNOX3​、HClOX4\\ce{HClO4}HClOX4​）、四大强碱（NaOH\\ce{NaOH}NaOH、KOH\\c"
+    },
+    {
+      "id": "p-f4bbe259a0c2b9",
+      "title": "3.2 电离方程式的书写",
+      "level": 4,
+      "order": 35,
+      "file": "points/p-f4bbe259a0c2b9.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.2 电离方程式的书写 物质类型连接符号示例强电解质===（完全电离）NaCl=NaX++ClX−\\ce{NaCl = Na+ + Cl-}NaCl=NaX++ClX−一元弱酸/碱⇌\\rightleftharpoons⇌（部分电离）CHX3COOH⇌CHX3COOX−+HX+\\ce{CH3COOH <=> CH3COO- + H+}CHX3​COOH​CHX3​COOX−+HX+多元弱酸分步电离HX2COX3⇌HX++HCOX3X−\\ce{H2CO3 <=> H+ + HCO3-}HX2​COX3​​HX++HC"
+    },
+    {
+      "id": "p-0fc777c74f05fe",
+      "title": "3.3 弱电解质的电离平衡与电离常数",
+      "level": 4,
+      "order": 36,
+      "file": "points/p-0fc777c74f05fe.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.3 弱电解质的电离平衡与电离常数 电离平衡：一定条件下，弱电解质分子电离成离子的速率与离子结合成分子的速率相等，各微粒浓度不再变化的状态。 以醋酸为例： CHX3COOH⇌CHX3COOX−+HX+\\ce{CH3COOH <=> CH3COO- + H+}CHX3​COOH​CHX3​COOX−+HX+ 电离平衡常数： Ka=c(CHX3COOX−)⋅c(HX+)c(CHX3COOH)K_a = \\frac{c(\\ce{CH3COO-})\\cdot c(\\ce{H+})}{c(\\ce{CH3COOH})}Ka​"
+    },
+    {
+      "id": "p-09307abda5907d",
+      "title": "3.4 影响电离平衡的因素",
+      "level": 4,
+      "order": 37,
+      "file": "points/p-09307abda5907d.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.4 影响电离平衡的因素 以 CHX3COOH⇌CHX3COOX−+HX+\\ce{CH3COOH <=> CH3COO- + H+}CHX3​COOH​CHX3​COOX−+HX+（电离吸热，ΔH>0\\D H>0ΔH>0）为例： 操作平衡移动c(HX+)c(\\ce{H+})c(HX+)n(HX+)n(\\ce{H+})n(HX+)α\\alphaα升高温度正向↑↑↑加水稀释正向↓↑↑加 CHX3COONa\\ce{CH3COONa}CHX3​COONa（同离子）逆向↓↓↓加 NaOH\\ce{NaOH}NaOH（反离子）"
+    },
+    {
+      "id": "p-8dd67cebc7efb8",
+      "title": "3.5 水的电离与离子积常数",
+      "level": 4,
+      "order": 38,
+      "file": "points/p-8dd67cebc7efb8.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.5 水的电离与离子积常数 水是一种极弱的电解质，能发生微弱的自偶电离： HX2O+HX2O⇌HX3OX++OHX−简写为HX2O⇌HX++OHX−\\ce{H2O + H2O <=> H3O+ + OH-}\\quad\\text{简写为}\\quad \\ce{H2O <=> H+ + OH-}HX2​O+HX2​O​HX3​OX++OHX−简写为HX2​O​HX++OHX− 水的离子积常数： Kw=c(HX+)⋅c(OHX−)K_{\\text{w}} = c(\\ce{H+})\\cdot c(\\ce{OH-})Kw​="
+    },
+    {
+      "id": "p-13c65f8bd32f5d",
+      "title": "3.6 溶液的 pH",
+      "level": 4,
+      "order": 39,
+      "file": "points/p-13c65f8bd32f5d.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.6 溶液的 pH pH=−lg⁡c(HX+)pOH=−lg⁡c(OHX−)pH+pOH=pKw\\text{pH} = -\\lg c(\\ce{H+}) \\qquad \\text{pOH} = -\\lg c(\\ce{OH-}) \\qquad \\text{pH} + \\text{pOH} = \\text{p}K_{\\text{w}}pH=−lgc(HX+)pOH=−lgc(OHX−)pH+pOH=pKw​ 25 ∘C25\\ ^\\circ\\text{C}25 ∘C 时 pKw=14\\text{p}K_{\\text{w}"
+    },
+    {
+      "id": "p-bd191594dad9d8",
+      "title": "3.7 强弱电解质的对比",
+      "level": 4,
+      "order": 40,
+      "file": "points/p-bd191594dad9d8.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.7 强弱电解质的对比 （1）稀释曲线 比较对象稀释后 pH 变化等浓度、等体积的 HCl\\ce{HCl}HCl 与 CHX3COOH\\ce{CH3COOH}CHX3​COOH盐酸 pH 变化大（曲线陡）等 pH\\text{pH}pH、等体积的 HCl\\ce{HCl}HCl 与 CHX3COOH\\ce{CH3COOH}CHX3​COOH盐酸 pH 变化大；醋酸稀释后 pH 上升慢 （2）与金属反应 物理量取决于反应速率c(HX+)c(\\ce{H+})c(HX+)（起始氢离子浓度）生成 HX2\\ce{H2}HX2​"
+    },
+    {
+      "id": "p-15ffd8286b3ce6",
+      "title": "3.8 酸碱中和滴定",
+      "level": 4,
+      "order": 41,
+      "file": "points/p-15ffd8286b3ce6.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.8 酸碱中和滴定 原理：c(标)⋅V(标)=c(测)⋅V(测)c(\\text{标})\\cdot V(\\text{标}) = c(\\text{测})\\cdot V(\\text{测})c(标)⋅V(标)=c(测)⋅V(测)（一元酸碱）。 仪器与精度： 仪器用途精度酸式滴定管盛酸、强氧化性溶液（如 KMnOX4\\ce{KMnO4}KMnOX4​）0.01 mL0.01\\ \\text{mL}0.01 mL碱式滴定管盛碱（橡胶管 + 玻璃球）0.01 mL0.01\\ \\text{mL}0.01 mL移液管精确量取一定体积"
+    },
+    {
+      "id": "p-76a0fcacd26031",
+      "title": "3.9 盐类的水解",
+      "level": 4,
+      "order": 42,
+      "file": "points/p-76a0fcacd26031.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.9 盐类的水解 定义：在溶液中，盐电离出来的弱离子跟水电离出来的 HX+\\ce{H+}HX+ 或 OHX−\\ce{OH-}OHX− 结合生成弱电解质的反应。 以 CHX3COONa\\ce{CH3COONa}CHX3​COONa 为例： CHX3COOX−+HX2O⇌CHX3COOH+OHX−\\ce{CH3COO- + H2O <=> CH3COOH + OH-}CHX3​COOX−+HX2​O​CHX3​COOH+OHX− 由于 OHX−\\ce{OH-}OHX− 增多，溶液显碱性。 水解规律： 有弱才水解，无弱"
+    },
+    {
+      "id": "p-323c351ab82806",
+      "title": "3.10 离子浓度的大小比较与三大守恒",
+      "level": 4,
+      "order": 43,
+      "file": "points/p-323c351ab82806.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.10 离子浓度的大小比较与三大守恒 （1）电荷守恒 阳离子所带正电荷总数 === 阴离子所带负电荷总数 等式两侧全部是离子。 CHX3COONa\\ce{CH3COONa}CHX3​COONa 溶液： c(NaX+)+c(HX+)=c(CHX3COOX−)+c(OHX−)c(\\ce{Na+}) + c(\\ce{H+}) = c(\\ce{CH3COO-}) + c(\\ce{OH-})c(NaX+)+c(HX+)=c(CHX3​COOX−)+c(OHX−) （2）物料守恒 特征原子（除 H\\ce{H}H、O\\ce{O"
+    },
+    {
+      "id": "p-b85eebd82e90d3",
+      "title": "3.11 难溶电解质的沉淀溶解平衡",
+      "level": 4,
+      "order": 44,
+      "file": "points/p-b85eebd82e90d3.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.11 难溶电解质的沉淀溶解平衡 沉淀溶解平衡：难溶电解质在饱和溶液中，溶解速率等于沉淀速率的动态平衡。 AgCl(s)⇌AgX+(aq)+ClX−(aq)\\ce{AgCl(s) <=> Ag+(aq) + Cl-(aq)}AgCl(s)​AgX+(aq)+ClX−(aq) 三个前提① 只有饱和溶液才存在溶解平衡（任何饱和溶液都存在，不只是难溶物）； ② 难溶 ≠ 不溶，绝对不溶的物质不存在； ③ 达到沉淀溶解平衡的溶液一定是饱和溶液。 溶度积常数：对 MXmAXn(s)⇌m MXn+(aq)+n AXm−(aq"
+    },
+    {
+      "id": "p-3f34d93c4394bc",
+      "title": "3.12 沉淀反应的应用",
+      "level": 4,
+      "order": 45,
+      "file": "points/p-3f34d93c4394bc.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.12 沉淀反应的应用 （1）沉淀的生成 调节 pH 法：加入碱或氧化物，使杂质离子生成氢氧化物沉淀；沉淀剂法：加入 SX2−\\ce{S^2-}SX2−、COX3X2−\\ce{CO3^2-}COX3​X2−、HX2S\\ce{H2S}HX2​S 等，使金属离子生成更难溶的硫化物或碳酸盐。 沉淀完全的判据：c(离子)<1×10−5 mol⋅L−1c(\\text{离子}) < 1\\times10^{-5}\\ \\molLc(离子)<1×10−5 mol⋅L−1 时视为沉淀完全。 沉淀的先后顺序： 同类型、同浓度时，Ksp"
+    },
+    {
+      "id": "p-77e3db2d2e237c",
+      "title": "3.13 专题：滴定曲线与酸碱分布曲线",
+      "level": 4,
+      "order": 46,
+      "file": "points/p-77e3db2d2e237c.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "基础知识"
+      ],
+      "excerpt": "3.13 专题：滴定曲线与酸碱分布曲线 本专题按「知识点」组织：每个知识点把 讲解 · 曲线图 · 课堂笔记 · 结论 放在一起，便于对照理解。 整理自高二秋季第 8、9 讲（滴定曲线 / 分布曲线）。 ##### 知识点 1 滴定曲线的四个关键点 以 0.1000 mol⋅L−10.1000\\ \\text{mol}\\cdot\\text{L}^{-1}0.1000 mol⋅L−1 NaOH\\ce{NaOH}NaOH 滴定 20.00 mL20.00\\ \\text{mL}20.00 mL 0.1000 mol⋅L−1"
+    },
+    {
+      "id": "p-c976a21a77bd7d",
+      "title": "做题技巧（分步操作）",
+      "level": 4,
+      "order": 47,
+      "file": "points/p-c976a21a77bd7d.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "规律与结论速记"
+      ],
+      "excerpt": "做题技巧（分步操作） 技巧 1 · 溶液 pH 计算：三步 第一步 · 判强弱：先看溶质是强酸/强碱（完全电离）还是弱酸/弱碱（部分电离），决定 c(HX+)c(\\ce{H+})c(HX+) 是「直接算」还是「用 KaK_aKa​ 近似」。第二步 · 算 c(HX+)c(\\ce{H+})c(HX+)：强酸直接取浓度；弱酸用 c(HX+)≈Ka⋅cc(\\ce{H+})\\approx\\sqrt{K_a\\cdot c}c(HX+)≈Ka​⋅c​；碱先算 c(OHX−)c(\\ce{OH-})c(OHX−)，再取 Kw/c("
+    },
+    {
+      "id": "p-5338a21ee46e48",
+      "title": "表 1 四类平衡对照表",
+      "level": 4,
+      "order": 48,
+      "file": "points/p-5338a21ee46e48.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "速查表"
+      ],
+      "excerpt": "表 1 四类平衡对照表 平衡平衡式常数表达式影响因素电离平衡HA⇌HX++AX−\\ce{HA <=> H+ + A-}HA​HX++AX−Ka=c(HX+)c(AX−)c(HA)K_a = \\dfrac{c(\\ce{H+})c(\\ce{A-})}{c(\\ce{HA})}Ka​=c(HA)c(HX+)c(AX−)​温度水的电离HX2O⇌HX++OHX−\\ce{H2O <=> H+ + OH-}HX2​O​HX++OHX−Kw=c(HX+)c(OHX−)K_{\\text{w}} = c(\\ce{H+})c(\\ce{OH"
+    },
+    {
+      "id": "p-a79f3ec5f85788",
+      "title": "表 2 pH 与酸碱性速查（25 ℃）",
+      "level": 4,
+      "order": 49,
+      "file": "points/p-a79f3ec5f85788.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "速查表"
+      ],
+      "excerpt": "表 2 pH 与酸碱性速查（25 ℃） c(HX+)c(\\ce{H+})c(HX+)pH酸碱性10−110^{-1}10−11强酸性10−310^{-3}10−33酸性10−710^{-7}10−77中性10−1110^{-11}10−1111碱性10−1310^{-13}10−1313强碱性"
+    },
+    {
+      "id": "p-db19e661756921",
+      "title": "表 3 稀释与混合速查",
+      "level": 4,
+      "order": 50,
+      "file": "points/p-db19e661756921.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "速查表"
+      ],
+      "excerpt": "表 3 稀释与混合速查 操作结果强酸 pH = aaa，稀释 10n10^n10n 倍pH = a+na+na+n强碱 pH = bbb，稀释 10n10^n10n 倍pH = b−nb-nb−n弱酸（碱）稀释变化慢，a<pH<a+na < \\text{pH} < a+na<pH<a+n无限稀释pH 趋近 7pH酸+pH碱=14\\text{pH}_{\\text{酸}} + \\text{pH}_{\\text{碱}} = 14pH酸​+pH碱​=14，等体积pH = 7pH酸+pH碱>14\\text{pH}_{\\tex"
+    },
+    {
+      "id": "p-7aa0b081cc4a83",
+      "title": "表 4 指示剂速查",
+      "level": 4,
+      "order": 51,
+      "file": "points/p-7aa0b081cc4a83.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "速查表"
+      ],
+      "excerpt": "表 4 指示剂速查 指示剂变色范围颜色变化适用场合甲基橙3.1 ~ 4.4红 → 橙 → 黄强酸滴弱碱；强酸强碱酚酞8.2 ~ 10.0无色 → 粉红 → 红强碱滴弱酸；强酸强碱石蕊5.0 ~ 8.0红 → 紫 → 蓝不常用"
+    },
+    {
+      "id": "p-5407849db7ed25",
+      "title": "表 5 水解规律速查",
+      "level": 4,
+      "order": 52,
+      "file": "points/p-5407849db7ed25.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "速查表"
+      ],
+      "excerpt": "表 5 水解规律速查 盐的类型水解离子溶液强酸强碱盐不水解中性强酸弱碱盐弱碱阳离子酸性弱酸强碱盐弱酸阴离子碱性弱酸弱碱盐两种离子看强弱弱酸酸式盐水解 > 电离 → 碱性NaHCOX3\\ce{NaHCO3}NaHCOX3​电离 > 水解 → 酸性NaHSOX3\\ce{NaHSO3}NaHSOX3​"
+    },
+    {
+      "id": "p-6c9ae855ebf122",
+      "title": "表 6 三大守恒速查",
+      "level": 4,
+      "order": 53,
+      "file": "points/p-6c9ae855ebf122.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "速查表"
+      ],
+      "excerpt": "表 6 三大守恒速查 守恒等式特征NaX2COX3\\ce{Na2CO3}NaX2​COX3​ 溶液中的形式电荷守恒全是离子c(NaX+)+c(HX+)=2c(COX3X2−)+c(HCOX3X−)+c(OHX−)c(\\ce{Na+}) + c(\\ce{H+}) = 2c(\\ce{CO3^2-}) + c(\\ce{HCO3-}) + c(\\ce{OH-})c(NaX+)+c(HX+)=2c(COX3​X2−)+c(HCOX3​X−)+c(OHX−)物料守恒酸根各形态之和c(NaX+)=2[c(COX3X2−)+c(H"
+    },
+    {
+      "id": "p-9c03ac98b4bab8",
+      "title": "表 7 常用弱酸电离常数（25 ℃）",
+      "level": 4,
+      "order": 54,
+      "file": "points/p-9c03ac98b4bab8.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "速查表"
+      ],
+      "excerpt": "表 7 常用弱酸电离常数（25 ℃） 弱酸KaK_aKa​酸性强弱HX2CX2OX4\\ce{H2C2O4}HX2​CX2​OX4​Ka1=5.9×10−2K_{a1} = 5.9\\times10^{-2}Ka1​=5.9×10−2最强HX2SOX3\\ce{H2SO3}HX2​SOX3​Ka1=1.3×10−2K_{a1} = 1.3\\times10^{-2}Ka1​=1.3×10−2较强HF\\ce{HF}HF3.6×10−43.6\\times10^{-4}3.6×10−4中强HCOOH\\ce{HCOOH}HCOOH"
+    },
+    {
+      "id": "p-2ab3986b3cf519",
+      "title": "表 8 常用 KspK_{\\text{sp}}Ksp​（25 ℃）",
+      "level": 4,
+      "order": 55,
+      "file": "points/p-2ab3986b3cf519.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "速查表"
+      ],
+      "excerpt": "表 8 常用 KspK_{\\text{sp}}Ksp​（25 ℃） 难溶物KspK_{\\text{sp}}Ksp​类型AgCl\\ce{AgCl}AgCl1.8×10−101.8\\times10^{-10}1.8×10−10AB\\ce{AB}ABAgBr\\ce{AgBr}AgBr5.4×10−135.4\\times10^{-13}5.4×10−13AB\\ce{AB}ABAgI\\ce{AgI}AgI8.5×10−178.5\\times10^{-17}8.5×10−17AB\\ce{AB}ABAgX2S\\ce{Ag2S}A"
+    },
+    {
+      "id": "p-a8cc708ab56828",
+      "title": "表 9 考前 30 秒自查",
+      "level": 4,
+      "order": 56,
+      "file": "points/p-a8cc708ab56828.html",
+      "headingPath": [
+        "03第3章 水溶液中的离子反应与平衡",
+        "速查表"
+      ],
+      "excerpt": "表 9 考前 30 秒自查 [ ] 电离方程式用的是 === 还是 ⇌\\rightleftharpoons⇌？多元的写全了吗？[ ] 所有常数都只与温度有关，我改浓度时改对常数了吗？（没有！）[ ] 水电离的 c(HX+)c(\\ce{H+})c(HX+)：是酸、碱还是盐？[ ] pH=7\\text{pH} = 7pH=7 在题目给的温度下还表示中性吗？[ ] 滴定误差分析，我只盯 V(标)V(\\text{标})V(标) 了吗？[ ] 误差分析中「锥形瓶加蒸馏水」不产生误差，记住了吗？[ ] 水解方程式：用 ⇌\\ri"
+    },
+    {
+      "id": "p-7636bc0d2726fb",
+      "title": "4.1 原电池的工作原理",
+      "level": 4,
+      "order": 57,
+      "file": "points/p-7636bc0d2726fb.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "基础知识"
+      ],
+      "excerpt": "4.1 原电池的工作原理 原电池：把化学能转化为电能的装置。 本质：一个能自发进行的氧化还原反应，通过电极把电子转移的路径从「直接接触」改为「经导线」。 以铜锌原电池（Zn\\ce{Zn}Zn | CuSOX4\\ce{CuSO4}CuSOX4​ | Cu\\ce{Cu}Cu）为例： 项目负极（Zn\\ce{Zn}Zn）正极（Cu\\ce{Cu}Cu）电极反应Zn−2 eX−=ZnX2+\\ce{Zn - 2e- = Zn^2+}Zn−2eX−=ZnX2+CuX2++2 eX−=Cu\\ce{Cu^2+ + 2e- = Cu}C"
+    },
+    {
+      "id": "p-312d4deedbebe5",
+      "title": "4.2 双液原电池与盐桥",
+      "level": 4,
+      "order": 58,
+      "file": "points/p-312d4deedbebe5.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "基础知识"
+      ],
+      "excerpt": "4.2 双液原电池与盐桥 单液原电池的缺点：锌片与 CuX2+\\ce{Cu^2+}CuX2+ 直接接触，会发生置换反应（Zn+CuX2+=ZnX2++Cu\\ce{Zn + Cu^2+ = Zn^2+ + Cu}Zn+CuX2+=ZnX2++Cu），这部分电子转移不经导线，造成电流损耗、电流不稳定。 解决办法：把两个半电池分开，用盐桥连接。 盐桥的作用： 连通内电路，形成闭合回路；使溶液保持电中性——KX+\\ce{K+}KX+ 移向正极区，ClX−\\ce{Cl-}ClX− 移向负极区，中和各自的电荷积累。 常用盐桥电"
+    },
+    {
+      "id": "p-1da7bcf80b1f94",
+      "title": "4.3 构成条件与正负极判断",
+      "level": 4,
+      "order": 59,
+      "file": "points/p-1da7bcf80b1f94.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "基础知识"
+      ],
+      "excerpt": "4.3 构成条件与正负极判断 构成条件（缺一不可）： 一个能自发进行的氧化还原反应；两个活动性不同的电极（金属或石墨）；电解质溶液（或熔融电解质）；形成闭合回路。 正负极判断的五条依据： 依据负极正极电极材料较活泼金属较不活泼金属 / 非金属电极反应失电子、氧化反应得电子、还原反应电子流向电子流出电子流入离子流向阴离子移向阳离子移向电极质量一般减轻一般增重 判断策略： 两电极都能与电解质反应时，较活泼的作负极；只有一个电极能与电解质反应时，能反应的作负极；电极表面有气泡产生的一极通常是正极（HX2\\ce{H2}HX"
+    },
+    {
+      "id": "p-c52db24e810362",
+      "title": "4.4 电极反应式的书写",
+      "level": 4,
+      "order": 60,
+      "file": "points/p-c52db24e810362.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "基础知识"
+      ],
+      "excerpt": "4.4 电极反应式的书写 三步法： 得失电子写产物：负极写氧化产物，正极写还原产物；电荷守恒：按溶液酸碱性补 HX+\\ce{H+}HX+（酸性）或 OHX−\\ce{OH-}OHX−（碱性），使两侧电荷总数相等；原子守恒：补水使 H\\ce{H}H、O\\ce{O}O 原子守恒。 不同介质下的产物形式（常考）： 介质OX2\\ce{O2}OX2​ 得电子后HX2\\ce{H2}HX2​ 失电子后含 C\\ce{C}C 燃料的产物酸性溶液HX2O\\ce{H2O}HX2​OHX+\\ce{H+}HX+COX2\\ce{CO2}COX2"
+    },
+    {
+      "id": "p-e139e50633fa42",
+      "title": "4.5 化学电源",
+      "level": 4,
+      "order": 61,
+      "file": "points/p-e139e50633fa42.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "基础知识"
+      ],
+      "excerpt": "4.5 化学电源 （1）一次电池（不可充电） 电池负极正极电解质锌锰干电池Zn\\ce{Zn}ZnMnOX2\\ce{MnO2}MnOX2​NHX4Cl\\ce{NH4Cl}NHX4​Cl / ZnClX2\\ce{ZnCl2}ZnClX2​碱性锌锰电池Zn\\ce{Zn}ZnMnOX2\\ce{MnO2}MnOX2​KOH\\ce{KOH}KOH银锌纽扣电池Zn\\ce{Zn}ZnAgX2O\\ce{Ag2O}AgX2​OKOH\\ce{KOH}KOH （2）二次电池（可充电） 电池负极正极电解质铅蓄电池Pb\\ce{Pb}PbPbO"
+    },
+    {
+      "id": "p-0663d3710a6ae4",
+      "title": "4.6 电解池的工作原理",
+      "level": 4,
+      "order": 62,
+      "file": "points/p-0663d3710a6ae4.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "基础知识"
+      ],
+      "excerpt": "4.6 电解池的工作原理 电解池：把电能转化为化学能的装置，需要外加直流电源。 构成条件： 外加直流电源；两个电极；电解质溶液（或熔融电解质），形成闭合回路。 电极名称与反应： 项目阳极阴极连接电源正极电源负极离子移动阴离子移向阳离子移向电极反应失电子、氧化反应得电子、还原反应电子流向阳极 →\\rightarrow→ 电源正极电源负极 →\\rightarrow→ 阴极 口诀：阳离子→阴极，阴离子→阳极（阴阳相吸）。 易错：原电池与电解池的「极」别搞反原电池电解池氧化反应负极阳极还原反应正极阴极 记忆：原电池「负氧正"
+    },
+    {
+      "id": "p-5d7d9399a6f57d",
+      "title": "4.7 离子放电顺序与电解产物",
+      "level": 4,
+      "order": 63,
+      "file": "points/p-5d7d9399a6f57d.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "基础知识"
+      ],
+      "excerpt": "4.7 离子放电顺序与电解产物 （1）阳极产物的判断——先看电极材料 活性电极（Cu\\ce{Cu}Cu、Ag\\ce{Ag}Ag、Fe\\ce{Fe}Fe 等）：电极本身失电子溶解，溶液中离子不放电；惰性电极（Pt\\ce{Pt}Pt、Au\\ce{Au}Au、石墨）：溶液中阴离子放电。 阴离子放电顺序（还原性强的先放电）： 活性电极>SX2−>SOX3X2−>IX−>BrX−>ClX−>OHX−>含氧酸根 (SOX4X2−,NOX3X−)\\text{活性电极} > \\ce{S^2-} > \\ce{SO3^2-} > \\c"
+    },
+    {
+      "id": "p-2c3ba1d11e7e7b",
+      "title": "4.8 电解类型与溶液复原",
+      "level": 4,
+      "order": 64,
+      "file": "points/p-2c3ba1d11e7e7b.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "基础知识"
+      ],
+      "excerpt": "4.8 电解类型与溶液复原 类型实例电解对象溶液 pH复原加入的物质电解水型HX2SOX4\\ce{H2SO4}HX2​SOX4​、NaOH\\ce{NaOH}NaOH、NaX2SOX4\\ce{Na2SO4}NaX2​SOX4​水酸↓、碱↑、盐不变HX2O\\ce{H2O}HX2​O电解电解质型HCl\\ce{HCl}HCl、CuClX2\\ce{CuCl2}CuClX2​溶质本身酸↑、碱↑溶质本身放氢生碱型NaCl\\ce{NaCl}NaCl、KCl\\ce{KCl}KCl溶质 + 水pH 显著升高HCl\\ce{HCl}HCl"
+    },
+    {
+      "id": "p-44c4de0e4ad189",
+      "title": "4.9 电解池的工业应用",
+      "level": 4,
+      "order": 65,
+      "file": "points/p-44c4de0e4ad189.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "基础知识"
+      ],
+      "excerpt": "4.9 电解池的工业应用 （1）电冶金 活泼金属（K\\ce{K}K、Ca\\ce{Ca}Ca、Na\\ce{Na}Na、Mg\\ce{Mg}Mg、Al\\ce{Al}Al）不能用水溶液电解，必须电解熔融盐或氧化物： 金属原料Na\\ce{Na}Na电解熔融 NaCl\\ce{NaCl}NaClMg\\ce{Mg}Mg电解熔融 MgClX2\\ce{MgCl2}MgClX2​Al\\ce{Al}Al电解熔融 AlX2OX3\\ce{Al2O3}AlX2​OX3​（加冰晶石助熔） 易错：为什么 Al 要电解 Al2O3 而不是 AlCl3"
+    },
+    {
+      "id": "p-9cb91e88f25368",
+      "title": "4.10 金属的腐蚀与防护",
+      "level": 4,
+      "order": 66,
+      "file": "points/p-9cb91e88f25368.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "基础知识"
+      ],
+      "excerpt": "4.10 金属的腐蚀与防护 腐蚀的本质：金属原子失去电子变成金属阳离子。 M−neX−=MXn+\\ce{M - ne- = M^n+}M−neX−=MXn+ 腐蚀的分类： 类型机理特点化学腐蚀金属直接与氧化性试剂发生电子转移无电流产生电化学腐蚀不纯金属与电解质溶液接触形成原电池有微弱电流，更普遍 钢铁的两种电化学腐蚀： 类型电解质环境负极反应正极反应析氢腐蚀酸性较强Fe−2 eX−=FeX2+\\ce{Fe - 2e- = Fe^2+}Fe−2eX−=FeX2+2 HX++2 eX−=HX2↑\\ce{2H+ + 2e"
+    },
+    {
+      "id": "p-f1cf0166979230",
+      "title": "做题技巧（分步操作）",
+      "level": 4,
+      "order": 67,
+      "file": "points/p-f1cf0166979230.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "规律与结论速记"
+      ],
+      "excerpt": "做题技巧（分步操作） 技巧 1 · 如何判断双液原电池（盐桥电池）能否成立：四步 第一步 · 看能否自发氧化还原：两电极分别接触的溶液之间，是否存在一个能自发进行的氧化还原反应（一极被氧化、一极被还原）。无自发反应 → 不成立。第二步 · 看电极是否「两样」：两电极材料不同（如 Zn\\ce{Zn}Zn / Cu\\ce{Cu}Cu），或材料相同但分别通入不同反应物（如燃料电池两极气体）。两极完全相同 → 不成立。第三步 · 看回路是否闭合：外电路用导线连通两电极；内电路必须由盐桥（或离子交换膜）把两杯溶液连通，靠盐桥"
+    },
+    {
+      "id": "p-c5a78a89447fae",
+      "title": "表 1 原电池与电解池对照",
+      "level": 4,
+      "order": 68,
+      "file": "points/p-c5a78a89447fae.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "速查表"
+      ],
+      "excerpt": "表 1 原电池与电解池对照 项目原电池电解池能量转化化学能 →\\rightarrow→ 电能电能 →\\rightarrow→ 化学能氧化反应极负极阳极还原反应极正极阴极电极连接无电源阳极接正极，阴极接负极电子流向负极 →\\rightarrow→ 正极阳极 →\\rightarrow→ 电源正极；电源负极 →\\rightarrow→ 阴极阳离子移向正极阴极阴离子移向负极阳极溶液 pH 变化视反应而定视电解类型而定"
+    },
+    {
+      "id": "p-d8aa7ef8dcb086",
+      "title": "表 2 放电顺序速查",
+      "level": 4,
+      "order": 69,
+      "file": "points/p-d8aa7ef8dcb086.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "速查表"
+      ],
+      "excerpt": "表 2 放电顺序速查 极顺序阳极（活性电极）电极本身先溶解阳极（惰性电极）SX2−>IX−>BrX−>ClX−>OHX−>SOX4X2−\\ce{S^2-} > \\ce{I-} > \\ce{Br-} > \\ce{Cl-} > \\ce{OH-} > \\ce{SO4^2-}SX2−>IX−>BrX−>ClX−>OHX−>SOX4​X2−、NOX3X−\\ce{NO3-}NOX3​X−阴极AgX+>HgX2+>FeX3+>CuX2+>HX+(酸)>ZnX2+>HX+(水)>NaX+\\ce{Ag+} > \\ce{Hg^2+} "
+    },
+    {
+      "id": "p-d247d4287d6252",
+      "title": "表 3 常见电解实例",
+      "level": 4,
+      "order": 70,
+      "file": "points/p-d247d4287d6252.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "速查表"
+      ],
+      "excerpt": "表 3 常见电解实例 溶液阳极产物阴极产物类型复原HCl\\ce{HCl}HClClX2\\ce{Cl2}ClX2​HX2\\ce{H2}HX2​电解电解质HCl\\ce{HCl}HClCuClX2\\ce{CuCl2}CuClX2​ClX2\\ce{Cl2}ClX2​Cu\\ce{Cu}Cu电解电解质CuClX2\\ce{CuCl2}CuClX2​NaCl\\ce{NaCl}NaClClX2\\ce{Cl2}ClX2​HX2\\ce{H2}HX2​ + NaOH\\ce{NaOH}NaOH放氢生碱HCl\\ce{HCl}HClCuSOX4"
+    },
+    {
+      "id": "p-9d6540b7d6914e",
+      "title": "表 4 化学电源速查",
+      "level": 4,
+      "order": 71,
+      "file": "points/p-9d6540b7d6914e.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "速查表"
+      ],
+      "excerpt": "表 4 化学电源速查 电池负极正极电解质锌锰干电池Zn\\ce{Zn}ZnMnOX2\\ce{MnO2}MnOX2​NHX4Cl\\ce{NH4Cl}NHX4​Cl碱性锌锰电池Zn\\ce{Zn}ZnMnOX2\\ce{MnO2}MnOX2​KOH\\ce{KOH}KOH银锌纽扣电池Zn\\ce{Zn}ZnAgX2O\\ce{Ag2O}AgX2​OKOH\\ce{KOH}KOH铅蓄电池Pb\\ce{Pb}PbPbOX2\\ce{PbO2}PbOX2​HX2SOX4\\ce{H2SO4}HX2​SOX4​氢镍电池HX2\\ce{H2}HX2​"
+    },
+    {
+      "id": "p-60af2c84359715",
+      "title": "表 5 燃料电池电极反应速查",
+      "level": 4,
+      "order": 72,
+      "file": "points/p-60af2c84359715.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "速查表"
+      ],
+      "excerpt": "表 5 燃料电池电极反应速查 介质正极反应HX2\\ce{H2}HX2​ 负极反应酸性OX2+4 eX−+4 HX+=2 HX2O\\ce{O2 + 4e- + 4H+ = 2H2O}OX2​+4eX−+4HX+=2HX2​OHX2−2 eX−=2 HX+\\ce{H2 - 2e- = 2H+}HX2​−2eX−=2HX+碱性OX2+4 eX−+2 HX2O=4 OHX−\\ce{O2 + 4e- + 2H2O = 4OH-}OX2​+4eX−+2HX2​O=4OHX−HX2−2 eX−+2 OHX−=2 HX2O\\ce{"
+    },
+    {
+      "id": "p-2468cb9cb9a73e",
+      "title": "表 6 金属腐蚀速查",
+      "level": 4,
+      "order": 73,
+      "file": "points/p-2468cb9cb9a73e.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "速查表"
+      ],
+      "excerpt": "表 6 金属腐蚀速查 条件铁的角色腐蚀速率电解池阳极阳极最快与不活泼金属相连（原电池）负极较快单独放置在潮湿空气中—中等与活泼金属相连（原电池）正极慢（被保护）电解池阴极阴极几乎不腐蚀 腐蚀类型： 类型环境正极反应析氢腐蚀酸性较强2 HX++2 eX−=HX2↑\\ce{2H+ + 2e- = H2 ^}2HX++2eX−=HX2​↑吸氧腐蚀中性或弱酸性OX2+4 eX−+2 HX2O=4 OHX−\\ce{O2 + 4e- + 2H2O = 4OH-}OX2​+4eX−+2HX2​O=4OHX−"
+    },
+    {
+      "id": "p-d9e4d6d5bc52a1",
+      "title": "表 7 考前 30 秒自查",
+      "level": 4,
+      "order": 74,
+      "file": "points/p-d9e4d6d5bc52a1.html",
+      "headingPath": [
+        "04第4章 化学反应与电能",
+        "速查表"
+      ],
+      "excerpt": "表 7 考前 30 秒自查 [ ] 有外加电源吗？（有 →\\rightarrow→ 电解池，无 →\\rightarrow→ 原电池）[ ] 氧化反应在哪一极？（原电池是负极，电解池是阳极）[ ] 电子流向与电流方向写反了吗？（它们相反）[ ] 电极反应式补 HX+\\ce{H+}HX+/OHX−\\ce{OH-}OHX− 了吗？碱性下碳的产物写对了吗？[ ] 阳极看电极材料了吗？（活性电极优先溶解）[ ] 阴极放电顺序与电极材料无关，记住了吗？[ ] 电解后复原加的物质对吗？（出 Cu\\ce{Cu}Cu 与 OX2\\c"
+    }
+  ]
+}

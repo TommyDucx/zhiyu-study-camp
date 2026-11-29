@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>05关于「大招」是怎么找出来的（技术说明）</title>
+<link rel="stylesheet" href="../styles/d-e6d800a541.css">
+</head>
+<body>
+<main class="zy-point">
+<h2 id="s5"><em>05</em>关于「大招」是怎么找出来的（技术说明）</h2>
+<p>原始笔记是<strong>图片型 PDF</strong>（无文字层），而且「大招」二字是<strong>手写</strong>的红字，不是印刷体。 直接整页 OCR 会把它稳定认成「大好 / 大船」——<strong>根本搜不到</strong>。</p>
+<p>最终方案是三步：</p>
+<ol><li><strong>抽红笔层</strong>：按颜色分离出红笔笔迹（须排除模板自带的浅桃色装饰），得到干净的手写层；</li><li><strong>切块放大</strong>：把红笔笔迹按行 / 列投影切成小矩形块，裁出来<strong>放大 2 倍</strong>再送 OCR —— 局部放大后才能读出「大招」；</li><li><strong>关键词筛选 ＋ 逐页目视核对</strong>：从 3017 个红笔块里筛出含「大招 / 秒杀 / 口诀 / 万能 / 通法 / 模板」的块，再回到所在整页人工确认。</li></ol>
+<p>脚本：<code>物理_work/scan_dazhao.py</code>（检测＋OCR）、<code>render_dazhao_pages.py</code>（渲染选定页）。</p>
+<blockquote><p>⚠️ 手写体识别有极限，标记为【大招】的是原笔记中<strong>明确写出「大招」二字</strong>的页， 【技巧】是红笔成体系标注的方法。若发现遗漏，可按页码补充。</p></blockquote>
+
+</main>
+</body>
+</html>

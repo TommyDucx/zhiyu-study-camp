@@ -1,0 +1,49 @@
+{
+  "id": "d-32b5c948c4",
+  "source": "数学/直线与圆/示意图总览.html",
+  "fileName": "示意图总览.html",
+  "title": "示意图总览",
+  "pageTitle": "直线与圆 · 示意图总览",
+  "subject": "数学",
+  "folderPath": "直线与圆",
+  "sourceModified": 1792896597625.6885,
+  "css": "styles/d-32b5c948c4.css",
+  "points": [
+    {
+      "id": "p-5972207e8ee060",
+      "title": "一、基础知识（3 张）",
+      "level": 2,
+      "order": 0,
+      "file": "points/p-5972207e8ee060.html",
+      "headingPath": [],
+      "excerpt": "一、基础知识（3 张） xyαΔy = 1.5Δx = 3lk = tanα = Δy / Δx = 1.5 / 3 = 0.5直线的倾斜角与斜率 xOOOld > r 无公共点ld = r 一个公共点ld < r 两个公共点判断方法：几何法比较 d 与 r；代数法判断联立方程的判别式 Δ直线与圆的位置关系（三种） xyC(a, b)rP(x, y)(x − a)² + (y − b)² = r²一般式：x² + y² + Dx + Ey + F = 0（D² + E² − 4F > 0）圆的标准方程"
+    },
+    {
+      "id": "p-a4cd86efffe6de",
+      "title": "二、二级结论（13 条）（12 张）",
+      "level": 2,
+      "order": 1,
+      "file": "points/p-a4cd86efffe6de.html",
+      "headingPath": [],
+      "excerpt": "二、二级结论（13 条）（12 张） xyP(x₀, y₀)QABdd = |Ax₀ + By₀ + C| / √(A² + B²)结论1 · 点到直线的距离公式 xyABdl₁: 3x + 4y − 6 = 0l₂: 3x + 4y + 4 = 0d = |C₁ − C₂| / √(A² + B²) = |−6 − 4| / 5 = 2结论2 · 两条平行线间的距离公式 xyPl₁l₂l过 l₁、l₂ 交点的直线系：A₁x + B₁y + C₁ + λ(A₂x + B₂y + C₂) = 0结论3 · 过两直线交"
+    },
+    {
+      "id": "p-410b910672d129",
+      "title": "三、经典题型与解题方法（14 类）（8 张）",
+      "level": 2,
+      "order": 2,
+      "file": "points/p-410b910672d129.html",
+      "headingPath": [],
+      "excerpt": "三、经典题型与解题方法（14 类）（8 张） PQM(1) 点关于点对称M 是 PQ 中点PP′l(2) 点关于直线对称PP′ ⊥ l 且中点在 l 上Mll′(3) 直线关于点对称l′ ∥ l，且对称中心到两线距离相等ll₁l₂(4) 直线关于直线对称对称轴与两直线的夹角相等题型五 · 对称问题（四种类型） P(x₀, y₀)过定点的直线系y − y₀ = k(x − x₀)（k 变化）或 A₁x+B₁y+C₁+λ(A₂x+B₂y+C₂)=0k 相同平行直线系y = kx + b（b 变化，斜率 k 不变）或 A"
+    },
+    {
+      "id": "p-b0e7cc97ebc980",
+      "title": "四、强基竞赛专题（11 个）（6 张）",
+      "level": 2,
+      "order": 3,
+      "file": "points/p-b0e7cc97ebc980.html",
+      "headingPath": [],
+      "excerpt": "四、强基竞赛专题（11 个）（6 张） xyPl₁ (k₁ = 0.30)l₂ (k₂ = −0.50)θ180° − θ到角（l₁ 逆时针转到 l₂）：tan θ = (k₂ − k₁) / (1 + k₁k₂)夹角（取锐角或直角）：tan α = |(k₂ − k₁) / (1 + k₁k₂)|；k₁k₂ = −1 时 α = 90°专题2 · 到角公式与夹角公式 xy根心C₁C₂C₃根轴圆幂 Pow(P) = |PC|² − r²；根轴 = 到两圆幂相等的点的轨迹（垂直于连心线）根心定理：三个圆两两的根轴交于"
+    }
+  ]
+}

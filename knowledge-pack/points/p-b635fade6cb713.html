@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>（拓展）极线化归：把“过定点”变成“点在定线上” ★</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### （拓展）极线化归：把“过定点”变成“点在定线上” ★
+
+> **什么时候用：** 标准通法算到一半发现“四点两线”极繁时——尤其是题目结构像“完全四边形”的时候。
+
+**题目：** 过点 $P(4, 0)$ 作椭圆 $\dfrac{x^2}{9} + \dfrac{y^2}{4} = 1$ 的两条割线，分别交椭圆于 $A$、$B$ 与 $C$、$D$。设 $AC$ 与 $BD$ 交于点 $Q$，证明：$Q$ 在定直线上运动。
+
+**通法思路：** 设两条割线的斜率 $k_1$、$k_2$，联立求出四个点坐标，写出 $AC$、$BD$ 的方程，解出 $Q$，再消去 $k_1$、$k_2$——**计算量极大**（30 行以上，且极易算错）。
+
+**极线解法：** 考察**完全四边形** $ABCD$（四个顶点都在椭圆上），它的三个**对角点**是
+
+$$M = AB \cap CD = P, \qquad N = AC \cap BD = Q, \qquad L = AD \cap BC$$
+
+**极线理论的核心定理：** 二次曲线的内接完全四边形中，**任意一个对角点的极线，就是另外两个对角点所确定的直线**。
+
+于是 $Q = N$ 的极线就是直线 $ML$。而 $M = P$，所以：
+
+$$Q \text{ 的极线就是直线 } PL \text{，它经过 } P$$
+
+**再用配极原理：** "$Q$ 的极线过 $P$" $\Longleftrightarrow$ "$P$ 的极线过 $Q$"。
+
+$P(4, 0)$ 的极线是
+
+$$\dfrac{4x}{9} + \dfrac{0\cdot y}{4} = 1 \quad \Longrightarrow \quad x = \dfrac{9}{4}$$
+
+这是一条**定直线**。所以 **$Q$ 恒在定直线 $x = \dfrac{9}{4}$ 上**。证毕。
+
+> **对比：** 通法需要处理 4 个交点、2 条直线的方程（30+ 行代数）；极线解法**只需要写出 $P$ 的极线**（1 行）。
+>
+> **这就是极点极线在竞赛中的地位：它把"多线共点／多点共线"的结构直接看穿。**</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

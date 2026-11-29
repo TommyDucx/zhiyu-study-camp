@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>11.3 例题</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 11.3 例题
+
+**例 20（讲义题 33）**　$A$、$B$、$C$ 三点均在抛物线 $y^2=12x$ 上，若焦点 $F$ 恰为 $\triangle ABC$ 的重心，求 $\triangle ABC$ 三条中线的长度之和。
+
+**解：** 抛物线 $y^2=12x$，$2p=12$，$p=6$，焦点 $F(3,0)$。
+
+设 $A(x_1,y_1)$、$B(x_2,y_2)$、$C(x_3,y_3)$。由"$F$ 是重心"：
+
+$$\dfrac{x_1+x_2+x_3}{3}=3,\qquad\dfrac{y_1+y_2+y_3}{3}=0\quad\Longrightarrow\quad x_1+x_2+x_3=9$$
+
+**关键一步：重心把每条中线分成 $2:1$，故**
+
+$$m_a=\lvert AG\rvert+\lvert GM\rvert=\dfrac32\lvert AG\rvert$$
+
+（$M$ 为 $BC$ 中点，$G$ 为重心，$AG:GM=2:1$。）三条中线之和：
+
+$$m_a+m_b+m_c=\dfrac32\left(\lvert AG\rvert+\lvert BG\rvert+\lvert CG\rvert\right)=\dfrac32\left(\lvert AF\rvert+\lvert BF\rvert+\lvert CF\rvert\right)$$
+
+（因为 $G$ 就是 $F$，所以 $\lvert AG\rvert=\lvert AF\rvert$ 等。）
+
+**用焦半径公式**（抛物线 $\lvert PF\rvert=x_0+\dfrac p2=x_0+3$）：
+
+$$\lvert AF\rvert+\lvert BF\rvert+\lvert CF\rvert=\left(x_1+x_2+x_3\right)+3\times3=9+9=18$$
+
+所以
+
+$$m_a+m_b+m_c=\dfrac32\times18=27$$
+
+**答案：$27$。**
+
+> **关键：** ① "重心是焦点"$\Rightarrow$ 三个横坐标之和 $=3\times3=9$；② 中线被重心分成 $2:1$，故中线之和 $=\dfrac32\times$（到顶点的距离之和）；③ 再用抛物线定义把距离换成 $x_0+3$。**三步都是"把几何条件翻译成坐标"。**
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

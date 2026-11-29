@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3.2 核心定理：顶点 $P$ 的坐标</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 3.2 核心定理：顶点 $P$ 的坐标
+
+**定理：** 设 $A(x_1,y_1)$、$B(x_2,y_2)$ 在 $y^2=2px$ 上，则
+
+$$\boxed{P\left(\dfrac{y_1y_2}{2p},\ \dfrac{y_1+y_2}{2}\right)}$$
+
+**证明：** 抛物线在 $A$ 处的切线为 $y_1y=p(x+x_1)$，在 $B$ 处为 $y_2y=p(x+x_2)$。
+
+两式相减：
+
+$$(y_1-y_2)y=p(x_1-x_2)$$
+
+而 $x_1-x_2=\dfrac{y_1^2-y_2^2}{2p}=\dfrac{(y_1-y_2)(y_1+y_2)}{2p}$，代入得
+
+$$y_P=\dfrac{p}{y_1-y_2}\cdot\dfrac{(y_1-y_2)(y_1+y_2)}{2p}=\dfrac{y_1+y_2}{2}$$
+
+再代回切线方程 $y_1y_P=p(x_P+x_1)$：
+
+$$x_P=\dfrac{y_1y_P}{p}-x_1=\dfrac{y_1(y_1+y_2)}{2p}-\dfrac{y_1^2}{2p}=\dfrac{y_1y_2}{2p}$$
+
+证毕。
+
+> **记忆：** 顶点的"轴向坐标"是两纵坐标的**乘积除以 $2p$"，"垂轴坐标"是两纵坐标的**平均**。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

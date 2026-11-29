@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3.5 例题</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 3.5 例题
+
+**例 5（讲义题 1 改编）**　抛物线 $x^2=8y$ 的焦点为 $F$，直线 $l$ 与抛物线在第一象限相切于 $P$，且与直线 $y=-2$、$x$ 轴分别交于 $A$、$B$。直线 $PF$ 与抛物线另一交点为 $Q$，过 $B$ 作 $BC\parallel AF$ 交 $PF$ 于 $C$。若 $\lvert PC\rvert=\lvert QF\rvert$，求相关角。
+
+**解（思路）：** 这是 $x^2=2py$ 型（$2p=8$，$p=4$），准线 $y=-2$。设 $P(x_0,y_0)$ 在抛物线上，切线为 $x_0x=4(y+y_0)$。
+
+- 令 $y=-2$：$x_0x=4(y_0-2)$，得 $A$ 的坐标；
+- 令 $y=0$：$x_0x=4y_0$，得 $B$ 的坐标；
+- 由 $P$、$F(0,2)$ 写出直线 $PF$，与抛物线联立得 $Q$；
+- 用 $\lvert PC\rvert=\lvert QF\rvert$ 列方程求 $x_0$。
+
+（此题计算量较大，核心是**先设切点、写出切线、再逐点求坐标**的标准流程；关键是记住切线方程 $x_0x=2p\cdot\dfrac{y+y_0}{2}=p(y+y_0)$ 的形式。）
+
+**例 6（讲义题 2，可直接用）**　抛物线 $y^2=2px\ (p>0)$，直线 $x=\dfrac p2$ 与抛物线围成封闭图形的面积为 $6$，求 $p$。
+
+**解：** 直线 $x=\dfrac p2$ 就是过焦点的竖直线（通径所在直线），与抛物线交于
+
+$$A\left(\dfrac p2,p\right),\qquad B\left(\dfrac p2,-p\right)$$
+
+（因为在 $y^2=2px$ 中令 $x=\dfrac p2$ 得 $y=\pm p$。）
+
+**求顶点 $P$：** 由 3.2，$y_1=p$、$y_2=-p$：
+
+$$P\left(\dfrac{p\cdot(-p)}{2p},\dfrac{p+(-p)}{2}\right)=\left(-\dfrac p2,0\right)$$
+
+**算面积：**
+
+$$S_{\triangle PAB}=\dfrac12\cdot\lvert AB\rvert\cdot\left(\dfrac p2-\left(-\dfrac p2\right)\right)=\dfrac12\cdot2p\cdot p=p^2$$
+
+由性质 2：
+
+$$S_{\text{弓形}}=\dfrac23p^2=6\quad\Longrightarrow\quad p^2=9\quad\Longrightarrow\quad p=3$$
+
+**答案：$p=3$。**
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

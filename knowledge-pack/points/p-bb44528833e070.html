@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2.3 拓展结论（讲义未涉及）</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### 2.3 拓展结论（讲义未涉及）
+
+**拓展 1（双曲线的蒙日圆）**　双曲线 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ 的两条垂直切线的交点轨迹：
+
+$$x^2+y^2=a^2-b^2 \quad (\text{需 } a>b)$$
+
+**证明：** 同 2.2 的推导，把 $b^2$ 换成 $-b^2$，可得
+
+$$(a^2-x_0^2)k^2+2x_0y_0k-(b^2+y_0^2)=0$$
+
+故 $k_1k_2=-\dfrac{b^2+y_0^2}{a^2-x_0^2}=-1$，解得 $x_0^2+y_0^2=a^2-b^2$。证毕。
+
+**拓展 2（抛物线的"蒙日圆"退化为准线）**　抛物线 $y^2=2px$ 的两条垂直切线的交点轨迹是**准线** $x=-\dfrac{p}{2}$。
+
+**证明：** 切线 $y=kx+m$ 与 $y^2=2px$ 相切 $\Leftrightarrow m=\dfrac{p}{2k}$。设两条切线为
+
+$$y=k_1x+\dfrac{p}{2k_1},\qquad y=k_2x+\dfrac{p}{2k_2}\quad(k_1k_2=-1)$$
+
+联立求交点横坐标：
+
+$$(k_1-k_2)x=\dfrac{p}{2}\left(\dfrac{1}{k_2}-\dfrac{1}{k_1}\right)=\dfrac{p(k_1-k_2)}{2k_1k_2}$$
+
+$$\Longrightarrow\quad x=\dfrac{p}{2k_1k_2}=\dfrac{p}{2(-1)}=-\dfrac{p}{2}$$
+
+即交点恒在准线上。证毕。
+
+> **三曲线统一记忆：** 椭圆 $x^2+y^2=a^2+b^2$（圆）；双曲线 $x^2+y^2=a^2-b^2$（圆，需 $a>b$）；抛物线 $x=-\dfrac{p}{2}$（直线，即准线）。
+
+**拓展 3（外切矩形的顶点在蒙日圆上）**　椭圆的所有**外切矩形**，其四个顶点都在蒙日圆上，且对角线长恒为 $2\sqrt{a^2+b^2}$。
+
+**证明：** 矩形的相邻两边互相垂直且都是椭圆的切线，其交点（矩形顶点）满足"两条垂直切线的交点"，故在蒙日圆上。又蒙日圆的直径 $=2R=2\sqrt{a^2+b^2}$，而矩形的对角线正是蒙日圆的直径。证毕。
+
+**拓展 4（蒙日圆上的切点弦过定点？）**　设 $P$ 在蒙日圆上，过 $P$ 的两条切线切于 $T_1$、$T_2$，则切点弦 $T_1T_2$ 是 $P$ 的极线：
+
+$$\dfrac{x_0x}{a^2}+\dfrac{y_0y}{b^2}=1$$
+
+当 $P$ 沿蒙日圆运动时，这条切点弦**不过定点**（它的包络是椭圆本身）。
+
+**拓展 5（重要：$\triangle$ 面积与 $R$ 的关系）**　若 $M$ 在蒙日圆上，过 $M$ 的两条切线分别交蒙日圆于 $P$、$Q$（除 $M$ 外），则：
+
+- $\angle PMQ=90°$，所以 $PQ$ 是蒙日圆的**直径**；
+- $S_{\triangle MPQ}\leq R^2=a^2+b^2$，当且仅当 $\lvert MP\rvert=\lvert MQ\rvert$ 时取最大值。
+
+**证明：** 因 $MP\perp MQ$ 且 $M,P,Q$ 都在蒙日圆上，$\angle PMQ=90°$ 所对的弦 $PQ$ 是直径，$\lvert PQ\rvert=2R$。
+又 $\lvert MP\rvert^2+\lvert MQ\rvert^2=\lvert PQ\rvert^2=4R^2$，由均值不等式
+
+$$S=\dfrac12\lvert MP\rvert\lvert MQ\rvert\leq\dfrac12\cdot\dfrac{\lvert MP\rvert^2+\lvert MQ\rvert^2}{2}=R^2$$
+
+证毕。</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>

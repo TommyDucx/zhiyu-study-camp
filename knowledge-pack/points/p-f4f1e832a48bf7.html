@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>题型 4｜伴性遗传的概率计算</title>
+<link rel="stylesheet" href="../styles/d-a770c0f380.css">
+</head>
+<body>
+<main class="zy-point">
+<h3 id="s4-4">题型 4｜伴性遗传的概率计算</h3>
+<div class="box liti"><div class="cap">例题</div><p>人类红绿色盲是伴 X 染色体隐性遗传病（基因用 B/b 表示）。一个<strong>色盲女性</strong>与一个<strong>正常男性</strong>结婚，他们生出<strong>色盲孩子</strong>的概率是（　）</p>
+<p>A. 0　B. 1/4　C. 1/2　D. 1</p></div>
+<details class="ans"><summary>查看解析</summary><div><p><strong>答案：C</strong></p>
+<p><strong>写基因型：</strong></p>
+<ul><li>色盲女性：<strong>XᵇXᵇ</strong>（女性需两个隐性基因才患病）</li><li>正常男性：<strong>XᴮY</strong></li></ul>
+<p><strong>分析子代：</strong></p>
+<div class="tw"><table><thead><tr><th style="text-align:left"></th><th style="text-align:left">Xᴮ</th><th style="text-align:left">Y</th></tr></thead><tbody><tr><td><strong>Xᵇ</strong></td><td>XᴮXᵇ（女，正常）</td><td>XᵇY（男，<strong>色盲</strong>）</td></tr><tr><td><strong>Xᵇ</strong></td><td>XᴮXᵇ（女，正常）</td><td>XᵇY（男，<strong>色盲</strong>）</td></tr></tbody></table></div>
+<p>子代中：女儿全正常（携带者），儿子<strong>全部色盲</strong>。</p>
+<p><strong>色盲孩子的概率 = 2/4 = 1/2</strong>（即儿子全部患病，占子代的一半）。</p>
+<p><strong>注意</strong>：题目问的是「色盲孩子」占总子代的比例，<strong>不是</strong>「儿子患病的概率」（后者是 100%）。</p></div></details>
+<div class="box liti"><div class="cap">例题</div><p>一对表现型正常的夫妇，生了一个患血友病（伴 X 隐性）的儿子。若他们再生一个孩子，患血友病的概率是（　）</p>
+<p>A. 1/4　B. 1/2　C. 1/8　D. 1</p></div>
+<details class="ans"><summary>查看解析</summary><div><p><strong>答案：A</strong></p>
+<p><strong>第一步，推父母基因型：</strong></p>
+<ul><li>儿子患病（XʰY）→ 致病基因 Xʰ 来自<strong>母亲</strong></li><li>双亲表现型正常 → 父亲 <strong>XᴴY</strong>，母亲 <strong>XᴴXʰ</strong>（携带者）</li></ul>
+<p><strong>第二步，计算再生一个孩子的患病概率：</strong></p>
+<div class="tw"><table><thead><tr><th style="text-align:left"></th><th style="text-align:left">Xᴴ</th><th style="text-align:left">Y</th></tr></thead><tbody><tr><td><strong>Xᴴ</strong></td><td>XᴴXᴴ（女，正常）</td><td>XᴴY（男，正常）</td></tr><tr><td><strong>Xʰ</strong></td><td>XᴴXʰ（女，携带者）</td><td>XʰY（男，<strong>患病</strong>）</td></tr></tbody></table></div>
+<p>患病的只有 1 种（XʰY），占 <strong>1/4</strong>。</p>
+<p><strong>关键区分</strong>：</p>
+<ul><li>「再生一个<strong>孩子</strong>患病的概率」= <strong>1/4</strong></li><li>「再生一个<strong>男孩</strong>患病的概率」= <strong>1/2</strong>（男孩中有一半患病）</li><li>「生一个<strong>患病男孩</strong>的概率」= <strong>1/8</strong>（1/4 患病 × 1/2 是男孩）</li></ul>
+<p><strong>这三种问法答案完全不同，必须看清措辞。</strong></p></div></details>
+<hr>
+
+</main>
+</body>
+</html>

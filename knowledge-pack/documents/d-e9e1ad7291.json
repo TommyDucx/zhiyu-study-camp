@@ -1,0 +1,403 @@
+{
+  "id": "d-e9e1ad7291",
+  "source": "物理/大招与公式速查/公式与重点速查.html",
+  "fileName": "公式与重点速查.html",
+  "title": "公式与重点速查",
+  "pageTitle": "公式与重点速查",
+  "subject": "物理",
+  "folderPath": "大招与公式速查",
+  "sourceModified": 1795231762063.072,
+  "css": "styles/d-e9e1ad7291.css",
+  "points": [
+    {
+      "id": "p-4d321e0a305183",
+      "title": "01考频速览（先看这里）",
+      "level": 2,
+      "order": 0,
+      "file": "points/p-4d321e0a305183.html",
+      "headingPath": [],
+      "excerpt": "01考频速览（先看这里） 这张表是从 6 所深圳名校近两年期中卷里一份份数出来的： 深中（2024~2025）、广东多校联考、宝安中学、深圳外国语、红岭中学、深圳高级中学（后五份 2025~2026）。 「命中」= 该考点在几份卷子里出现，命中越多越要优先复习。 考点6 卷命中主要出现学校优先级电场强度 / 电场线5/6深中 · 宝中 · 深外 · 红岭 · 高级★★★恒定电流（闭合电路欧姆定律 · 电功率）5/6深中 · 联考 · 深外 · 红岭 · 高级★★★电容器（含两类动态分析）5/6联考 · 深外 · 高"
+    },
+    {
+      "id": "p-34128c67c8c1b8",
+      "title": "1 电荷 电荷守恒 库仑定律 ★★",
+      "level": 3,
+      "order": 1,
+      "file": "points/p-34128c67c8c1b8.html",
+      "headingPath": [
+        "02第一部分 静电场"
+      ],
+      "excerpt": "1 电荷 电荷守恒 库仑定律 ★★ 量公式要点元电荷e=1.60×10−19Ce=1.60\\times10^{-19}\\Ce=1.60×10−19C任何电荷量都是 eee 的整数倍电荷守恒∑Q=常量\\sum Q=\\text{常量}∑Q=常量三种起电（摩擦/接触/感应）本质都是电子的转移接触起电相同导体接触后先中和再平分—库仑定律F=kq1q2r2F=k\\dfrac{q_1q_2}{r^{2}}F=kr2q1​q2​​真空、点电荷、静止，三条缺一不可静电力常量k=9.0×109N⋅m2/C2k=9.0\\times10"
+    },
+    {
+      "id": "p-ddf295261c26e1",
+      "title": "2 电场强度 电场线 ★★★",
+      "level": 3,
+      "order": 2,
+      "file": "points/p-ddf295261c26e1.html",
+      "headingPath": [
+        "02第一部分 静电场"
+      ],
+      "excerpt": "2 电场强度 电场线 ★★★ E=Fq (度量式)E=kQr2 (点电荷决定式)E=\\dfrac{F}{q}\\ (\\text{度量式})\\qquad\\qquad E=k\\dfrac{Q}{r^{2}}\\ (\\text{点电荷决定式})E=qF​ (度量式)E=kr2Q​ (点电荷决定式) 要点说明EEE 由电场本身决定与试探电荷 qqq 的大小、正负、有无都无关方向正电荷受力方向；负电荷受力反向矢量叠加多个场源用平行四边形合成单位N/C\\N/\\CN/C，也写作 V/m\\V/\\mV/m（两者等价） 电场线的六条性质 "
+    },
+    {
+      "id": "p-fac2dbe9ddbd8b",
+      "title": "3 电场中的能量：功、电势能、电势 ★★★",
+      "level": 3,
+      "order": 3,
+      "file": "points/p-fac2dbe9ddbd8b.html",
+      "headingPath": [
+        "02第一部分 静电场"
+      ],
+      "excerpt": "3 电场中的能量：功、电势能、电势 ★★★ WAB=qE⋅dABWAB=EpA−EpB=−ΔEpW_{AB}=qE\\cdot d_{AB}\\qquad\\qquad W_{AB}=E_{pA}-E_{pB}=-\\Delta E_pWAB​=qE⋅dAB​WAB​=EpA​−EpB​=−ΔEp​ Ep=qφφ=EpqE_p=q\\varphi\\qquad\\qquad \\varphi=\\dfrac{E_p}{q}Ep​=qφφ=qEp​​ 三条记忆铁律 顺着电场力走，电势能减小；逆着电场力走，电势能增大。 顺着电场线走，电"
+    },
+    {
+      "id": "p-41bb6aebc151e5",
+      "title": "4 电势差 等势面 ★★★",
+      "level": 3,
+      "order": 4,
+      "file": "points/p-41bb6aebc151e5.html",
+      "headingPath": [
+        "02第一部分 静电场"
+      ],
+      "excerpt": "4 电势差 等势面 ★★★ UAB=φA−φB=WABq⟹WAB=qUABU_{AB}=\\varphi_A-\\varphi_B=\\dfrac{W_{AB}}{q}\\qquad\\Longrightarrow\\qquad W_{AB}=qU_{AB}UAB​=φA​−φB​=qWAB​​⟹WAB​=qUAB​ U=Ed (匀强电场)⟹E=UdU=Ed\\ (\\text{匀强电场})\\qquad\\Longrightarrow\\qquad E=\\dfrac{U}{d}U=Ed (匀强电场)⟹E=dU​ 要点说明UABU_{A"
+    },
+    {
+      "id": "p-b367407d42e497",
+      "title": "5 静电平衡 静电屏蔽 ★",
+      "level": 3,
+      "order": 5,
+      "file": "points/p-b367407d42e497.html",
+      "headingPath": [
+        "02第一部分 静电场"
+      ],
+      "excerpt": "5 静电平衡 静电屏蔽 ★ 静电平衡的三条结论 导体内部场强处处为零（表面外侧场强不为零）；净电荷只分布在导体外表面，内部无净电荷；导体是等势体，表面是等势面；表面场强方向与该处表面垂直。 静电屏蔽：静电平衡的空腔导体内部场强为零 → 腔内不受腔外电场影响；腔体接地后，腔外也不受腔内电荷影响。 尖端放电：曲率越大处电荷面密度越大、附近场强越强，容易使空气电离放电（避雷针利用它，高压设备要避免它）。"
+    },
+    {
+      "id": "p-b52687cada7f7d",
+      "title": "6 电容器与两类动态分析 ★★★",
+      "level": 3,
+      "order": 6,
+      "file": "points/p-b52687cada7f7d.html",
+      "headingPath": [
+        "02第一部分 静电场"
+      ],
+      "excerpt": "6 电容器与两类动态分析 ★★★ C=QU=ΔQΔUC=εS4πkdC=\\dfrac{Q}{U}=\\dfrac{\\Delta Q}{\\Delta U}\\qquad\\qquad C=\\dfrac{\\varepsilon S}{4\\pi k d}C=UQ​=ΔUΔQ​C=4πkdεS​ 情形不变量变化量分析链接在电源上UUU 不变改 ddd 或 SSSC→Q=CU→E=U/dC\\to Q=CU\\to E=U/dC→Q=CU→E=U/d充电后断开电源QQQ 不变改 ddd 或 SSSC→U=Q/C→E=U/dC\\to U"
+    },
+    {
+      "id": "p-63c4ec9b728b39",
+      "title": "7 带电粒子的加速与偏转 ★★★",
+      "level": 3,
+      "order": 7,
+      "file": "points/p-63c4ec9b728b39.html",
+      "headingPath": [
+        "02第一部分 静电场"
+      ],
+      "excerpt": "7 带电粒子的加速与偏转 ★★★ 加速（沿电场力方向直线运动，用动能定理） qU=12mv2−12mv02⟹v=v02+2qUmqU=\\dfrac12 mv^{2}-\\dfrac12 mv_0^{2}\\qquad\\Longrightarrow\\qquad v=\\sqrt{v_0^{2}+\\dfrac{2qU}{m}}qU=21​mv2−21​mv02​⟹v=v02​+m2qU​​ 偏转（垂直进入平行板电场，做类平抛） a=qEm=qUmd,L=v0t,y=12at2a=\\dfrac{qE}{m}=\\dfrac{qU"
+    },
+    {
+      "id": "p-88670391f80d17",
+      "title": "8 复合场（电场 + 重力场） ★★",
+      "level": 3,
+      "order": 8,
+      "file": "points/p-88670391f80d17.html",
+      "headingPath": [
+        "02第一部分 静电场"
+      ],
+      "excerpt": "8 复合场（电场 + 重力场） ★★ 通法：把重力和电场力合成一个等效重力 mg′mg'mg′，方向为合力方向，g′=(mg)2+(qE)2mg'=\\dfrac{\\sqrt{(mg)^{2}+(qE)^{2}}}{m}g′=m(mg)2+(qE)2​​。 等效最低点在合力方向所指处（速度最大、绳张力最大）；等效最高点在合力反方向处（速度最小）。"
+    },
+    {
+      "id": "p-2f143f4a15adb7",
+      "title": "1 电流 电阻 ★★",
+      "level": 3,
+      "order": 9,
+      "file": "points/p-2f143f4a15adb7.html",
+      "headingPath": [
+        "03第二部分 恒定电流"
+      ],
+      "excerpt": "1 电流 电阻 ★★ 量公式要点电流（定义）I=qtI=\\dfrac{q}{t}I=tq​方向规定为正电荷移动方向电流（微观）I=nqSvI=nqSvI=nqSvvvv 是定向漂移速率电阻（度量）R=UIR=\\dfrac{U}{I}R=IU​与 UUU、III 无因果关系电阻定律（决定）R=ρLSR=\\rho\\dfrac{L}{S}R=ρSL​ρ\\rhoρ 只与材料与温度有关电阻率ρ\\rhoρ 单位 Ω⋅m\\Ohm\\cdot\\mΩ⋅m金属：温度升高 ρ\\rhoρ 增大；半导体相反 三种速率：热运动 105 m/s1"
+    },
+    {
+      "id": "p-fba5c7de91b2e9",
+      "title": "2 部分电路欧姆定律 伏安特性 ★★★",
+      "level": 3,
+      "order": 10,
+      "file": "points/p-fba5c7de91b2e9.html",
+      "headingPath": [
+        "03第二部分 恒定电流"
+      ],
+      "excerpt": "2 部分电路欧姆定律 伏安特性 ★★★ I=UR⟺U=IR(仅纯电阻)I=\\dfrac{U}{R}\\qquad\\Longleftrightarrow\\qquad U=IR\\qquad(\\text{仅纯电阻})I=RU​⟺U=IR(仅纯电阻) 线性元件：III–UUU 图是过原点直线，斜率 = 1/R1/R1/R（斜率越大电阻越小）；非线性元件（小灯泡、二极管）：割线斜率表该工作状态，切线斜率表该点动态电阻；看图先看坐标轴：纵轴 III 横轴 UUU 时斜率是 1/R1/R1/R；纵轴 UUU 横轴 III 时斜率才"
+    },
+    {
+      "id": "p-834fa35593c0bb",
+      "title": "3 串联与并联 电表改装 ★★",
+      "level": 3,
+      "order": 11,
+      "file": "points/p-834fa35593c0bb.html",
+      "headingPath": [
+        "03第二部分 恒定电流"
+      ],
+      "excerpt": "3 串联与并联 电表改装 ★★ R串=∑Ri,1R并=∑1RiR_{\\text{串}}=\\sum R_i,\\qquad \\dfrac{1}{R_{\\text{并}}}=\\sum\\dfrac{1}{R_i}R串​=∑Ri​,R并​1​=∑Ri​1​ 串联：电流相同，电压按电阻正比分配；并联：电压相同，电流按电阻反比分配；两个电阻并联 R=R1R2R1+R2R=\\dfrac{R_1R_2}{R_1+R_2}R=R1​+R2​R1​R2​​；nnn 个相同电阻并联 R=R0nR=\\dfrac{R_0}{n}R=nR0​​"
+    },
+    {
+      "id": "p-9beab2a93533ac",
+      "title": "4 电功 电功率 焦耳定律 ★★★",
+      "level": 3,
+      "order": 12,
+      "file": "points/p-9beab2a93533ac.html",
+      "headingPath": [
+        "03第二部分 恒定电流"
+      ],
+      "excerpt": "4 电功 电功率 焦耳定律 ★★★ 量普适式纯电阻专用电功W=UItW=UItW=UItW=I2Rt=U2RtW=I^{2}Rt=\\dfrac{U^{2}}{R}tW=I2Rt=RU2​t电热Q=I2RtQ=I^{2}RtQ=I2Rt同左电功率P=UIP=UIP=UIP=I2R=U2RP=I^{2}R=\\dfrac{U^{2}}{R}P=I2R=RU2​ 纯电阻：W=QW=QW=Q； 非纯电阻（电动机、电解槽）：W=UIt>Q=I2RtW=UIt>Q=I^{2}RtW=UIt>Q=I2Rt，能量关系为 UI=I2R"
+    },
+    {
+      "id": "p-8085ce57c0cae2",
+      "title": "5 闭合电路欧姆定律 ★★★",
+      "level": 3,
+      "order": 13,
+      "file": "points/p-8085ce57c0cae2.html",
+      "headingPath": [
+        "03第二部分 恒定电流"
+      ],
+      "excerpt": "5 闭合电路欧姆定律 ★★★ E=U外+IrI=ER+rU外=E−IrE=U_{\\text{外}}+Ir\\qquad\\qquad I=\\dfrac{E}{R+r}\\qquad\\qquad U_{\\text{外}}=E-IrE=U外​+IrI=R+rE​U外​=E−Ir UUU–III 图像的三个读数 图像特征物理含义纵截距（I=0I=0I=0）电动势 EEE斜率绝对值内阻 rrr横截距（U=0U=0U=0）短路电流 I短=E/rI_{\\text{短}}=E/rI短​=E/r图线上任一点该工作状态下 UUU 与 II"
+    },
+    {
+      "id": "p-69c8cba22f85c9",
+      "title": "1 简谐运动 ★★",
+      "level": 3,
+      "order": 14,
+      "file": "points/p-69c8cba22f85c9.html",
+      "headingPath": [
+        "04第三部分 机械振动与机械波"
+      ],
+      "excerpt": "1 简谐运动 ★★ 量式要点回复力F=−kxF=-kxF=−kx负号表示方向总指向平衡位置加速度a=−kmxa=-\\dfrac{k}{m}xa=−mk​x与位移大小成正比、方向相反动力学方程x=Asin⁡(ωt+φ0)x=A\\sin(\\omega t+\\varphi_0)x=Asin(ωt+φ0​)AAA 振幅、ω\\omegaω 圆频率、φ0\\varphi_0φ0​ 初相圆频率ω=2πT=2πf\\omega=\\dfrac{2\\pi}{T}=2\\pi fω=T2π​=2πf—弹簧振子T=2πmkT=2\\pi\\sqrt"
+    },
+    {
+      "id": "p-432367195620d5",
+      "title": "2 机械波的形成与图像 ★",
+      "level": 3,
+      "order": 15,
+      "file": "points/p-432367195620d5.html",
+      "headingPath": [
+        "04第三部分 机械振动与机械波"
+      ],
+      "excerpt": "2 机械波的形成与图像 ★ v=λT=λfv=\\dfrac{\\lambda}{T}=\\lambda fv=Tλ​=λf 量含义λ\\lambdaλ 波长相邻两个同相点的距离（一个完整波形的长度）fff 频率由波源决定，进入不同介质不变vvv 波速由介质决定TTT 周期T=1/fT=1/fT=1/f 波的两个图像必须分清 波的图像（yyy–xxx）振动图像（yyy–ttt）横轴空间位置 xxx时间 ttt描述某一时刻所有质点的位移某一质点各时刻的位移相邻重复隔一个波长隔一个周期 质点振动方向的三种判断法 上下坡法：把波"
+    },
+    {
+      "id": "p-8b0f87ebe2f820",
+      "title": "3 波的多解性 ★",
+      "level": 3,
+      "order": 16,
+      "file": "points/p-8b0f87ebe2f820.html",
+      "headingPath": [
+        "04第三部分 机械振动与机械波"
+      ],
+      "excerpt": "3 波的多解性 ★ 产生多解的三种原因（解题第一句先问自己这三个问题） 来源说明传播方向不定波可能向右也可能向左，两种都要算时间与周期的关系不定t=nT+Δtt=nT+\\Delta tt=nT+Δt，n=0,1,2,…n=0,1,2,\\dotsn=0,1,2,…空间与波长的关系不定两质点间距 x=nλ+Δxx=n\\lambda+\\Delta xx=nλ+Δx，含 nnn 个解 通法：先写出「带 nnn 的通式」，再由题给范围确定 nnn 的取值。"
+    },
+    {
+      "id": "p-1023477e4c04f0",
+      "title": "4 波的反射、折射、衍射、干涉 ★",
+      "level": 3,
+      "order": 17,
+      "file": "points/p-1023477e4c04f0.html",
+      "headingPath": [
+        "04第三部分 机械振动与机械波"
+      ],
+      "excerpt": "4 波的反射、折射、衍射、干涉 ★ 现象条件 / 规律反射反射角等于入射角，波长、频率、波速都不变折射频率不变；波速、波长都变；sin⁡θ1sin⁡θ2=v1v2\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}=\\dfrac{v_1}{v_2}sinθ2​sinθ1​​=v2​v1​​衍射一切波都能衍射；明显衍射的条件是缝、孔或障碍物的尺寸与波长差不多或更小干涉只有频率相同的两列波才能干涉 干涉的加强与减弱（两波源同相时） 位置到两波源的路程差振动加强点Δr=nλ\\Delta r=n\\lambd"
+    },
+    {
+      "id": "p-8510a9b51cec73",
+      "title": "1 几何光学基础 ★",
+      "level": 3,
+      "order": 18,
+      "file": "points/p-8510a9b51cec73.html",
+      "headingPath": [
+        "05第四部分 光学"
+      ],
+      "excerpt": "1 几何光学基础 ★ n=sin⁡θ1sin⁡θ2(光从真空射入介质)n=cvn=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}\\qquad(\\text{光从真空射入介质})\\qquad n=\\dfrac{c}{v}n=sinθ2​sinθ1​​(光从真空射入介质)n=vc​ 量含义nnn 折射率n>1n>1n>1；由介质与光的频率共同决定ccc真空中的光速 3.0×108 m/s3.0\\times10^{8}\\ \\m/\\s3.0×108 m/svvv介质中的光速 光路可逆：光沿反射或折射的路"
+    },
+    {
+      "id": "p-fee05d822e33a3",
+      "title": "2 红紫光的比较（必背） ★",
+      "level": 3,
+      "order": 19,
+      "file": "points/p-fee05d822e33a3.html",
+      "headingPath": [
+        "05第四部分 光学"
+      ],
+      "excerpt": "2 红紫光的比较（必背） ★ 设同一介质对紫光折射率大。 物理量红 光紫 光频率 fff小大真空波长 λ0\\lambda_0λ0​长短介质中折射率 nnn小大介质中波速 v=c/nv=c/nv=c/n大小临界角 CCC（sin⁡C=1/n\\sin C=1/nsinC=1/n）大小双缝干涉条纹间距 Δy\\Delta yΔy大小衍射现象明显程度低明显程度高 一句话：紫光「频率高、折射大、速度慢、临界角小、条纹密」。"
+    },
+    {
+      "id": "p-c3b6952b5bed08",
+      "title": "3 光的干涉（双缝干涉） ★",
+      "level": 3,
+      "order": 20,
+      "file": "points/p-c3b6952b5bed08.html",
+      "headingPath": [
+        "05第四部分 光学"
+      ],
+      "excerpt": "3 光的干涉（双缝干涉） ★ Δy=Ldλ\\Delta y=\\dfrac{L}{d}\\lambdaΔy=dL​λ 符号含义Δy\\Delta yΔy相邻亮（或暗）条纹的间距LLL双缝到屏的距离ddd双缝间距λ\\lambdaλ光的波长 亮暗条纹的条件（双缝到屏上某点的路程差 Δr\\Delta rΔr） 亮条纹： Δr=nλ暗条纹： Δr=(2n+1)λ2\\text{亮条纹：}\\ \\Delta r=n\\lambda\\qquad\\qquad \\text{暗条纹：}\\ \\Delta r=(2n+1)\\dfrac{\\lambd"
+    },
+    {
+      "id": "p-061d89144d6cfe",
+      "title": "4 光的衍射与偏振 ★",
+      "level": 3,
+      "order": 21,
+      "file": "points/p-061d89144d6cfe.html",
+      "headingPath": [
+        "05第四部分 光学"
+      ],
+      "excerpt": "4 光的衍射与偏振 ★ 光的衍射 一切光都能衍射（衍射是波特有的现象）；明显衍射的条件：障碍物或孔的尺寸与波长差不多或更小；两种典型图样： - 单缝衍射：中央是宽亮条纹，两侧亮条纹宽度递减、亮度递减； - 圆孔衍射：中央是大且亮的圆斑，外围是同心圆环。 单缝衍射 vs 双缝干涉 单缝衍射双缝干涉条纹宽度不等（中央最宽）等宽条纹亮度中央最亮，两侧递减各条纹亮度相近 光的偏振 光是横波（偏振现象是横波特有的）；自然光：各方向振动强度相同；偏振光：只在某一方向振动；自然光通过偏振片后变成偏振光；偏振片只让平行于透振方向的"
+    },
+    {
+      "id": "p-f3772f5b2aa36a",
+      "title": "1 磁场基础 磁感线 磁感应强度 ★★",
+      "level": 3,
+      "order": 22,
+      "file": "points/p-f3772f5b2aa36a.html",
+      "headingPath": [
+        "06第五部分 磁场"
+      ],
+      "excerpt": "1 磁场基础 磁感线 磁感应强度 ★★ 量式要点磁感应强度（定义式）B=FILB=\\dfrac{F}{IL}B=ILF​要求 I⊥BI\\perp BI⊥B；BBB 由磁场本身决定，与 III、LLL 无关磁通量Φ=BS\\varPhi=BSΦ=BSSSS 是垂直于 BBB 的投影面积；B∥SB\\parallel SB∥S 时 Φ=0\\varPhi=0Φ=0单位1 T=1 N/(A⋅m)=1 Wb/m21\\ \\text{T}=1\\ \\text{N}/(\\text{A}\\cdot\\text{m})=1\\ \\text{Wb"
+    },
+    {
+      "id": "p-eda2d76c171274",
+      "title": "2 安培力 ★★",
+      "level": 3,
+      "order": 23,
+      "file": "points/p-eda2d76c171274.html",
+      "headingPath": [
+        "06第五部分 磁场"
+      ],
+      "excerpt": "2 安培力 ★★ F=BILsin⁡θ(θ 为 I 与 B 的夹角)F=BIL\\sin\\theta\\qquad(\\theta\\ \\text{为}\\ I\\ \\text{与}\\ B\\ \\text{的夹角})F=BILsinθ(θ 为 I 与 B 的夹角) 方向：左手定则（磁感线穿掌心，四指指电流，拇指指安培力）；I∥BI\\parallel BI∥B 时 F=0F=0F=0；I⊥BI\\perp BI⊥B 时 F=BILF=BILF=BIL 最大；安培力一定垂直于 III 和 BBB 所决定的平面，但不一定垂直 BBB。 "
+    },
+    {
+      "id": "p-d72f44675376a0",
+      "title": "3 洛伦兹力 ★★",
+      "level": 3,
+      "order": 24,
+      "file": "points/p-d72f44675376a0.html",
+      "headingPath": [
+        "06第五部分 磁场"
+      ],
+      "excerpt": "3 洛伦兹力 ★★ f=qvBsin⁡θf=qvB\\sin\\thetaf=qvBsinθ 方向：左手定则，四指指正电荷运动方向（负电荷取反）；v∥Bv\\parallel Bv∥B 时 f=0f=0f=0；v⊥Bv\\perp Bv⊥B 时 f=qvBf=qvBf=qvB 最大；洛伦兹力永远不做功（力始终垂直于速度），所以只改变速度方向、不改变速率。 安培力是洛伦兹力的宏观表现：F安=NfF_{\\text{安}}=NfF安​=Nf。 由此可以推出「nnn 个单位长度有 nnn 个自由电子」这类题的解法。"
+    },
+    {
+      "id": "p-e5d78a4c1c604e",
+      "title": "4 带电粒子在匀强磁场中的圆周运动 ★★★",
+      "level": 3,
+      "order": 25,
+      "file": "points/p-e5d78a4c1c604e.html",
+      "headingPath": [
+        "06第五部分 磁场"
+      ],
+      "excerpt": "4 带电粒子在匀强磁场中的圆周运动 ★★★ 洛伦兹力提供向心力： qvB=mv2r⟹r=mvqBqvB=\\dfrac{mv^{2}}{r}\\qquad\\Longrightarrow\\qquad \\boxed{r=\\dfrac{mv}{qB}}qvB=rmv2​⟹r=qBmv​​ T=2πrv=2πmqBT=\\dfrac{2\\pi r}{v}=\\dfrac{2\\pi m}{qB}T=v2πr​=qB2πm​ 三个「与什么无关」周期 TTT 与速率 vvv 无关、与半径 rrr 无关（回旋加速器能工作的根本原因）；半径"
+    },
+    {
+      "id": "p-8c19d4af45adf0",
+      "title": "5 有限磁场：四步定轨迹 ★★★（本模块最核心）",
+      "level": 3,
+      "order": 26,
+      "file": "points/p-8c19d4af45adf0.html",
+      "headingPath": [
+        "06第五部分 磁场"
+      ],
+      "excerpt": "5 有限磁场：四步定轨迹 ★★★（本模块最核心） 粒子在有界磁场里往往走不完一个整圆，只走一段圆弧。关键是先把轨迹圆定出来。 第 1 步 定圆心（两条都用得上） 任一点速度的垂线必过圆心；任一条弦的垂直平分线必过圆心。 第 2 步 求半径（两条路） r=mvqB或r=L弦2sin⁡(θ/2)r=\\dfrac{mv}{qB}\\qquad\\text{或}\\qquad r=\\dfrac{L_{\\text{弦}}}{2\\sin(\\theta/2)}r=qBmv​或r=2sin(θ/2)L弦​​ 第 3 步 求圆心角 θ\\t"
+    },
+    {
+      "id": "p-3507ce8eac4c67",
+      "title": "6 圆形磁场的两条特殊规律（磁聚焦） ★★",
+      "level": 3,
+      "order": 27,
+      "file": "points/p-3507ce8eac4c67.html",
+      "headingPath": [
+        "06第五部分 磁场"
+      ],
+      "excerpt": "6 圆形磁场的两条特殊规律（磁聚焦） ★★ 当圆形磁场的半径 RRR 与粒子轨迹半径 rrr 相等时： 规律内容规律一从边界上某点射入，射出方向与该点切线平行规律二平行射入的相同粒子，全都从同一点射出，且出射方向与入射方向平行 反过来用（更常考）：粒子从同一点沿不同方向射入、且 r=Rr=Rr=R 时， 所有粒子都平行射出（这正是「磁聚焦」）。"
+    },
+    {
+      "id": "p-40be7cc0b8ea95",
+      "title": "7 洛伦兹力与现代科技 ★★",
+      "level": 3,
+      "order": 28,
+      "file": "points/p-40be7cc0b8ea95.html",
+      "headingPath": [
+        "06第五部分 磁场"
+      ],
+      "excerpt": "7 洛伦兹力与现代科技 ★★ 装置原理式结论速度选择器qE=qvBqE=qvBqE=qvB只有 v=EBv=\\dfrac{E}{B}v=BE​ 的粒子能直线通过，与电荷量、质量无关磁流体发电机qUd=qvBq\\dfrac{U}{d}=qvBqdU​=qvBU=BdvU=BdvU=Bdv电磁流量计同上Qv=πdU4BQ_v=\\dfrac{\\pi dU}{4B}Qv​=4BπdU​回旋加速器r=mvqBr=\\dfrac{mv}{qB}r=qBmv​，T=2πmqBT=\\dfrac{2\\pi m}{qB}T=qB2πm​"
+    },
+    {
+      "id": "p-f32fb44fbb0bdc",
+      "title": "07附录 A 大招与技巧索引",
+      "level": 2,
+      "order": 29,
+      "file": "points/p-f32fb44fbb0bdc.html",
+      "headingPath": [],
+      "excerpt": "07附录 A 大招与技巧索引 详见《大招合集》（含手写原页）。这里只列名称，方便回忆。 板块大招 / 技巧库仑力平衡三点共线、同夹异、大夹小、近小远大场强求解对称法 / 割补法 / 微元法 / 等效法粒子轨迹切线定速度 → 凹侧定合力 → 反推电荷与场向电容器动态「U 不变」与「Q 不变」两条线，断电源时 EEE 与 ddd 无关电路动态串反并同电表改装并小串大测电源UUU–III 图：截距是 EEE，斜率绝对值是 rrr波的多解方向不定 + 时间不定 + 距离不定 → 写带 nnn 的通式振动方向上下坡法 / 同"
+    },
+    {
+      "id": "p-cc769743a76a52",
+      "title": "08附录 B 常数与量级",
+      "level": 2,
+      "order": 30,
+      "file": "points/p-cc769743a76a52.html",
+      "headingPath": [],
+      "excerpt": "08附录 B 常数与量级 量值元电荷 eee1.60×10−19C1.60\\times10^{-19}\\C1.60×10−19C静电力常量 kkk9.0×109N⋅m2/C29.0\\times10^{9}\\N\\cdot\\m^{2}/\\C^{2}9.0×109N⋅m2/C2电子质量9.1×10−31kg9.1\\times10^{-31}\\kg9.1×10−31kg质子质量1.67×10−27kg1.67\\times10^{-27}\\kg1.67×10−27kg真空光速 ccc3.0×108 m/s3.0\\times1"
+    },
+    {
+      "id": "p-184151c48994f0",
+      "title": "静电场（★★★★ 必背）",
+      "level": 3,
+      "order": 31,
+      "file": "points/p-184151c48994f0.html",
+      "headingPath": [
+        "09附录 C 30 秒冲刺卡"
+      ],
+      "excerpt": "静电场（★★★★ 必背） E=F/qE=F/qE=F/q 是度量式，与试探电荷无关；E=kQ/r2E=kQ/r^2E=kQ/r2 只用于点电荷。电场线三不：不相交、不闭合、不是轨迹。顺着电场力走电势能减；顺着电场线走电势降。U=EdU=EdU=Ed 的 ddd 是沿场方向的投影。等势面与电场线垂直；φ\\varphiφ–xxx 图斜率 =−Ex=-E_x=−Ex​，EEE–xxx 图面积 =−Δφ=-\\Delta\\varphi=−Δφ。接电源 UUU 不变，断电源 QQQ 不变；断电源时 EEE 与 ddd 无关。加"
+    },
+    {
+      "id": "p-fa14745c70b663",
+      "title": "恒定电流（★★★★ 必背）",
+      "level": 3,
+      "order": 32,
+      "file": "points/p-fa14745c70b663.html",
+      "headingPath": [
+        "09附录 C 30 秒冲刺卡"
+      ],
+      "excerpt": "恒定电流（★★★★ 必背） 电流方向与电子移动反向；I=nqSvI=nqSvI=nqSv 里的 vvv 是漂移速率。纯电阻才有 W=QW=QW=Q；非纯电阻欧姆定律失效。E=U外+IrE=U_{\\text{外}}+IrE=U外​+Ir；UUU–III 图截距是 EEE、斜率绝对值是 rrr。串反并同；R=rR=rR=r 时功率最大但效率仅 50%。电表改装：并小串大。伏安法测电阻：大内偏大、小外偏小（RxR_xRx​ 大用内接，RxR_xRx​ 小用外接）。"
+    },
+    {
+      "id": "p-5035ed29ab224f",
+      "title": "磁场（★★★★ 当前模块）",
+      "level": 3,
+      "order": 33,
+      "file": "points/p-5035ed29ab224f.html",
+      "headingPath": [
+        "09附录 C 30 秒冲刺卡"
+      ],
+      "excerpt": "磁场（★★★★ 当前模块） B=F/(IL)B=F/(IL)B=F/(IL) 是定义式，与 III、LLL 无关；Φ=BS\\varPhi=BSΦ=BS 中 SSS 是垂直于 BBB 的投影面积。安培力 F=BILsin⁡θF=BIL\\sin\\thetaF=BILsinθ，LLL 取有效长度（弯曲导线取首尾连线）；闭合线圈在匀强磁场中合力为零。洛伦兹力永远不做功，但安培力可以做功；安培力是洛伦兹力的宏观表现。r=mvqBr=\\dfrac{mv}{qB}r=qBmv​、T=2πmqBT=\\dfrac{2\\pi m}{q"
+    },
+    {
+      "id": "p-c0077e9fe77b9f",
+      "title": "机械振动与机械波（★★）",
+      "level": 3,
+      "order": 34,
+      "file": "points/p-c0077e9fe77b9f.html",
+      "headingPath": [
+        "09附录 C 30 秒冲刺卡"
+      ],
+      "excerpt": "机械振动与机械波（★★） 简谐运动 F=−kxF=-kxF=−kx；T弹簧=2πm/kT_{\\text{弹簧}}=2\\pi\\sqrt{m/k}T弹簧​=2πm/k​、T单摆=2πL/gT_{\\text{单摆}}=2\\pi\\sqrt{L/g}T单摆​=2πL/g​。v=λfv=\\lambda fv=λf；频率由波源定，波速由介质定。振动方向：上下坡、同侧、微平移。波的多解：方向 + 时间 + 距离三个「不定」。干涉必要条件是频率相同；加强 Δr=nλ\\Delta r=n\\lambdaΔr=nλ、减弱 Δr=(2n+1"
+    },
+    {
+      "id": "p-51a04c8c0c1ac6",
+      "title": "光学（★）",
+      "level": 3,
+      "order": 35,
+      "file": "points/p-51a04c8c0c1ac6.html",
+      "headingPath": [
+        "09附录 C 30 秒冲刺卡"
+      ],
+      "excerpt": "光学（★） 全反射条件：光密射向光疏 + 入射角 ≥\\ge≥ 临界角；sin⁡C=1/n\\sin C=1/nsinC=1/n。紫光：频率高、折射大、速度慢、临界角小、条纹密。双缝干涉 Δy=Lλ/d\\Delta y=L\\lambda/dΔy=Lλ/d。偏振证明光是横波。"
+    }
+  ]
+}

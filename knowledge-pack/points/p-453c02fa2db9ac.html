@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>（拓展）平移坐标系：三个常用落点 ★</title>
+<link rel="stylesheet" href="../styles/d-1a2d403f3e.css">
+</head>
+<body>
+<nav id="toc"><ul></ul></nav>
+<article id="content"></article>
+<script id="md-src" type="text/markdown">#### （拓展）平移坐标系：三个常用落点 ★
+
+**核心：** 平移不改变**斜率、距离、面积、平行与垂直关系**（它是刚体运动），但能把方程里烦人的"定点坐标"清成 $0$。
+
+**落点 1：平移到定点（最常用）**
+
+$$x=x_0+u,\qquad y=y_0+v$$
+
+好处：
+- 过 $P$ 的直线在新系下写成 $mu+nv=1$（**齐次化的前置步骤**）；
+- 从 $P$ 出发的直线斜率直接是 $\dfrac{v}{u}$，不用再减 $y_0$、$x_0$；
+- 韦达定理的形式更干净。
+
+**落点 2：平移到曲线中心**
+
+有心圆锥曲线若写成 $(x-x_0)^2/a^2\pm(y-y_0)^2/b^2=1$，令 $u=x-x_0$、$v=y-y_0$ 即化为标准形。用于"关于中心对称"的问题（如过中心的弦、共轭直径）。
+
+**落点 3：平移到顶点/焦点**
+
+抛物线 $x^2=2py$ 平移到顶点后，方程变为 $u^2=2pv$；平移到焦点则直接进入极坐标 $\rho=\dfrac{l}{1-e\cos\theta}$。
+
+**例**　椭圆 $\dfrac{x^2}{4}+\dfrac{y^2}{3}=1$，$P(0,\sqrt3)$ 是上顶点。把原点平移到 $P$，求椭圆在新系下的方程。
+
+**解：** 令 $x=u$、$y=\sqrt3+v$：
+
+$$\frac{u^2}{4}+\frac{(\sqrt3+v)^2}{3}=1$$
+
+$$\frac{u^2}{4}+\frac{3+2\sqrt3\,v+v^2}{3}=1\quad\Longrightarrow\quad\frac{u^2}{4}+1+\frac{2\sqrt3}{3}v+\frac{v^2}{3}=1$$
+
+$$\boxed{\frac{u^2}{4}+\frac{v^2}{3}+\frac{2\sqrt3}{3}v=0}$$
+
+**注意两点：**
+1. 常数项为 $0$——因为 $P$ 本身在椭圆上（新原点在曲线上，代入即成立）；
+2. 没有一次项 $\frac{u^2}{4}$ 的线性项（$x$ 方向没平移），只有 $v$ 的一次项——**一次项对应"原点偏离曲线的对称中心"的方向**。
+
+> **这正是齐次化的第一步**：平移后方程含一次项，才需要"用 $mu+nv=1$ 把一次项补成二次"，从而可以同除 $u^2$ 读出斜率。
+
+---
+
+---</script>
+<script src="../dynamic/d-1a2d403f3e.js"></script>
+</body>
+</html>
